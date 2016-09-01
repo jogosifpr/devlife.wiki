@@ -18,7 +18,7 @@ Assim sendo, este repositório conterá as informações de negócio e mecânica
 
 ## Ferramentas utilizadas
 
-* Fluxo do jogo - Gliffy - [download](https://www.gliffy.com)
+* Fluxo do jogo - Gliffy - [acesse](https://www.gliffy.com)
 * Diagramas de caso de uso - Astah - [download](http://astah.net/download)
 * Gerenciamento do projeto - XMind - [download](http://www.xmind.net/download/)
 * Auxilio na ilustração do jogo - Gimp - [download](https://www.gimp.org/downloads/)
