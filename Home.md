@@ -11,8 +11,8 @@ Assim sendo, este repositório conterá as informações de negócio e mecânica
 1. [Plano de Gerenciamento](plano-de-gerenciamento)
 1. [Padrão de Desenvolvimento](padrao-de-desenvolvimento)
 1. [Casos de Uso](casos-de-uso)
+1. [Mecânica](mecanica)
 1. [Game Design](game-design)
-1. [Mecânica do Jogo](mecanica-do-jogo)
 1. [Level Design](level-design)
 1. [Especificação do Webservice (Integração)](webservice-integracao)
 
