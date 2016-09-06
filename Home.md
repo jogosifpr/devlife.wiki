@@ -2,11 +2,11 @@
 
 ## Orientações iniciais
 
-O jogo será desenvolvido com a arquitetura Unity - Game Engine, em C#(C-Sharp). Portanto, deve seguir os procedimentos e padrões iniciais estabelecidos para essa arquitetura.
+O jogo foi desenvolvido com a arquitetura Unity - Game Engine, em C#(C-Sharp). Portanto, foi seguido os procedimentos e padrões iniciais estabelecidos por está arquitetura.
 
 Assim sendo, este repositório conterá as informações de negócio e mecânica do jogo bem como será tratado.
 
-## Sumário
+## Sumário (Andamento)
 
 1. [Plano de Gerenciamento](plano-de-gerenciamento)
 1. [Padrão de Desenvolvimento](padrao-de-desenvolvimento)
