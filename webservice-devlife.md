@@ -1,21 +1,6 @@
 ### **Serviço de Comunicação**
 
 - **Função:** Serviço para enviar os dados do Dev Life a cada dia que foi passado durante o jogo, a fim de atender as necessidades de integração com o Galactus.
-- **Entradas:**	
-      1. *[obrigatório]* Dia do jogo;
-      1. *[obrigatório - Desempenho]* Id do projeto;
-      1. *[obrigatório - Desempenho]* Situação do projeto;
-      1. *[obrigatório - Desempenho]* Progresso do projeto;      
-      1. *[obrigatório - Comportamento]* Dinheiro obtido pelo jogador;
-      1. *[obrigatório - Comportamento]* Nível de socialização do jogador;
-      1. *[obrigatório - Comportamento]* Quantidade de despesas do jogador;
-      1. *[obrigatório - Comportamento]* Tempo em segundos do dia do jogo;
-      1. *[obrigatório - Comportamento - Default 0]* Cliques realizados em geral;
-      1. *[obrigatório - Comportamento - Default 0]* Cliques realizados no e-mail;
-      1. *[obrigatório - Comportamento - Default 0]* Cliques realizados no projeto;
-      1. *[obrigatório - Comportamento - Default 0]* Cliques realizados no trabalho;
-      1. *[obrigatório - Comportamento - Default 0]* Cliques realizados no navegador;
-      1. *[obrigatório - Comportamento - Default 0]* Cliques realizados no computador;
 
 #### **Método de Comportamento**
 
