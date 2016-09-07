@@ -41,7 +41,7 @@
         InvokeRepeating("Tempo", 1f, 1f);
     }
 
-    // Método para contar os segungos passado pelo dia durante o jogo.
+    // Método para contar os segundo do dia durante o jogo.
     void Tempo() { tempoDia++; }
 
     // Método para obter clique geral.
