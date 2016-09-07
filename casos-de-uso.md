@@ -17,7 +17,7 @@
 
 ## Diagrama de Classes
 
-<img src="https://github.com/jogosifpr/devlife/blob/master/documentation/user-case/Class-Galactus.png" width="1024" height="549">
+<img src="https://github.com/jogosifpr/devlife/blob/master/documentation/user-case/Class-Galactus.png" width="1024" height="349">
 
 ## Diagrama de Implementação
 
