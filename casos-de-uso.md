@@ -1,6 +1,4 @@
-# Diagrama de Caso de Uso Geral - Galactus
-
-![galactus](https://github.com/jogosifpr/devlife/blob/master/documentation/user-case/Galactus.png)
+# Diagrama de Caso de Uso Geral - Dev Life
 
 ## Diagramas
 
@@ -13,7 +11,9 @@
 1. [UC - ] (uc-nome)
 1. [UC - ] (uc-nome)
 
-# Diagrama de Caso de Uso Geral - Dev Life
+# Diagrama de Caso de Uso Geral - Galactus
+
+![galactus](https://github.com/jogosifpr/devlife/blob/master/documentation/user-case/Galactus.png)
 
 ## Diagramas
 
