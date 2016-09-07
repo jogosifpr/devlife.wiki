@@ -4,8 +4,8 @@ Listagem da especificação técnica para a criação do serviço de integraçã
 
 ### **Especificações:**
 
-1. [**WWWForm** - Serviço de envio de dados para Galactus](webservice-devlife)
-1. [**REST/Jersey** - Serviço de recebimento de dados do Dev Life](webservice-galactus)
+1. [**WWWForm** - Serviço de envio de dados para Galactus.](webservice-devlife)
+1. [**REST/Jersey** - Serviço de recebimento de dados do Dev Life.](webservice-galactus)
 
 ### **Regras gerais para criação do serviço**
 
