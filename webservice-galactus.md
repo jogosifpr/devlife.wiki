@@ -107,7 +107,8 @@ public class Jogo {
 	
 	// Verificando inconsistência no comportamento do jogador.
 	private boolean isValidoComportameto(){
-		return dia!=null && tempoDia!=null && dinheiro!=null && despesa!=null && social!=null;
+		return dia!=null && tempoDia!=null && dinheiro!=null && 
+                       despesa!=null && socializacao!=null;
 	}
 	
 	// Verificando inconsistência no desempenho do jogador.	
