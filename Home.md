@@ -2,7 +2,7 @@
 
 ## Orientações iniciais
 
-O jogo foi desenvolvido com a arquitetura Unity - Game Engine, em C#(C-Sharp). Portanto, foi seguido os procedimentos e padrões iniciais estabelecidos por está arquitetura. Assim sendo, este repositório conterá as informações de negócio e mecânica do jogo bem como foi tratado.
+O jogo foi desenvolvido com a arquitetura Unity - Game Engine, em C#(C-Sharp), com base na documentação técnica disponibilizada pela Unity Technologies. Portanto, foi seguido os procedimentos e padrões iniciais estabelecidos por está arquitetura. Assim sendo, este repositório conterá as informações de negócio e mecânica do jogo bem como foi tratado.
 
 ## Sumário (Andamento)
 
