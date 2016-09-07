@@ -28,7 +28,7 @@
         InvokeRepeating("Tempo", 1f, 1f);
     }
 
-    // Método para contar os segundos do dia durante o jogo.
+    // Método para contar os segungos passado pelo dia durante o jogo.
     void Tempo() { tempoDia++; }
 
     // Método para obter clique geral.
@@ -86,47 +86,6 @@
 - **Função:** Levantar os dados relacionados ao desempenho referentes aos projetos executados pelos jogadores durante o gameplay.
 
 ```csharp
-    // Declarando lista que vai armazenar os projetos.
-    private static ArrayList listaProjetos = new ArrayList();
-
-    // Declarando classe projeto.
-    public class Projeto{
-
-        // Declarando status foi aceito ou recusado, id e progresso do projeto.
-        public bool aceito;
-        public int idProjeto;
-        public int progresso;
-
-        // Método construtor.
-        public Projeto(bool _aceito,int _idProjeto, int _progresso){
-            this.aceito = _aceito;
-            this.idProjeto = _idProjeto;
-            this.progresso = _progresso;
-        }
-    }
-
-    // Método para adicionar projeto na lista.
-    public static void AddProjeto(bool _aceito, int _idProjeto, int _progresso){
-        listaProjetos.Add(new Projeto(_aceito, _idProjeto, _progresso));
-    }
-
-    // Método para reiniciar a lista.
-    public static void Reiniciar(){
-        listaProjetos.Clear();
-    }
-
-    // Método para retornar os projetos da lista.
-    public static ArrayList Lista(){
-        return listaProjetos;
-    }
-```
-
-#### **Método de Envio**
-
-- **Nome:** WebService.cs
-- **Função:** Realizar o envio dos dados para aplicação Galactus.
-
-```csharp
     // Declarando o url que irá realizar comunicação via websercice.
     private static string url = "http://galactus.sytes.net:8080/Galactus/rest/jogo/webservice";
 
@@ -151,7 +110,7 @@
 
         // Desempenho
         foreach (Desempenho.Projeto objeto in Desempenho.Lista()){
-            form.AddField("desempenho_aceito[]", objeto.aceito.ToString());
+            form.AddField("desempenho_situacao[]", objeto.situacao.ToString());
             form.AddField("desempenho_projeto[]", objeto.idProjeto);
             form.AddField("desempenho_progresso[]", objeto.progresso);
         }
@@ -159,5 +118,4 @@
 
         // Enviando os dados do form através do método post.
         WWW envio = new WWW(url, form.data, form.headers);
-    }
 ```
