@@ -1,5 +1,11 @@
 # Diagrama de Caso de Uso Geral - Dev Life
 
+## Jogador
+![devlife-geral][devlife.jogador]
+
+## Sistema
+![devlife-geral][devlife.sistema]
+
 ## Diagrama de Classes
 
 ## Diagrama de Implementação
@@ -27,3 +33,8 @@
 
 1. [UC - ] (uc-nome)
 1. [UC - ] (uc-nome)
+
+
+
+[devlife.jogador]:https://github.com/jogosifpr/devlife/blob/master/documentation/user-case/Dev-Life-Player.png 
+[devlife.sistema]:https://github.com/jogosifpr/devlife/blob/master/documentation/user-case/Dev-Life-System.png
