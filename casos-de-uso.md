@@ -15,9 +15,9 @@
 
 ![galactus](https://github.com/jogosifpr/devlife/blob/master/documentation/user-case/Galactus.png)
 
-## Diagramas
-
 ## Diagrama de Classes
+
+![galactus](https://github.com/jogosifpr/devlife/blob/master/documentation/user-case/Class-Galactus.png)
 
 ## Diagrama de Implementação
 
