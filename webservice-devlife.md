@@ -2,7 +2,21 @@
 
 - **Função:** Serviço para enviar os dados do Dev Life a cada dia que foi passado durante o jogo, a fim de atender as necessidades de integração com o Galactus.
 - **Entradas:**	
-      1. *[obrigatório]* Cliques realizados no e-mail;
+- **Desempenho**
+      1. *[obrigatório]* Dia do jogo;
+      1. *[obrigatório - Desempenho]* Id do projeto;
+      1. *[obrigatório - Desempenho]* Situação do projeto;
+      1. *[obrigatório - Desempenho]* Progresso do projeto;      
+      1. *[obrigatório - Comportamento]* Dinheiro obtido pelo jogador;
+      1. *[obrigatório - Comportamento]* Nível de socialização do jogador;
+      1. *[obrigatório - Comportamento]* Quantidade de despesas do jogador;
+      1. *[obrigatório - Comportamento]* Tempo em segundos do dia do jogo;
+      1. *[obrigatório - Comportamento - Default 0]* Cliques realizados em geral;
+      1. *[obrigatório - Comportamento - Default 0]* Cliques realizados no e-mail;
+      1. *[obrigatório - Comportamento - Default 0]* Cliques realizados no projeto;
+      1. *[obrigatório - Comportamento - Default 0]* Cliques realizados no trabalho;
+      1. *[obrigatório - Comportamento - Default 0]* Cliques realizados no navegador;
+      1. *[obrigatório - Comportamento - Default 0]* Cliques realizados no computador;
 
 #### **Método de Comportamento**
 
@@ -84,6 +98,47 @@
 
 - **Nome:** Desempenho.cs
 - **Função:** Levantar os dados relacionados ao desempenho referentes aos projetos executados pelos jogadores durante o gameplay.
+
+```csharp
+    // Declarando lista que vai armazenar os projetos.
+    private static ArrayList listaProjetos = new ArrayList();
+
+    // Declarando classe projeto.
+    public class Projeto{
+
+        // Declarando situacao(aceito/recusado), id e progresso do projeto.
+        public bool situacao;
+        public int idProjeto;
+        public int progresso;
+
+        // Método construtor.
+        public Projeto(bool _situacao, int _idProjeto, int _progresso){
+            this.situacao = _situacao;
+            this.idProjeto = _idProjeto;
+            this.progresso = _progresso;
+        }
+    }
+
+    // Método para adicionar projeto na lista.
+    public static void AddProjeto(bool _aceito, int _idProjeto, int _progresso){
+        listaProjetos.Add(new Projeto(_aceito, _idProjeto, _progresso));
+    }
+
+    // Método para reiniciar a lista.
+    public static void Reiniciar(){
+        listaProjetos.Clear();
+    }
+
+    // Método para retornar os projetos da lista.
+    public static ArrayList Lista(){
+        return listaProjetos;
+    }
+```
+
+#### **Método de Envio**
+
+- **Nome:** WebService.cs
+- **Função:** Enviar os dados para aplicação Galactus.
 
 ```csharp
     // Declarando o url que irá realizar comunicação via websercice.
