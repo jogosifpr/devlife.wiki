@@ -106,21 +106,21 @@
     public class Projeto{
 
         // Declarando situacao(aceito/recusado), id e progresso do projeto.
-        public bool situacao;
-        public int idProjeto;
+        public int id;
         public int progresso;
+        public bool situacao;
 
         // Método construtor.
-        public Projeto(bool _situacao, int _idProjeto, int _progresso){
-            this.situacao = _situacao;
-            this.idProjeto = _idProjeto;
+        public Projeto(int _id, int _progresso, bool _situacao){
+            this.id = _id;
             this.progresso = _progresso;
+            this.situacao = _situacao;
         }
     }
 
     // Método para adicionar projeto na lista.
-    public static void AddProjeto(bool _aceito, int _idProjeto, int _progresso){
-        listaProjetos.Add(new Projeto(_aceito, _idProjeto, _progresso));
+    public static void AddProjeto(int _id, int _progresso, bool _situacao){
+        listaProjetos.Add(new Projeto(_id, _progresso, _situacao));
     }
 
     // Método para reiniciar a lista.
@@ -163,10 +163,10 @@
         Comportamento.Reiniciar();
 
         // Desempenho
-        foreach (Desempenho.Projeto objeto in Desempenho.Lista()){
-            form.AddField("desempenho_situacao[]", objeto.situacao.ToString());
-            form.AddField("desempenho_projeto[]", objeto.idProjeto);
-            form.AddField("desempenho_progresso[]", objeto.progresso);
+        foreach (Desempenho.Projeto projeto in Desempenho.Lista()){
+            form.AddField("desempenho_projeto[]", projeto.id);
+            form.AddField("desempenho_progresso[]", projeto.progresso);
+            form.AddField("desempenho_situacao[]", projeto.situacao.ToString());
         }
         Desempenho.Reiniciar();
 
