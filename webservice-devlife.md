@@ -50,7 +50,7 @@
     // Método para obter o tipo de clique.
     public static void Obter(Clique acao) {
 
-        switch (acao) {
+        switch(acao){
             case Clique.GERAL:
                 cliqueGeral++;
                 break;
