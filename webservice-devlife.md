@@ -141,7 +141,7 @@
 
 ```csharp
     // Declarando o url que irá realizar comunicação via websercice.
-    private static string url = "http://galactus.sytes.net:8080/Galactus/rest/jogo/webservice";
+    private static string url = "http://servidor:porta/Galactus/rest/jogo/webservice";
 
     // Método para enviar os dados.
     public static void Enviar(){
