@@ -107,12 +107,12 @@ public class Jogo {
 	
 	// Verificando inconsistência no comportamento do jogador.
 	private boolean isValidoComportameto(){
-		return dia!=null && tempo!=null && dinheiro!=null && despesa!=null && social!=null;
+		return tempoDia!=null && dinheiro!=null && despesa!=null && socializacao!=null;
 	}
 	
 	// Verificando inconsistência no desempenho do jogador.	
 	private boolean isValidoDesempenho(String aceito, String projeto, String progresso){
-		return dia!=null && aceito!=null && projeto!=null && progresso!=null;
+		return aceito!=null && projeto!=null && progresso!=null;
 	}
 }
 ```
