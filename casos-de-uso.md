@@ -1,5 +1,7 @@
 # Diagrama de Caso de Uso Geral - Dev Life
 
+![Fluxo de estado do status do fornecedor][status.do.fornecedor]
+
 ## Diagrama de Classes
 
 ## Diagrama de Implementação
@@ -27,3 +29,5 @@
 
 1. [UC - ] (uc-nome)
 1. [UC - ] (uc-nome)
+
+[status.do.fornecedor]: https://github.com/jogosifpr/devlife/blob/master/documentation/user-case/Class-Galactus.png
