@@ -15,7 +15,7 @@
 - **Nome:** Desempenho
 - **Função:** Levantar os dados relacionados ao desempenho referentes aos projetos executados pelos jogadores durante o gameplay.
 
-#### **Método de envio**
+#### **Método de Envio**
 
 - **Nome:** Enviar
 - **Função:** cadastrar ou editar um determinado fornecedor
