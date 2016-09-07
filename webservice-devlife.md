@@ -2,7 +2,6 @@
 
 - **Função:** Serviço para enviar os dados do Dev Life a cada dia que foi passado durante o jogo, a fim de atender as necessidades de integração com o Galactus.
 - **Entradas:**	
-- **Desempenho**
       1. *[obrigatório]* Dia do jogo;
       1. *[obrigatório - Desempenho]* Id do projeto;
       1. *[obrigatório - Desempenho]* Situação do projeto;
