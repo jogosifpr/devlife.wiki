@@ -97,7 +97,7 @@ public class Jogo {
 		}
 	}
 	
-	// Verificando inconsistência no comportamento do jogador, os cliques por padrão serão 0.
+	// Verificando inconsistência no comportamento do jogador.
 	private boolean isValidoComportameto(){
 		return dia!=null && tempoDia!=null && dinheiro!=null && despesa!=null && socializacao!=null;
 	}
