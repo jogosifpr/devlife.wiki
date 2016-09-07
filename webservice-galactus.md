@@ -2,8 +2,8 @@
 
 - **Função:** Serviço para receber e validar os dados do Dev Life, a fim de atender as necessidades de armazenamento no banco de dados.
 - **Parâmetros:**	
-      1. *[obrigatório]* Dia do jogo;
       1. *[obrigatório]* Data do envio;
+      1. *[obrigatório - Default 1]* Dia do jogo;
       1. *[obrigatório - Desempenho]* Id do projeto;
       1. *[obrigatório - Desempenho]* Situação do projeto;
       1. *[obrigatório - Desempenho]* Progresso do projeto;      
