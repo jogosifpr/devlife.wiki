@@ -1,6 +1,6 @@
 # Diagrama de Caso de Uso Geral - Dev Life
 
-<img src="https://github.com/jogosifpr/devlife/blob/master/documentation/user-case/Galactus.png" width="992" height="519">
+<img src="https://github.com/jogosifpr/devlife/blob/master/documentation/user-case/Galactus.png" width="1017" height="545">
 
 ## Diagrama de Classes
 
