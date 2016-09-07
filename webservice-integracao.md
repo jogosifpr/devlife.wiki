@@ -1,10 +1,11 @@
-### **Serviços de integração Dev Life X Galactus**
+### **Serviço de integração Dev Life X Galactus**
 
 Listagem da especificação técnica para a criação do serviço de integração entre o Dev Life e o sistema Galactus.
 
 ### **Especificações:**
 
-1. [**WWWForm** - Serviço de envio de dados pela WEB](webservice)
+1. [**WWWForm** - Serviço de envio de dados para Galactus](webservice-devlife)
+1. [**Jersey/REST** - Serviço de recebimento de dados do Dev Life](webservice-galactus)
 
 ### **Regras gerais para criação do serviço**
 
