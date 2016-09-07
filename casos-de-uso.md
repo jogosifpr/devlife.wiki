@@ -1,12 +1,12 @@
 # Diagrama de Caso de Uso Geral - Dev Life
 
-## Diagramas
+## Diagrama de Classes
 
-1. [Classes] (uc-nome)
-1. [Implementação] (uc-nome)
-1. [Modelo Entidade Relacionamento] (uc-nome)
+## Diagrama de Implementação
 
-## Detalhamento dos casos de uso
+## Modelo Entidade Relacionamento
+
+## Detalhamento dos Casos de Uso
 
 1. [UC - ] (uc-nome)
 1. [UC - ] (uc-nome)
@@ -17,12 +17,13 @@
 
 ## Diagramas
 
-1. [Classes] (uc-nome)
-1. [Implementação] (uc-nome)
-1. [Modelo Entidade Relacionamento] (uc-nome)
+## Diagrama de Classes
 
-## Detalhamento dos casos de uso
+## Diagrama de Implementação
+
+## Modelo Entidade Relacionamento
+
+## Detalhamento dos Casos de Uso
 
 1. [UC - ] (uc-nome)
 1. [UC - ] (uc-nome)
-
