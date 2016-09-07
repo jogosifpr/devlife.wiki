@@ -40,20 +40,24 @@ public class Jogo {
 
 	// Declarando os comportamentos do jogo.
 	private String dia, tempoDia, dinheiro, despesa, socializacao;
+	private String geral, email, projeto, trabalho, navegador, computador;
 	
 	//Declarando os itens da lista de desempenho dos jogadores.
-	private ArrayList<String> situacao = new ArrayList<String>();
-	private ArrayList<String> projeto = new ArrayList<String>();
-	private ArrayList<String> progresso = new ArrayList<String>();
+	private ArrayList<String> situacoes = new ArrayList<String>();
+	private ArrayList<String> projetos = new ArrayList<String>();
+	private ArrayList<String> progressos = new ArrayList<String>();
 	
 	// Declarando as entidades que vão inserir as informações no banco de dados.
-	private DaoEntity<Integer, Comportamento> daoComportamento = new DaoEntity<Integer, Comportamento>(Comportamento.class);
-	private DaoEntity<Integer, Desempenho> daoDesempenho = new DaoEntity<Integer, Desempenho>(Desempenho.class);
+	private DaoEntity<Integer, Comportamento> daoComportamento;
+	private DaoEntity<Integer, Desempenho> daoDesempenho;
 	
 	@POST
 	@Consumes(MediaType.APPLICATION_FORM_URLENCODED)
 	@Path("/webservice")
 	public void inserir(MultivaluedMap<String, String> parametros){
+		
+		daoComportamento = new DaoEntity<Integer, Comportamento>(Comportamento.class);
+		daoDesempenho = new DaoEntity<Integer, Desempenho>(Desempenho.class);
 		
 		// Comportamento
 		dia = parametros.getFirst("dia");
@@ -61,6 +65,12 @@ public class Jogo {
 		despesa = parametros.getFirst("despesa");
 		tempoDia = parametros.getFirst("tempoDia");
 		socializacao = parametros.getFirst("socializacao");
+		geral = parametros.getFirst("cliqueGeral");
+		email = parametros.getFirst("cliqueEmail"); 
+		projeto = parametros.getFirst("cliqueProjeto");
+		trabalho = parametros.getFirst("cliqueTrabalho");
+		navegador = parametros.getFirst("cliqueNavegador");
+		computador = parametros.getFirst("cliqueComputador");
 		
 		if(isValidoComportameto()){
 			Comportamento comportamento = new Comportamento();
@@ -70,26 +80,26 @@ public class Jogo {
 			comportamento.setDespesa(Integer.parseInt(despesa));
 			comportamento.setTempoDia(Integer.parseInt(tempoDia));
 			comportamento.setSocializacao(Integer.parseInt(socializacao));
-			comportamento.setCliqueGeral(Integer.parseInt(parametros.getFirst("cliqueGeral")));
-			comportamento.setCliqueEmail(Integer.parseInt(parametros.getFirst("cliqueEmail")));
-			comportamento.setCliqueProjeto(Integer.parseInt(parametros.getFirst("cliqueProjeto")));
-			comportamento.setCliqueTrabalho(Integer.parseInt(parametros.getFirst("cliqueTrabalho")));
-			comportamento.setCliqueNavegador(Integer.parseInt(parametros.getFirst("cliqueNavegador")));
-			comportamento.setCliqueComputador(Integer.parseInt(parametros.getFirst("cliqueComputador")));
+			comportamento.setCliqueGeral(Integer.parseInt(geral));
+			comportamento.setCliqueEmail(Integer.parseInt(email));
+			comportamento.setCliqueProjeto(Integer.parseInt(projeto));
+			comportamento.setCliqueTrabalho(Integer.parseInt(trabalho));
+			comportamento.setCliqueNavegador(Integer.parseInt(navegador));
+			comportamento.setCliqueComputador(Integer.parseInt(computador));
 			daoComportamento.salvar(comportamento);
 		}
 
 		// Desempenho
-		situacao.addAll(parametros.get("desempenho_status[]"));
-		projeto.addAll(parametros.get("desempenho_projeto[]"));
-		progresso.addAll(parametros.get("desempenho_progresso[]"));
+		situacoes.addAll(parametros.get("desempenho_situacao[]"));
+		projetos.addAll(parametros.get("desempenho_projeto[]"));
+		progressos.addAll(parametros.get("desempenho_progresso[]"));
 		
-		for(int i = 0; i<projeto.size(); i++){
-			if(isValidoDesempenho(situacao.get(i), projeto.get(i), progresso.get(i))){
+		for(int i = 0; i<projetos.size(); i++){
+			if(isValidoDesempenho(situacoes.get(i), projetos.get(i), progressos.get(i))){
 				Desempenho desempenho = new Desempenho();
 				desempenho.setDia(Integer.parseInt(dia));
-				desempenho.setAceito(Boolean.valueOf(situacao.get(i)));
-				desempenho.setProgresso(Integer.parseInt(progresso.get(i)));
+				desempenho.setAceito(Boolean.valueOf(situacoes.get(i)));
+				desempenho.setProgresso(Integer.parseInt(progressos.get(i)));
 				daoDesempenho.salvar(desempenho);
 			}
 		}
@@ -102,7 +112,7 @@ public class Jogo {
 	
 	// Verificando inconsistência no desempenho do jogador.	
 	private boolean isValidoDesempenho(String aceito, String projeto, String progresso){
-		return aceito!=null && projeto!=null && progresso!=null;
+		return dia!=null && aceito!=null && projeto!=null && progresso!=null;
 	}
 }
 ```
