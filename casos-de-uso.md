@@ -1,7 +1,5 @@
 # Diagrama de Caso de Uso Geral - Dev Life
 
-![Fluxo de estado do status do fornecedor][status.do.fornecedor]
-
 ## Diagrama de Classes
 
 ## Diagrama de Implementação
@@ -19,7 +17,7 @@
 
 ## Diagrama de Classes
 
-<img src="https://github.com/jogosifpr/devlife/blob/master/documentation/user-case/Class-Galactus.png" width="1024" height="749">
+<img src="https://github.com/jogosifpr/devlife/blob/master/documentation/user-case/Class-Galactus.png" width="860" height="520">
 
 ## Diagrama de Implementação
 
@@ -29,5 +27,3 @@
 
 1. [UC - ] (uc-nome)
 1. [UC - ] (uc-nome)
-
-[status.do.fornecedor]: https://github.com/jogosifpr/devlife/blob/master/documentation/user-case/Class-Galactus.png
