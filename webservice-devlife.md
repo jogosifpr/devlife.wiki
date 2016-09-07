@@ -124,7 +124,7 @@
 #### **Método de Envio**
 
 - **Nome:** WebService.cs
-- **Função:** cadastrar ou editar um determinado fornecedor
+- **Função:** Realizar o envio dos dados para aplicação Galactus.
 
 ```csharp
     // Declarando o url que irá realizar comunicação via websercice.
