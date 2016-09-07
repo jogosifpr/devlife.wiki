@@ -71,7 +71,7 @@
         cliqueComputador = 0;
     }
 
-    // Métodos para obter os dados do tempo e clique geral, e-mail, projeto, trabalho, navegador e computador.
+    // Métodos para obter os dados do comportamento.
     public static int ObterTempo() { return tempoDia; }
     public static int ObterGeral() { return cliqueGeral; }
     public static int ObterEmail() { return cliqueEmail; }
