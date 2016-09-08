@@ -56,21 +56,20 @@ influencia | Nível de influencia na sociedade | INT     |     | Não | Não pod
 ### Comportamento - Tabela que define os dados armazenados em relação ao comportamento do jogador
 Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
 :--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
-id          | Código da gravação  | SERIAL  | | Não |       |                            | PK | Sim
-cliqueGeral    | Aceito ou recusado  | BOOLEAN | | Não | FALSE |                            |    | Não
-cliqueEmail   | Sucesso obtido      | INT     | | Não |   0   |                            |    | Não
-cliqueNavegador         | Dia do jogo         | INT     | | Não |       |                            |    | Não
-cliqueProjeto | Código da gravação  | SERIAL  | | Sim |       | Referência tabela gravação |    | Não
-cliqueTrabalho  | Código do projeto   | SERIAL  | | Sim |       | Referência tabela projeto  |    | Não
-cliqueComputador  | Código do projeto   | SERIAL  | | Sim |       | Referência tabela projeto  |    | Não
-
-
-
-
-
-
-
-
+id               | Código da gravação                  | SERIAL    | | Não |   | | PK | Sim
+cliqueGeral      | Quantidade de cliques no jogo       | INT       | | Não | 0 | |    | Não
+cliqueEmail      | Quantidade de cliques no e-mail     | INT       | | Não | 0 | |    | Não
+cliqueNavegador  | Quantidade de cliques no navegador  | INT       | | Não | 0 | |    | Não
+cliqueProjeto    | Quantidade de cliques nos projetos  | INT       | | Não | 0 | |    | Não
+cliqueTrabalho   | Quantidade de cliques no trabalho   | INT       | | Não | 0 | |    | Não
+cliqueComputador | Quantidade de cliques no computador | INT       | | Não | 0 | |    | Não
+dinheiro         | Quantidade de dinheiro do jogador   | INT       | | Não | 0 | |    | Não
+despesa          | Quantidade de dívida do jogador     | INT       | | Não | 0 | |    | Não
+socializacao     | Nível de socialização(de 0 a 3)     | INT       | | Não |   | |    | Não
+dia              | Dia do jogo                         | INT       | | Não |   | |    | Não 
+tempoDia         | Tempo para passar o dia em segundos | INT       | | Não |   | |    | Não
+tempoJogo        | Tempo que foi levado para terminar  | TIME      | | Sim |   | |    | Não
+data             | Data e hora interação (tempo real)  | TIMESTAMP | | Não |   | |    | Não
 
 ### Desempenho - Tabela que define os dados armazenados dos desempenhos dos jogadores nos projetos
 Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
