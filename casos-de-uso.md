@@ -1,34 +1,45 @@
 # Diagrama de Caso de Uso Geral - Dev Life
 
 ## Jogador
-![devlife-geral][devlife.jogador]
+![devlife.jogador](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-DevLife-Player.png)
 
 ## Sistema
-![devlife-geral][devlife.sistema]
+![devlife.sistema](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-DevLife-System.png)
 
 ## Modelo Entidade Relacionamento
 
 ## Detalhamento dos Casos de Uso
 
-1. [UC - ] (uc-nome)
-1. [UC - ] (uc-nome)
+1. [UC - Dialogar] (UC-Dialogar)
+1. [UC - Movimentar] (UC-Movimentar)
+1. [UC - Dormir] (UC-Dormir)
+1. [UC - Pagar Dívida] (UC-Pagar-Divida)
+1. [UC - Acessar Computador] (UC-Acessar-Computador)
+1. [UC - Acessar Projeto] (UC-Acessar-Projeto)
+ 1. [UC - Trabalhar] (UC-Trabalhar)
+1. [UC - Acessar Notícia] (UC-Acessar-Noticia)
+1. [UC - Acessar E-mail] (UC-Acessar-Email)
+ 1. [UC - Escolher Projeto] (UC-Escolher-Projeto)
 
 # Diagrama de Caso de Uso Geral - Galactus
 
 ## Jogador
-![galactus-geral][galactus.jogador]
+![galactus.jogador](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-Player.png)
 
 ## Sistema
-![galactus-geral][galactus.sistema]
+![galactus.sistema](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-System.png)
 
 ## Modelo Entidade Relacionamento
 
 ## Detalhamento dos Casos de Uso
 
-1. [UC - ] (uc-nome)
-1. [UC - ] (uc-nome)
-
-[devlife.jogador]:https://github.com/jogosifpr/devlife/blob/master/documentation/UC-DevLife-Player.png 
-[devlife.sistema]:https://github.com/jogosifpr/devlife/blob/master/documentation/UC-DevLife-System.png
-[galactus.jogador]:https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-Player.png 
-[galactus.sistema]:https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-System.png
+1. [UC - Gerenciar Permissão](UC-Gerenciar-Permissao)
+1. [UC - Jogar](UC-Jogar)
+1. [UC - Visualizar Estatística](UC-Visualizar-Estatistica)
+ 1. [UC - Exibir Desempenho](UC-Exibir-Desempenho)
+ 1. [UC - Exibir Comportamento](UC-Exibir-Comportamento)
+ 1. [UC - Exibir Influência na Sociedade](UC-Exibir-Influencia-na-Sociedade)
+ 1. [UC - Exibir Conclusão do Jogo](UC-Exibir-Conclusao-do-Jogo)
+ 1. [UC - Exibir Comparação de Turma](UC-Exibir-Comparacao-de-Turma)
+1. [UC - Gerenciar Jogador](UC-Gerenciar-Jogador)
+1. [UC - Gerenciar Turma](UC-Gerenciar-Turma)
