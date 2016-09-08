@@ -5,7 +5,7 @@
 ## Dicionário de Dados
 
 ### TABELA
-| CAMPO | DESCRIÇÃO | TIPO | TAMANHO | NULO | DEFAULT | REGRA(CHECK) | CHAVE | UNIQUE |
+| Campo | Descrição | Tipo | Tam. | Nulo | Default | Regra | Chave | Unique |
 |:------| :--------: | :--------------- | :--------------- | :--------------- | :--------------- | :--------------- | :--------------- | :--------------- |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 
