@@ -1,8 +1,8 @@
 # Modelo Entidade Relacionamento - Dev Life
 
-| **[Tabela]** | **[Frequência]** | **[Origem dos dados]** | **[Tabela]** | **[Frequência]** | **[Origem dos dados]** | **[Tabela]** | **[Frequência]** | **[Origem dos dados]** |
-|:------| :--------: | :--------------- |:------| :--------: | :--------------- |:------| :--------: | :--------------- |
-| País | Uma única vez | [Países](https://git.pti.org.br/tic/intranet/uploads/2c3f5cb62a75c2876b06cc1ef6066c94/paises.xls) | País | Uma única vez | [Países](https://git.pti.org.br/tic/intranet/uploads/2c3f5cb62a75c2876b06cc1ef6066c94/paises.xls) | País | Uma única vez | [Países](https://git.pti.org.br/tic/intranet/uploads/2c3f5cb62a75c2876b06cc1ef6066c94/paises.xls) |
+| **[Tabela]** | **[Frequência]** | **[Origem dos dados]** | **[Tabela]** | **[Frequência]** | **[Origem dos dados]** | **[Tabela]** | **[Frequência]** |
+|:------| :--------: | :--------------- |:------| :--------: | :--------------- |:------| :--------: |
+| País | Uma única vez | [Países](https://git.pti.org.br/tic/intranet/uploads/2c3f5cb62a75c2876b06cc1ef6066c94/paises.xls) | País | Uma única vez | [Países](https://git.pti.org.br/tic/intranet/uploads/2c3f5cb62a75c2876b06cc1ef6066c94/paises.xls) | País | Uma única vez |
 
 
 ## Dicionário de Dados
