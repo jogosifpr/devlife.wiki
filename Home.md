@@ -11,6 +11,7 @@ O jogo foi desenvolvido com a arquitetura Unity - Game Engine, em C#(C-Sharp), c
 1. [Mecânica](mecanica)
 1. [Game Design](game-design)
 1. [Casos de Uso](casos-de-uso)
+1. [Banco de Dados](Banco-de-Dados)
 1. [Especificação do Webservice (Integração)](webservice-integracao)
 
 ## Ferramentas utilizadas
