@@ -1,3 +1,7 @@
+<style>
+    table { display:none; }
+</style>
+
 # Modelo Entidade Relacionamento - DevLife
 
 ![MER-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/MER-DevLife.png)
