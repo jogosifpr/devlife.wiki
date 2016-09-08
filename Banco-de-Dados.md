@@ -1,8 +1,8 @@
 # Modelo Entidade Relacionamento - Dev Life
 
-| Campo | Descrição | Tipo | Nulo | Regra | Chave | Unique |
-|:------|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|
-| Importar da tabela de bancos da lista-de-bancos.csv | Importar da tabela de bancos da lista-de-bancos.csv | Importar da tabela de bancos da lista-de-bancos.csv | Importar da tabela de bancos da lista-de-bancos.csv | Importar da tabela de bancos da lista-de-bancos.csv | Importar da tabela de bancos da lista-de-bancos.csv | Importar da tabela de bancos da lista-de-bancos.csv |
+| Campo | Descrição | Tipo | Nulo | Regra | Chave |
+|:------|:--------:|:--------:|:--------:|:--------:|:--------:|
+| Importar da tabela de bancos da lista-de-bancos.csv | Importar da tabela de bancos da lista-de-bancos.csv | Importar da tabela de bancos da lista-de-bancos.csv | Importar da tabela de bancos da lista-de-bancos.csv | Importar da tabela de bancos da lista-de-bancos.csv | Importar da tabela de bancos da lista-de-bancos.csv |
 
 
 ## Dicionário de Dados
