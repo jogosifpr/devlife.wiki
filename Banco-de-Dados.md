@@ -48,10 +48,10 @@ dataFim   | Data de conclusão         | DATE    | | Não     |       |       | 
 ### Projeto - Define os dados de um projeto
 Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
 :--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
-id         | Código do projeto                | SERIAL  |     | Não |                          |   | PK | Sim
-nome       | Nome do projeto                  | VARCHAR | 255 | Não |                          |   |    | Não
-area       | Area da sociedade do projeto     | VARCHAR | 55  | Não |                          |   |    | Não
-influencia | Nível de influencia na sociedade | INT     |     | Não | Não pode ser maior que 5 | 0 |    | Não
+id         | Código do projeto                | SERIAL  |     | Não |   |                          | PK | Sim
+nome       | Nome do projeto                  | VARCHAR | 255 | Não |   |                          |    | Não
+area       | Area da sociedade do projeto     | VARCHAR | 55  | Não |   |                          |    | Não
+influencia | Nível de influencia na sociedade | INT     |     | Não | 0 | Não pode ser maior que 5 |    | Não
 
 ### Comportamento - Define os dados em relação ao comportamento do jogador
 Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
