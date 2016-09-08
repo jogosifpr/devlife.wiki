@@ -1,6 +1,6 @@
 ### **Serviço de integração Dev Life X Galactus**
 
-Listagem da especificação técnica para a criação do serviço de integração entre o Dev Life e o sistema Galactus.
+Especificação técnica para a criação do serviço de integração entre o Dev Life e o sistema Galactus.
 
 ### **Especificações:**
 
