@@ -1,5 +1,5 @@
 <style>
-    table { display:none; }
+    .markdown-body table{ display:none; }
 </style>
 
 # Modelo Entidade Relacionamento - DevLife
