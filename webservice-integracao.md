@@ -1,6 +1,6 @@
 ### **Serviço de integração Dev Life X Galactus**
 
-Especificação técnica para a criação do serviço de integração entre o Dev Life e o sistema Galactus.
+Especificação técnica para a criação do serviço de integração entre o Dev Life e o sistema Galactus, para isto, foi utilizado o consumo do webservice do Unity - Game Engine para uma aplicação Java, no qual é demostrado abaixo.
 
 ### **Especificações:**
 
