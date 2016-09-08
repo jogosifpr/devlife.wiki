@@ -10,8 +10,75 @@
 
 ## Dicionário de Dados
 
-### Permissão
+### Permissão - Tabela que define os dados armazenados as permissões dos jogadores
 Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
 :--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
 id        | Código da permissão  | SERIAL  |      | Não     |       |       | PK    | Sim
 nome      | Nome da permissão    | VARCHAR | 15   | Não     |       |       |       | Não
+
+### Turma - Tabela que define os dados armazenados de uma turma.
+Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
+:--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
+id        | Código da turma      | SERIAL  |      | Não     |       |       | PK    | Sim
+nome      | Nome da turma        | VARCHAR | 55   | Não     |       |       |       | Não
+ano       | Ano da turma         | INT     |      | Não     |       |       |       | Não
+serial    | Serial de inscrição  | VARCHAR | 255  | Não     |       |       | Não   |
+
+### Jogador - Tabela que define os dados armazenados de uma pessoa
+Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
+:--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
+id             | Código do jogador   | SERIAL  |     | Não | |                             | PK | Sim
+nome           | Nome do jogador     | VARCHAR | 255 | Não | |                             |    | Não
+email          | E-mail (login)      | VARCHAR | 255 | Não | |                             |    | Não
+senha          | Senha do jogador    | VARCHAR | 255 | Não | |                             |    | Não
+dataNascimento | data de nascimento  | DATE    |     | Não | |                             |    | Não
+cidade         | Cidade do jogador   | VARCHAR | 255 | Não | |                             |    | Não
+estado         | Estado do jogador   | VARCHAR | 255 | Não | |                             |    | Não
+id_permissao   | Código da permissão | SERIAL  |     | Não | | Referência tabela permissão |    | Não
+id_gravacao    | Código da gravação  | SERIAL  |     | Sim | | Referência tabela gravação  |    | Não
+id_turma       | Código da turma     | SERIAL  |     | Sim | | Referência tabela turma     |    | Não
+
+### Gravação - Tabela que define os dados armazenados em relação histórico do jogo
+Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
+:--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
+id        | Código da gravação        | SERIAL  | | Não     |       |       | PK    | Sim
+concluido | Situação se foi concluido | BOOLEAN | | Não     | FALSE |       |       | Não
+dataFim   | Data de conclusão         | DATE    | | Não     |       |       |       | Não
+
+### Projeto - Tabela que define os dados armazenados de um projeto
+Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
+:--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
+id         | Código do projeto                | SERIAL  |     | Não |                          |   | PK | Sim
+nome       | Nome do projeto                  | VARCHAR | 255 | Não |                          |   |    | Não
+area       | Area da sociedade do projeto     | VARCHAR | 55  | Não |                          |   |    | Não
+influencia | Nível de influencia na sociedade | INT     |     | Não | Não pode ser maior que 5 | 0 |    | Não
+
+### Comportamento - Tabela que define os dados armazenados em relação ao comportamento do jogador
+Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
+:--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
+id          | Código da gravação  | SERIAL  | | Não |       |                            | PK | Sim
+cliqueGeral    | Aceito ou recusado  | BOOLEAN | | Não | FALSE |                            |    | Não
+cliqueEmail   | Sucesso obtido      | INT     | | Não |   0   |                            |    | Não
+cliqueNavegador         | Dia do jogo         | INT     | | Não |       |                            |    | Não
+cliqueProjeto | Código da gravação  | SERIAL  | | Sim |       | Referência tabela gravação |    | Não
+cliqueTrabalho  | Código do projeto   | SERIAL  | | Sim |       | Referência tabela projeto  |    | Não
+cliqueComputador  | Código do projeto   | SERIAL  | | Sim |       | Referência tabela projeto  |    | Não
+
+
+
+
+
+
+
+
+
+### Desempenho - Tabela que define os dados armazenados dos desempenhos dos jogadores nos projetos
+Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
+:--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
+id          | Código da gravação  | SERIAL  | | Não |       |                            | PK | Sim
+situacao    | Aceito ou recusado  | BOOLEAN | | Não | FALSE |                            |    | Não
+progresso   | Sucesso obtido      | INT     | | Não |   0   |                            |    | Não
+dia         | Dia do jogo         | INT     | | Não |       |                            |    | Não
+id_gravacao | Código da gravação  | SERIAL  | | Sim |       | Referência tabela gravação |    | Não
+id_projeto  | Código do projeto   | SERIAL  | | Sim |       | Referência tabela projeto  |    | Não
+
