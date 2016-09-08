@@ -15,7 +15,7 @@ O jogo foi desenvolvido com a arquitetura Unity - Game Engine, em C#(C-Sharp), c
 
 ## Ferramentas utilizadas
 
-* Fluxo de gameplay do jogo - Gliffy - [acesse](https://www.gliffy.com)
 * Diagramas de caso de uso - Astah - [download](http://astah.net/download)
 * Gerenciamento do projeto - XMind - [download](http://www.xmind.net/download/)
 * Auxilio na ilustração do jogo - Gimp - [download](https://www.gimp.org/downloads/)
+* Modelagem do banco de dados - pgModeler - [acesse](http://pgmodeler.com.br/wiki/doku.php?id=installation)
