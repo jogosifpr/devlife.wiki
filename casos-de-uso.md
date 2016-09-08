@@ -8,6 +8,8 @@
 
 ## Modelo Entidade Relacionamento
 
+![banco](https://github.com/jogosifpr/devlife/blob/master/documentation/MER-Galactus.png)
+
 ## Detalhamento dos Casos de Uso
 
 1. [UC - Dialogar] (UC-Dialogar)
