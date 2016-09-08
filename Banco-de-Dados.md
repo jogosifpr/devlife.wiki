@@ -1,9 +1,3 @@
-<details> 
-  <summary>Q1: What is the best Language in the World? </summary>
-   A1: JavaScript 
-</details>
-
-
 # Modelo Entidade Relacionamento - DevLife
 
 ![MER-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/MER-DevLife.png)
@@ -16,11 +10,16 @@
 
 ## Dicionário de Dados
 
+<details> 
+<summary>Q1: What is the best Language in the World? </summary>
+
+</details>
 ### Permissão - Define as permissões dos jogadores
 Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
 :--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
 id        | Código da permissão  | SERIAL  |      | Não     |       |       | PK    | Sim
 nome      | Nome da permissão    | VARCHAR | 15   | Não     |       |       |       | Não
+
 
 ### Turma - Define as turmas que os jogadores são inseridos
 Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
