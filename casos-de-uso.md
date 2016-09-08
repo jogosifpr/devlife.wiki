@@ -6,10 +6,6 @@
 ## Sistema
 ![devlife.sistema](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-DevLife-System.png)
 
-## Modelo Entidade Relacionamento
-
-![banco](https://github.com/jogosifpr/devlife/blob/master/documentation/MER-Galactus.png)
-
 ## Detalhamento dos Casos de Uso
 
 1. [UC - Dialogar] (UC-Dialogar)
@@ -30,8 +26,6 @@
 
 ## Sistema
 ![galactus.sistema](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-System.png)
-
-## Modelo Entidade Relacionamento
 
 ## Detalhamento dos Casos de Uso
 
