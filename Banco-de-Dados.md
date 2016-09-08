@@ -12,14 +12,14 @@
 
 <details> 
 <summary>Q1: What is the best Language in the World? </summary>
-
 </details>
+```ruby
 ### Permissão - Define as permissões dos jogadores
 Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
 :--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
 id        | Código da permissão  | SERIAL  |      | Não     |       |       | PK    | Sim
 nome      | Nome da permissão    | VARCHAR | 15   | Não     |       |       |       | Não
-
+```
 
 ### Turma - Define as turmas que os jogadores são inseridos
 Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
