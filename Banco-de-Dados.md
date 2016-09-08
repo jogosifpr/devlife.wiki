@@ -1,8 +1,69 @@
-# Modelo Entidade Relacionamento - Dev Life
-
-| Campo | Descrição | Tipo | Nulo | Regra | Chave |
-|:------|:--------:|:--------:|:--------:|:--------:|:--------:|
-| Importar da tabela de bancos da lista-de-bancos.csvImportar da tabela de bancos da lista-de-bancos.csv | Importar da tabela de bancos da lista-de-bancos.csvImportar da tabela de bancos da lista-de-bancos.csv | Importar da tabela de bancos da lista-de-bancos.csvImportar da tabela de bancos da lista-de-bancos.csv | Importar da tabela de bancos da lista-de-bancos.csvImportar da tabela de bancos da lista-de-bancos.csv | Importar da tabela de bancos da lista-de-bancos.csvImportar da tabela de bancos da lista-de-bancos.csv | Importar da tabela de bancos da lista-de-bancos.csvImportar da tabela de bancos da lista-de-bancos.csv |
+<table style="width:21%;">
+<colgroup>
+<col width="12%" />
+<col width="8%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th align="left">A</th>
+<th align="left">B</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">C</td>
+<td align="left">D</td>
+</tr>
+<tr class="even">
+<td align="left">E</td>
+<td align="left">FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF</td>
+</tr>
+<tr class="even">
+<td align="left">E</td>
+<td align="left">FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF</td>
+</tr>
+<tr class="even">
+<td align="left">E</td>
+<td align="left">FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF</td>
+</tr>
+<tr class="even">
+<td align="left">E</td>
+<td align="left">FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF</td>
+</tr>
+<tr class="even">
+<td align="left">E</td>
+<td align="left">FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF</td>
+</tr>
+<tr class="even">
+<td align="left">E</td>
+<td align="left">FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF</td>
+</tr>
+<tr class="even">
+<td align="left">E</td>
+<td align="left">FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF</td>
+</tr>
+<tr class="even">
+<td align="left">E</td>
+<td align="left">FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF</td>
+</tr>
+<tr class="even">
+<td align="left">E</td>
+<td align="left">FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF</td>
+</tr>
+<tr class="even">
+<td align="left">E</td>
+<td align="left">FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF</td>
+</tr>
+<tr class="even">
+<td align="left">E</td>
+<td align="left">FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF</td>
+</tr>
+<tr class="even">
+<td align="left">E</td>
+<td align="left">FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF</td>
+</tr>
+</tbody>
+</table>
 
 
 ## Dicionário de Dados
