@@ -1,7 +1,7 @@
 ## Dicionário de Dados
 
 ### TABELA
-| Campo | Descrição | Tipo | Tam. | Nulo | Default | Regra | Chave | Unique |
+| Campo | Descrição | Tipo | Tamanho | Nulo | Default | Regra | Chave | Unique |
 |:------| :--------: | :--------------- | :--------------- | :--------------- | :--------------- | :--------------- | :--------------- | :--------------- |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 
@@ -12,6 +12,6 @@
 ## Dicionário de Dados
 
 ### Permissão
-| Campo | Descrição | Tipo | Tam. | Nulo | Default | Regra | Chave |
+| Campo | Descrição | Tipo | Tamanho | Nulo | Default | Regra | Chave |
 |:------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: |
 | 1234567890 | 1234567890 | 1234567890 | 1234567890 | 1234567890 | 1234567890 | 1234567890 | 1234567890 |
