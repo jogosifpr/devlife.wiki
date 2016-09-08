@@ -1,5 +1,7 @@
 ## Dicionário de Dados
 
+![MER-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/MER-DevLife.png)
+
 ### TABELA
 | Campo | Descrição | Tipo | Tamanho | Nulo | Default | Regra | Chave | Unique |
 |:------| :--------: | :--------------- | :--------------- | :--------------- | :--------------- | :--------------- | :--------------- | :--------------- |
