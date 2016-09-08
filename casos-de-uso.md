@@ -15,8 +15,6 @@
 
 # Diagrama de Caso de Uso Geral - Galactus
 
-<img src="https://github.com/jogosifpr/devlife/blob/master/documentation/user-case/Galactus.png" width="1024" height="549">
-
 ## Jogador
 ![galactus-geral][galactus.jogador]
 
