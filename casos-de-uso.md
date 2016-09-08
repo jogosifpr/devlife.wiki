@@ -28,7 +28,7 @@
 1. [UC - ] (uc-nome)
 1. [UC - ] (uc-nome)
 
-[devlife.jogador]:https://github.com/jogosifpr/devlife/blob/master/documentation/user-case/Dev-Life-Player.png 
-[devlife.sistema]:https://github.com/jogosifpr/devlife/blob/master/documentation/user-case/Dev-Life-System.png
-[galactus.jogador]:https://github.com/jogosifpr/devlife/blob/master/documentation/user-case/Galactus-Player.png 
-[galactus.sistema]:https://github.com/jogosifpr/devlife/blob/master/documentation/user-case/Galactus-System.png
+[devlife.jogador]:https://github.com/jogosifpr/devlife/blob/master/documentation/UC-DevLife-Player.png 
+[devlife.sistema]:https://github.com/jogosifpr/devlife/blob/master/documentation/UC-DevLife-System.png
+[galactus.jogador]:https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-Player.png 
+[galactus.sistema]:https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-System.png
