@@ -4,6 +4,12 @@
 
 ## Dicionário de Dados
 
+<details>
+<summary>Tutorial - Define as instruções que serão exibidas para os jogadores</summary>
+![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/TABLE-DevLife-Tutorial.png)     
+</details>
+
+<!--
 ### Tutorial - Define as instruções que serão exibidas para os jogadores
 Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
 :--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
@@ -50,13 +56,14 @@ corpo      | Corpo do e-mail    | VARCHAR | 255 | Não | |                      
 data       | Dia do envio       | INTEGER |     | Não | |                           |    | Não
 id_projeto | Código do projeto  | SERIAL  |     | Não | | Referência tabela projeto |    | Não
 id_noticia | Código da notícia  | SERIAL  |     | Não | | Referência tabela noticia |    | Não
-
+-->
 # Modelo Entidade Relacionamento - Galactus
 
 ![MER-Galactus](https://github.com/jogosifpr/devlife/blob/master/documentation/MER-Galactus.png)
 
 ## Dicionário de Dados
 
+<!--
 ### Permissão - Define as permissões dos jogadores
 Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
 :--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
@@ -127,3 +134,4 @@ progresso   | Sucesso obtido       | INTEGER | | Não |   0   |                 
 dia         | Dia do jogo          | INTEGER | | Não |       |                            |    | Não
 id_gravacao | Código da gravação   | SERIAL  | | Sim |       | Referência tabela gravacao |    | Não
 id_projeto  | Código do projeto    | SERIAL  | | Sim |       | Referência tabela projeto  |    | Não
+-->
