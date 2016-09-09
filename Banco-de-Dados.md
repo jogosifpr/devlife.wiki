@@ -25,7 +25,7 @@ texto     | Texto da notícia  | VARCHAR | 255 | Não | | |    | Não
 ### Diálogo - Define os diálogos que serão exibidas para os jogadores
 Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
 :--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
-id         | Código da diálogo  | SERIAL  |     | Não | | | PK | Sim
+id         | Código do diálogo  | SERIAL  |     | Não | | | PK | Sim
 personagem | Nome do personagem | VARCHAR | 15  | Não | | |    | Não
 texto      | Texto do diálogo   | VARCHAR | 255 | Não | | |    | Não
 foto       | Foto do personagem | BYTEA   |     | Não | | |    | Não
@@ -35,7 +35,7 @@ Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | 
 :--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
 id          | Código do projeto    | SERIAL  |    | Não |       |                           | PK | Sim
 titulo      | Título do projeto    | VARCHAR | 15 | Não |       |                           |    | Não
-descrição   | Descrição do projeto | VARCHAR | 25 | Não |       |                           |    | Não
+descricao   | Descrição do projeto | VARCHAR | 25 | Não |       |                           |    | Não
 tempo       | Prazo para entregar  | INTEGER |    | Não |       |                           |    | Não
 dificuldade | Nível de dificuldade | VARCHAR | 10 | Não |       |                           |    | Não
 valor       | Valor do projeto     | INTEGER |    | Não |       |                           |    | Não
