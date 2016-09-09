@@ -5,7 +5,27 @@
 ## Dicionário de Dados
 
 <details>
-<summary>Tutorial - Define as instruções que serão exibidas para os jogadores</summary>
+<summary>Tutorial - Define as instruções que serão exibidas para os jogadores (Clique)</summary>
+![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/TABLE-DevLife-Tutorial.png)     
+</details>
+
+<details>
+<summary>Notícia - Define as notícias que serão exibidas para os jogadores (Clique)</summary>
+![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/TABLE-DevLife-Tutorial.png)     
+</details>
+
+<details>
+<summary>Diálogo - Define os diálogos que serão exibidas para os jogadores (Clique)</summary>
+![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/TABLE-DevLife-Tutorial.png)     
+</details>
+
+<details>
+<summary>Projeto - Define os projetos que serão exibidos para os jogadores (Clique)</summary>
+![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/TABLE-DevLife-Tutorial.png)     
+</details>
+
+<details>
+<summary>E-mail - Define os e-mail que serão exibidos para os jogadores (Clique)</summary>
 ![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/TABLE-DevLife-Tutorial.png)     
 </details>
 
