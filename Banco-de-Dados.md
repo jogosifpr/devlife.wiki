@@ -46,12 +46,12 @@ id_dialogo  | Código do diálogo    | SERIAL  |    | Não |       | Referência
 ### E-mail - Define os e-mail que serão exibidos para os jogadores
 Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
 :--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
-id         | Código da e-mail   | SERIAL  |     | Não | |                           | PK | Sim
+id         | Código do e-mail   | SERIAL  |     | Não | |                           | PK | Sim
 assunto    | Titulo do e-mail   | VARCHAR | 25  | Não | |                           |    | Não
 remetente  | Texto da e-mail    | VARCHAR | 15  | Não | |                           |    | Não
 endereco   | Texto da e-mail    | VARCHAR | 25  | Não | |                           |    | Não
 perfil     | Dados do remetente | VARCHAR | 25  | Não | |                           |    | Não
-corpo      | Corpo de e-mail    | VARCHAR | 255 | Não | |                           |    | Não
+corpo      | Corpo do e-mail    | VARCHAR | 255 | Não | |                           |    | Não
 data       | Dia do e-mail      | INTEGER |     | Não | |                           |    | Não
 id_projeto | Código do projeto  | SERIAL  |     | Não | | Referência tabela projeto |    | Não
 id_noticia | Código da notícia  | SERIAL  |     | Não | | Referência tabela noticia |    | Não
