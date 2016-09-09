@@ -7,15 +7,15 @@
 ### Tutorial - Define as instruções que serão exibidas para os jogadores
 Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
 :--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
-id        | Código da tutorial | SERIAL  |     | Não | | | PK | Sim
+id        | Código do tutorial | SERIAL  |     | Não | | | PK | Sim
 texto     | texto do tutorial  | VARCHAR | 55  | Não | | |    | Não
 
 ### Notícia - Define as notícias que serão exibidas para os jogadores
 Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
 :--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
-id        | Código da notícia | SERIAL  |     | Não | | | PK | Sim
-titulo    | titulo da notícia | VARCHAR | 15  | Não | | |    | Não
-texto     | texto da notícia  | VARCHAR | 255 | Não | | |    | Não
+id        | Código da noticia | SERIAL  |     | Não | | | PK | Sim
+titulo    | titulo da noticia | VARCHAR | 15  | Não | | |    | Não
+texto     | texto da noticia  | VARCHAR | 255 | Não | | |    | Não
 
 ### Diálogo - Define os diálogos que serão exibidas para os jogadores
 Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
