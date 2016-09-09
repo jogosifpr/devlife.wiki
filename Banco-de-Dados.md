@@ -83,6 +83,41 @@ id_noticia | Código da notícia  | SERIAL  |     | Não | | Referência tabela 
 
 ## Dicionário de Dados
 
+<details>
+<summary>Permissão - Define as permissões dos jogadores (Clique)</summary>
+![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/TABLE-Galactus-Permissao.png)     
+</details>
+
+<details>
+<summary>### Turma - Define as turmas que os jogadores são inseridos (Clique)</summary>
+![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/TABLE-Galactus-Turma.png)     
+</details>
+
+<details>
+<summary>Jogador - Define os dados dos jogadores (Clique)</summary>
+![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/TABLE-Galactus-Jogador.png)     
+</details>
+
+<details>
+<summary>Gravação - Define o histórico do jogo (Clique)</summary>
+![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/TABLE-Galactus-Gravacao.png)     
+</details>
+
+<details>
+<summary>Projeto - Define os dados de um projeto (Clique)</summary>
+![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/TABLE-Galactus-Projeto.png)     
+</details>
+
+<details>
+<summary>Comportamento - Define os dados em relação ao comportamento do jogador (Clique)</summary>
+![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/TABLE-Galactus-Comportamento.png)     
+</details>
+
+<details>
+<summary>Desempenho - Define os desempenhos dos jogadores nos projetos (Clique)</summary>
+![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/TABLE-Galactus-Desempenho.png)     
+</details>
+
 <!--
 ### Permissão - Define as permissões dos jogadores
 Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
