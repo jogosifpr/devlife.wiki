@@ -83,7 +83,7 @@ id             | Código do jogador   | SERIAL  |     | Não | |                
 nome           | Nome do jogador     | VARCHAR | 255 | Não | |                             |    | Não
 email          | E-mail (login)      | VARCHAR | 255 | Não | |                             |    | Não
 senha          | Senha do jogador    | VARCHAR | 255 | Não | |                             |    | Não
-dataNascimento | data de nascimento  | DATE    |     | Não | |                             |    | Não
+dataNascimento | Data de nascimento  | DATE    |     | Não | |                             |    | Não
 cidade         | Cidade do jogador   | VARCHAR | 255 | Não | |                             |    | Não
 estado         | Estado do jogador   | VARCHAR | 255 | Não | |                             |    | Não
 id_permissao   | Código da permissão | SERIAL  |     | Não | | Referência tabela permissao |    | Não
@@ -94,7 +94,7 @@ id_turma       | Código da turma     | SERIAL  |     | Sim | | Referência tabe
 Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
 :--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
 id        | Código da gravação        | SERIAL  | | Não     |       |       | PK    | Sim
-concluido | Situação se foi concluido | BOOLEAN | | Não     | FALSE |       |       | Não
+concluido | Se foi concluído ou não   | BOOLEAN | | Não     | FALSE |       |       | Não
 dataFim   | Data de conclusão         | DATE    | | Não     |       |       |       | Não
 
 ### Projeto - Define os dados de um projeto
@@ -102,31 +102,31 @@ Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | 
 :--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
 id         | Código do projeto                | SERIAL  |     | Não |   |                          | PK | Sim
 nome       | Nome do projeto                  | VARCHAR | 255 | Não |   |                          |    | Não
-area       | Area da sociedade do projeto     | VARCHAR | 55  | Não |   |                          |    | Não
-influencia | Nível de influencia na sociedade | INTEGER |     | Não | 0 | Não pode ser maior que 5 |    | Não
+area       | Área da sociedade do projeto     | VARCHAR | 55  | Não |   |                          |    | Não
+influencia | Nível de influência na sociedade | INTEGER |     | Não | 0 | Não pode ser maior que 5 |    | Não
 
 ### Comportamento - Define os dados em relação ao comportamento do jogador
 Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
 :--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
-id               | Código da comportamento             | SERIAL    | | Não |   | | PK | Sim
-cliqueGeral      | Quantidade de cliques no jogo       | INTEGER   | | Não | 0 | |    | Não
-cliqueEmail      | Quantidade de cliques no e-mail     | INTEGER   | | Não | 0 | |    | Não
-cliqueNavegador  | Quantidade de cliques no navegador  | INTEGER   | | Não | 0 | |    | Não
-cliqueProjeto    | Quantidade de cliques nos projetos  | INTEGER   | | Não | 0 | |    | Não
-cliqueTrabalho   | Quantidade de cliques no trabalho   | INTEGER   | | Não | 0 | |    | Não
-cliqueComputador | Quantidade de cliques no computador | INTEGER   | | Não | 0 | |    | Não
-dinheiro         | Quantidade de dinheiro do jogador   | INTEGER   | | Não | 0 | |    | Não
-despesa          | Quantidade de dívida do jogador     | INTEGER   | | Não | 0 | |    | Não
-socializacao     | Nível de socialização(de 0 a 3)     | INTEGER   | | Não |   | |    | Não
-dia              | Dia do jogo                         | INTEGER   | | Não |   | |    | Não 
-tempoDia         | Tempo para passar o dia em segundos | INTEGER   | | Não |   | |    | Não
-tempoJogo        | Tempo que foi levado para terminar  | TIME      | | Sim |   | |    | Não
-data             | Data e hora interação (tempo real)  | TIMESTAMP | | Não |   | |    | Não
+id               | Código da comportamento                | SERIAL    | | Não |   | | PK | Sim
+cliqueGeral      | Quantidade de cliques no jogo          | INTEGER   | | Não | 0 | |    | Não
+cliqueEmail      | Quantidade de cliques no e-mail        | INTEGER   | | Não | 0 | |    | Não
+cliqueNavegador  | Quantidade de cliques no navegador     | INTEGER   | | Não | 0 | |    | Não
+cliqueProjeto    | Quantidade de cliques nos projetos     | INTEGER   | | Não | 0 | |    | Não
+cliqueTrabalho   | Quantidade de cliques no trabalho      | INTEGER   | | Não | 0 | |    | Não
+cliqueComputador | Quantidade de cliques no computador    | INTEGER   | | Não | 0 | |    | Não
+dinheiro         | Quantidade de dinheiro do jogador      | INTEGER   | | Não | 0 | |    | Não
+despesa          | Quantidade de dívida do jogador        | INTEGER   | | Não | 0 | |    | Não
+socializacao     | Nível de socialização(de 0 a 3)        | INTEGER   | | Não |   | |    | Não
+dia              | Dia do jogo                            | INTEGER   | | Não |   | |    | Não 
+tempoDia         | Tempo(segundos) para passar o dia      | INTEGER   | | Não |   | |    | Não
+tempoJogo        | Tempo que foi levado para terminar     | TIME      | | Sim |   | |    | Não
+data             | Data e hora da interação (tempo real)  | TIMESTAMP | | Não |   | |    | Não
 
 ### Desempenho - Define os desempenhos dos jogadores nos projetos
 Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
 :--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
-id          | Código da desempenho | SERIAL  | | Não |       |                            | PK | Sim
+id          | Código do desempenho | SERIAL  | | Não |       |                            | PK | Sim
 situacao    | Aceito ou recusado   | BOOLEAN | | Não | FALSE |                            |    | Não
 progresso   | Sucesso obtido       | INTEGER | | Não |   0   |                            |    | Não
 dia         | Dia do jogo          | INTEGER | | Não |       |                            |    | Não
