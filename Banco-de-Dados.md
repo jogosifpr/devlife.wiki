@@ -1,15 +1,3 @@
-<style>
-#foo {color: red}
-</style>
-
-<p id="foo">foo</p>
-
-<p style="color: blue">bar</p>
-
-<details> 
-<summary>Q1: What is the best Language in the World? </summary>
-</details>
-
 # Modelo Entidade Relacionamento - DevLife
 
 ![MER-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/MER-DevLife.png)
