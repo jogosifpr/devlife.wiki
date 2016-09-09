@@ -4,6 +4,53 @@
 
 ## Dicionário de Dados
 
+### Tutorial - Define as instruções que serão exibidas para os jogadores
+Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
+:--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
+id        | Código da tutorial | SERIAL  |     | Não | | | PK | Sim
+texto     | texto do tutorial  | VARCHAR | 55  | Não | | |    | Não
+
+### Notícia - Define as notícias que serão exibidas para os jogadores
+Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
+:--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
+id        | Código da notícia | SERIAL  |     | Não | | | PK | Sim
+titulo    | titulo da notícia | VARCHAR | 15  | Não | | |    | Não
+texto     | texto da notícia  | VARCHAR | 255 | Não | | |    | Não
+
+### Diálogo - Define os diálogos que serão exibidas para os jogadores
+Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
+:--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
+id         | Código da notícia  | SERIAL  |     | Não | | | PK | Sim
+personagem | nome do personagem | VARCHAR | 15  | Não | | |    | Não
+texto      | texto do diálogo   | VARCHAR | 255 | Não | | |    | Não
+foto       | foto do personagem | BYTEA   |     | Não | | |    | Não
+
+### Projeto - Define os projetos que serão exibidos para os jogadores
+Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
+:--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
+id          | Código do projeto    | SERIAL  |    | Não |       |                           | PK | Sim
+titulo      | Titulo do projeto    | VARCHAR | 15 | Não |       |                           |    | Não
+descrição   | Descrição do projeto | VARCHAR | 25 | Não |       |                           |    | Não
+tempo       | Prazo para entregar  | INTEGER |    | Não |       |                           |    | Não
+dificuldade | Nível de dificuldade | VARCHAR | 10 | Não |       |                           |    | Não
+valor       | Valor do projeto     | INTEGER |    | Não |       |                           |    | Não
+influencia  | Positivo ou negativo | BOOLEAN |    | Não | FALSE |                           |    | Não
+id_noticia  | Código da Notícia    | SERIAL  |    | Não |       | Referência tabela noticia |    | Não
+id_dialogo  | Código do Diálogo    | SERIAL  |    | Não |       | Referência tabela dialogo |    | Não
+
+### E-mail - Define os e-mail que serão exibidos para os jogadores
+Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
+:--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
+id         | Código da notícia  | SERIAL  |     | Não | |                           | PK | Sim
+assunto    | Titulo da notícia  | VARCHAR | 25  | Não | |                           |    | Não
+remetente  | Texto da notícia   | VARCHAR | 15  | Não | |                           |    | Não
+endereco   | Texto da notícia   | VARCHAR | 25  | Não | |                           |    | Não
+perfil     | Dados do remetente | VARCHAR | 25  | Não | |                           |    | Não
+corpo      | Corpo de texto     | VARCHAR | 255 | Não | |                           |    | Não
+data       | Dia do e-mail      | INTEGER |     | Não | |                           |    | Não
+id_projeto | Código do Projeto  | SERIAL  |     | Não | | Referência tabela projeto |    | Não
+id_noticia | Código da Notícia  | SERIAL  |     | Não | | Referência tabela noticia |    | Não
+
 # Modelo Entidade Relacionamento - Galactus
 
 ![MER-Galactus](https://github.com/jogosifpr/devlife/blob/master/documentation/MER-Galactus.png)
@@ -12,21 +59,20 @@
 
 <details> 
 <summary>Q1: What is the best Language in the World? </summary>
-```java
+</details>
+
 ### Permissão - Define as permissões dos jogadores
 Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
 :--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
 id        | Código da permissão  | SERIAL  |      | Não     |       |       | PK    | Sim
 nome      | Nome da permissão    | VARCHAR | 15   | Não     |       |       |       | Não
-```
-</details>
 
 ### Turma - Define as turmas que os jogadores são inseridos
 Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
 :--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
 id        | Código da turma      | SERIAL  |      | Não     |       |       | PK    | Sim
 nome      | Nome da turma        | VARCHAR | 55   | Não     |       |       |       | Não
-ano       | Ano da turma         | INT     |      | Não     |       |       |       | Não
+ano       | Ano da turma         | INTEGER |      | Não     |       |       |       | Não
 serial    | Serial de inscrição  | VARCHAR | 255  | Não     |       |       | Não   |
 
 ### Jogador - Define os dados dos jogadores
@@ -56,23 +102,23 @@ Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | 
 id         | Código do projeto                | SERIAL  |     | Não |   |                          | PK | Sim
 nome       | Nome do projeto                  | VARCHAR | 255 | Não |   |                          |    | Não
 area       | Area da sociedade do projeto     | VARCHAR | 55  | Não |   |                          |    | Não
-influencia | Nível de influencia na sociedade | INT     |     | Não | 0 | Não pode ser maior que 5 |    | Não
+influencia | Nível de influencia na sociedade | INTEGER |     | Não | 0 | Não pode ser maior que 5 |    | Não
 
 ### Comportamento - Define os dados em relação ao comportamento do jogador
 Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
 :--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
 id               | Código da gravação                  | SERIAL    | | Não |   | | PK | Sim
-cliqueGeral      | Quantidade de cliques no jogo       | INT       | | Não | 0 | |    | Não
-cliqueEmail      | Quantidade de cliques no e-mail     | INT       | | Não | 0 | |    | Não
-cliqueNavegador  | Quantidade de cliques no navegador  | INT       | | Não | 0 | |    | Não
-cliqueProjeto    | Quantidade de cliques nos projetos  | INT       | | Não | 0 | |    | Não
-cliqueTrabalho   | Quantidade de cliques no trabalho   | INT       | | Não | 0 | |    | Não
-cliqueComputador | Quantidade de cliques no computador | INT       | | Não | 0 | |    | Não
-dinheiro         | Quantidade de dinheiro do jogador   | INT       | | Não | 0 | |    | Não
-despesa          | Quantidade de dívida do jogador     | INT       | | Não | 0 | |    | Não
-socializacao     | Nível de socialização(de 0 a 3)     | INT       | | Não |   | |    | Não
-dia              | Dia do jogo                         | INT       | | Não |   | |    | Não 
-tempoDia         | Tempo para passar o dia em segundos | INT       | | Não |   | |    | Não
+cliqueGeral      | Quantidade de cliques no jogo       | INTEGER   | | Não | 0 | |    | Não
+cliqueEmail      | Quantidade de cliques no e-mail     | INTEGER   | | Não | 0 | |    | Não
+cliqueNavegador  | Quantidade de cliques no navegador  | INTEGER   | | Não | 0 | |    | Não
+cliqueProjeto    | Quantidade de cliques nos projetos  | INTEGER   | | Não | 0 | |    | Não
+cliqueTrabalho   | Quantidade de cliques no trabalho   | INTEGER   | | Não | 0 | |    | Não
+cliqueComputador | Quantidade de cliques no computador | INTEGER   | | Não | 0 | |    | Não
+dinheiro         | Quantidade de dinheiro do jogador   | INTEGER   | | Não | 0 | |    | Não
+despesa          | Quantidade de dívida do jogador     | INTEGER   | | Não | 0 | |    | Não
+socializacao     | Nível de socialização(de 0 a 3)     | INTEGER   | | Não |   | |    | Não
+dia              | Dia do jogo                         | INTEGER   | | Não |   | |    | Não 
+tempoDia         | Tempo para passar o dia em segundos | INTEGER   | | Não |   | |    | Não
 tempoJogo        | Tempo que foi levado para terminar  | TIME      | | Sim |   | |    | Não
 data             | Data e hora interação (tempo real)  | TIMESTAMP | | Não |   | |    | Não
 
@@ -81,7 +127,7 @@ Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | 
 :--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
 id          | Código da gravação  | SERIAL  | | Não |       |                            | PK | Sim
 situacao    | Aceito ou recusado  | BOOLEAN | | Não | FALSE |                            |    | Não
-progresso   | Sucesso obtido      | INT     | | Não |   0   |                            |    | Não
-dia         | Dia do jogo         | INT     | | Não |       |                            |    | Não
+progresso   | Sucesso obtido      | INTEGER | | Não |   0   |                            |    | Não
+dia         | Dia do jogo         | INTEGER | | Não |       |                            |    | Não
 id_gravacao | Código da gravação  | SERIAL  | | Sim |       | Referência tabela gravação |    | Não
 id_projeto  | Código do projeto   | SERIAL  | | Sim |       | Referência tabela projeto  |    | Não
