@@ -47,7 +47,7 @@ remetente  | Dono do e-mail     | VARCHAR | 15  | Não | |                      
 endereco   | Endereço do e-mail | VARCHAR | 25  | Não | |                           |    | Não
 perfil     | Dados do remetente | VARCHAR | 25  | Não | |                           |    | Não
 corpo      | Corpo do e-mail    | VARCHAR | 255 | Não | |                           |    | Não
-data       | Dia do e-mail      | INTEGER |     | Não | |                           |    | Não
+data       | Dia do envio       | INTEGER |     | Não | |                           |    | Não
 id_projeto | Código do projeto  | SERIAL  |     | Não | | Referência tabela projeto |    | Não
 id_noticia | Código da notícia  | SERIAL  |     | Não | | Referência tabela noticia |    | Não
 
