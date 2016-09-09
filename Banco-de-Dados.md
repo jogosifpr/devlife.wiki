@@ -1,4 +1,4 @@
-<table>
+<table style="display:none;">
   <tr>
     <th>Campo</th>
     <th>Descrição</th>
