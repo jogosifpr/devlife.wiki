@@ -89,7 +89,7 @@ id_noticia | Código da notícia  | SERIAL  |     | Não | | Referência tabela 
 </details>
 
 <details>
-<summary>### Turma - Define as turmas que os jogadores são inseridos (Clique)</summary>
+<summary>Turma - Define as turmas que os jogadores são inseridos (Clique)</summary>
 ![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/TABLE-Galactus-Turma.png)     
 </details>
 
