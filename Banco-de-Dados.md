@@ -1,3 +1,39 @@
+<table>
+  <tr>
+    <th>Campo</th>
+    <th>Descrição</th>
+    <th>Tipo</th>
+    <th>Tamanho</th>
+    <th>Nulo</th>
+    <th>Default</th>
+    <th>Regra</th>
+    <th>Chave</th>
+    <th>Unique</th>
+  </tr>
+  <tr>
+    <td>id</td>
+    <td>Código do tutorial</td>
+    <td>SERIAL</td>
+    <td>Não</td>
+    <td>PK</td>
+    <td>Sim</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+<tr>
+    <td>id</td>
+    <td>Código do tutorial</td>
+    <td>SERIAL</td>
+    <td>Não</td>
+    <td>PK</td>
+    <td>Sim</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
 # Modelo Entidade Relacionamento - DevLife
 
 ![MER-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/MER-DevLife.png)
