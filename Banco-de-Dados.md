@@ -103,7 +103,7 @@ influencia | Nível de influência na sociedade | INTEGER |     | Não | 0 | Nã
 ### Comportamento - Define os dados em relação ao comportamento do jogador
 Campo     | Descrição   | Tipo   | Tamanho | Nulo | Default | Regra | Chave | Unique
 :--------:|:-----------:|:------:|:-------:|:----:|:-------:|:-----:|:-----:|:------: 
-id               | Código da comportamento                | SERIAL    | | Não |   | | PK | Sim
+id               | Código do comportamento                | SERIAL    | | Não |   | | PK | Sim
 cliqueGeral      | Quantidade de cliques no jogo          | INTEGER   | | Não | 0 | |    | Não
 cliqueEmail      | Quantidade de cliques no e-mail        | INTEGER   | | Não | 0 | |    | Não
 cliqueNavegador  | Quantidade de cliques no navegador     | INTEGER   | | Não | 0 | |    | Não
@@ -127,9 +127,3 @@ progresso   | Sucesso obtido       | INTEGER | | Não |   0   |                 
 dia         | Dia do jogo          | INTEGER | | Não |       |                            |    | Não
 id_gravacao | Código da gravação   | SERIAL  | | Sim |       | Referência tabela gravacao |    | Não
 id_projeto  | Código do projeto    | SERIAL  | | Sim |       | Referência tabela projeto  |    | Não
-
-<style>
-    .markdown-body table {
-         display: none;
-    }
-</style>
