@@ -132,3 +132,13 @@ progresso   | Sucesso obtido       | INTEGER | | Não |   0   |                 
 dia         | Dia do jogo          | INTEGER | | Não |       |                            |    | Não
 id_gravacao | Código da gravação   | SERIAL  | | Sim |       | Referência tabela gravacao |    | Não
 id_projeto  | Código do projeto    | SERIAL  | | Sim |       | Referência tabela projeto  |    | Não
+
+<style>
+    .markdown-body {
+        box-sizing: border-box;
+        min-width: 200px;
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 45px;
+    }
+</style>
