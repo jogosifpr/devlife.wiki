@@ -134,11 +134,7 @@ id_gravacao | Código da gravação   | SERIAL  | | Sim |       | Referência ta
 id_projeto  | Código do projeto    | SERIAL  | | Sim |       | Referência tabela projeto  |    | Não
 
 <style>
-    .markdown-body {
-        box-sizing: border-box;
-        min-width: 200px;
-        max-width: 980px;
-        margin: 0 auto;
-        padding: 45px;
+    .markdown-body table {
+         display: none;
     }
 </style>
