@@ -26,7 +26,17 @@ Para acessar esse caso de uso o jogador deve estar com seu controle desbloqueado
 
 #### A01 - Relógio
 
+| **[ator]**        | **[sistema]**       |
+| :---------------- |:------------------- |
+|F1. Esse fluxo alternativo inicia quando o jogador aciona o caso de uso [Dormir](UC-Dormir), e o sistema está processando animação de transição de período do tempo.| |
+| | F2. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Verifica qual período o jogo se encontra, sendo eles:<ul><li>**Manhã**;</li><li>**Tarde**;</li><li>**Noite**;</li><li>**Madrugada**.</li></ul></li><li>Realiza transição para o próximo período no relógio, de forma sequencial;</li><li>Atualiza o relógio.</li></ul> Em seguida finaliza este caso de uso. |
+
 #### A02 - Webservice
+
+| **[ator]**        | **[sistema]**       |
+| :---------------- |:------------------- |
+|F1. Esse fluxo alternativo inicia quando o jogador aciona o caso de uso [Dormir](UC-Dormir), e o sistema está processando animação de transição de período do tempo.| |
+| | F2. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Verifica se período o jogo é madrugada, no qual é realizado transição de um dia para outro;</li><li>Realiza o envio dos dados via webservice; ([E01][e01])</li><li>Reinicia os dados enviados para o próximo envio.</li></ul> Em seguida finaliza este caso de uso. |
 
 ### Fluxo de exceção
 
@@ -51,7 +61,7 @@ A conclusão deste caso de uso permite ao jogador realizar ação de dormir, res
 
 1. O sistema deve considerar um ciclo do dia, a transição do período da **Manhã**, **Tarde**, **Noite**, **Madrugada**.
 1. O sistema deve permitir o envio de dados via webservice, somente quando houver transição de um dia para outro.
-1. O sistema deve incrementar o dia a cada ciclo do dia que foi realizado.
+1. O sistema deve incrementar o dia, após realizar um ciclo do dia.
 
 [a01]: UC-Dormir#a01-relogio
 [a02]: UC-Dormir#a02-webservice
