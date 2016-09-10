@@ -63,4 +63,4 @@ A conclusão deste caso de uso permite ao jogador realizar leitura do diálogo n
 [a02]: UC-Dialogar#a02-voltar
 [a03]: UC-Dialogar#a03-finalizar-dialogo
 
-[e01]: uc-documentos-do-fornecedor#e01-sem-resultados
+[e01]: UC-Dialogar#e01-sem-resultados
