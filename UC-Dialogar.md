@@ -1,4 +1,4 @@
-# Caso de uso - Diálogo entre os personagens do jogo
+# Caso de uso - Diálogo entre os personagens
 - - - - 
 ## Descrição
 
