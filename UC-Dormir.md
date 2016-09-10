@@ -1,0 +1,59 @@
+# Caso de uso - Ação de Dormir
+- - - - 
+## Descrição
+
+Este caso de uso tem a finalidade de apresentar a funcionalidade de dormir. Essa funcionalidade é composta por controle de status do dia, envio de dados via webservice e restauração dos pontos de energia do jogador.
+
+## Atores Relacionados
+
+1. Jogador: ator responsável por executar o caso de uso.
+2. Webservice: ator responsável por enviar os dados relacionados ao comportamento e desempenho do jogador.
+
+## Pré-condição
+
+Para acessar esse caso de uso o jogador deve estar com seu controle desbloqueado, estar dentro do campo de colisão da cama, e ter executado ação da tecla space/espaço.
+
+## Fluxo de Eventos
+
+### Fluxo Básico
+
+| **[ator]**        | **[sistema]**       |
+| :---------------- |:------------------- |
+| F1. O caso de uso inicia quando o jogador aciona o caso de uso [Dormir](UC-Dormir). |  |
+| | F2. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Bloqueio dos movimentos do jogador;</li><li>Inicia animação de transição de período do tempo, durante o processo da animação é realizado: <ul><li>Troca do perído do relógio; ([A01][a01])</li><li>Realiza o envio dos dados do comportamento e desempenho do jogador via webservice para aplicação Galactus.</li></ul></li><li>Restaura os pontos de energia do jogador;</li></ul> Após o fim da animação de transição de período é realizado o desbloqueio dos movimentos do jogador, em seguida, é finalizado este caso de uso. |
+
+### Fluxo Alternativo
+
+#### A01 - Relógio
+
+#### A02 - Webservice
+
+### Fluxo de exceção
+
+#### E01 - Sem conexão com aplicação
+
+O sistema, ao identificar a inexistência de conectividade com aplicação Galactus, desconsidera os dados enviados, em seguida, reinicia as informações coletadas e retorna para o caso de uso.
+
+## Pós-Condição
+
+A conclusão deste caso de uso permite ao jogador realizar ação de dormir, restaurando seus pontos de energia, e realizar o envio das informações coletadas pelo webservice ao longo de cada dia do jogo.
+
+## Fluxo de status de transição de tempo ao dormir.
+
+![uc.status.dormir](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-DevLife-Status-Movimentar.png)
+
+1. **Manhã**: É o status inicial do dia.
+1. **Tarde**: É o status definido quando o dia está em no segundo período.
+1. **Noite**: É o status definido quando o dia está no terceiro período.
+1. **Madrugada**: É o status final do dia.
+
+## Regras do Negócio
+
+1. O sistema não deve permitir que o jogador ultrapasse as paredes do jogo.
+1. O sistema não deve permitir que seja executado mais de uma animação simultaneamente.
+1. O sistema interpreta como jogador ausente quando ultrapassar 2 minutos de jogo sem interação.
+
+[a01]: UC-Dormir#a01-relogio
+[a02]: UC-Dormir#a02-webservice
+
+[e01]: UC-Dormir#e01-sem-conexao-com-aplicacao
