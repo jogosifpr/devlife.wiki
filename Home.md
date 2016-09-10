@@ -1,4 +1,4 @@
-# Dev Life - Programação Consciente
+# Projeto Integrador II
 
 ## Orientações iniciais
 
