@@ -2,7 +2,7 @@
 - - - - 
 ## Descrição
 
-Este caso de uso tem a finalidade de apresentar a funcionalidade de dialogar. Essa funcionalidade é composta por identificação do personagem e texto, de acordo com a leitura do arquivo XML contendo o dialogo.
+Este caso de uso tem a finalidade de apresentar a funcionalidade de dialogar. Essa funcionalidade é composta por identificação do personagem e mensagem, de acordo com a leitura do arquivo XML contendo o dialogo.
 
 ## Atores Relacionados
 
