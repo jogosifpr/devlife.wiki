@@ -20,7 +20,7 @@ Para acessar esse caso de uso o jogador deve estar com seu controle desbloqueado
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | F1. O caso de uso inicia quando o jogador aciona o caso de uso [Dormir](UC-Dormir). |  |
-| | F2. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Bloqueio dos movimentos do jogador;</li><li>Inicia animação de transição de período do tempo, durante o processo da animação é realizado: <ul><li>Troca do perído do relógio; ([A01][a01])</li><li>Realiza o envio dos dados do comportamento e desempenho do jogador via webservice para aplicação Galactus.</li></ul></li><li>Restaura os pontos de energia do jogador;</li></ul> Após o fim da animação de transição de período é realizado o desbloqueio dos movimentos do jogador, em seguida, é finalizado este caso de uso. |
+| | F2. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Bloqueio dos movimentos do jogador;</li><li>Inicia animação de transição de período do tempo, durante o processo da animação é realizado: <ul><li>Troca do perído do relógio; ([A01][a01])</li><li>Realiza o envio dos dados do comportamento e desempenho do jogador via webservice para aplicação Galactus. ([A02][a02])</li></ul></li><li>Restaura os pontos de energia do jogador;</li></ul> Após o fim da animação de transição de período é realizado o desbloqueio dos movimentos do jogador, em seguida, é finalizado este caso de uso. |
 
 ### Fluxo Alternativo
 
@@ -49,9 +49,9 @@ A conclusão deste caso de uso permite ao jogador realizar ação de dormir, res
 
 ## Regras do Negócio
 
-1. O sistema não deve permitir que o jogador ultrapasse as paredes do jogo.
-1. O sistema não deve permitir que seja executado mais de uma animação simultaneamente.
-1. O sistema interpreta como jogador ausente quando ultrapassar 2 minutos de jogo sem interação.
+1. O sistema deve considerar um ciclo do dia, a transição do período da **manhã**,**tarde**,**noite**,**madrugada**.
+1. O sistema deve permitir o envio de dados via webservice, somente quando houver transição de um dia para outro.
+1. O sistema deve incrementar o dia a cada ciclo do dia que foi realizado.
 
 [a01]: UC-Dormir#a01-relogio
 [a02]: UC-Dormir#a02-webservice
