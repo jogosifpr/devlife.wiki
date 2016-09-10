@@ -21,7 +21,7 @@ Para acessar esse caso de uso o jogador deve estar dentro do campo de colisão d
 | F1. O caso de uso inicia quando o jogador aciona o caso de uso [Dialogar](UC-Dialogar). |  |
 | | F2. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Bloqueio dos movimentos do jogador;</li><li>Leitura do diálogo definido no arquivo XML; ([E01][e01])</li><li>Apresenta os seguintes componentes:<ul><li>Uma caixa de diálogo semitransparente contendo:<ul><li>Ilustração do personagem;</li><li>Nome do personagem;</li><li>Mensagem do diálogo;</li><li>Um ícone de botão em animação do tipo space/espaço.</li></ul></li></ul></li></ul></li></ul> |
 | F3. O jogador pressiona a tecla space/espaço, para seguir para próximo diálogo. |  |
-| | F4. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Verifica se existe próximo diálogo; ([A01][a01])</li><li>Verifica o tipo de diálogo que será apresentado na tela do jogo; ([A02][a02])</li><li>Atualiza a caixa de diálogo</li><li>Apresenta as informações do diálogo definidas na leitura do arquivo XML.</li></ul> |
+| | F4. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Verifica se existe próximo diálogo; ([A01][a01])</li><li>Verifica o tipo de diálogo que será apresentado na tela do jogo; ([A02][a02])</li><li>Atualiza a caixa de diálogo;</li><li>Apresenta as informações do diálogo definidas na leitura do arquivo XML.</li></ul> |
 
 ### Fluxo Alternativo
 
@@ -38,7 +38,7 @@ Esse fluxo alternativo descreve os passos para simular uma tela de diálogo com 
 |F1. Esse fluxo alternativo inicia quando o jogador aciona o caso de uso [Dialogar](UC-Dialogar), e o sistema identifica que o tipo do diálogo é multidiálogo.| |
 | | F2. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Apresenta os seguintes elementos:<ul><li>Ilustração do personagem;</li><li>Nome do personagem;</li><li>Três campos de texto contendo uma resposta distinta para ser selecionada;</li><li>Um botão com legenda **Voltar**. ([A03][a03])</li></ul></li><li>Apresenta a mensagem para o jogador: *Selecione a resposta utilizando o mouse para escolher*.</li></ul> |
 | F3. O jogador seleciona o diálogo de resposta. | |
-| | F4. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Atualiza a caixa de diálogo</li><li>Apresenta as informações do diálogo, no qual foi definido na leitura do arquivo XML;</li></ul> Em seguida finaliza este caso de uso. |
+| | F4. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Atualiza a caixa de diálogo;</li><li>Apresenta as informações do diálogo, no qual foi definido na leitura do arquivo XML;</li></ul> Em seguida finaliza este caso de uso. |
 
 #### A03 - Voltar
 
