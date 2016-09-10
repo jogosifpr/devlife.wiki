@@ -16,7 +16,7 @@ A aplicação web foi desenvolvida com a tecnologia Java, seguido os procediment
 1. [Game Design](Game-Design)
 1. [Casos de Uso](Casos-de-Uso)
 1. [Banco de Dados](Banco-de-Dados)
-1. [Especificação do Webservice (Integração)](Webservice-Unity)
+1. [Especificação do Webservice (Integração)](webservice-unity)
 
 ## Ferramentas utilizadas
 
