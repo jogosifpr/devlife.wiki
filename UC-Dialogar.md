@@ -52,7 +52,7 @@ O sistema, ao identificar a inexistência de dados no diálogo, realiza o desblo
 
 ## Pós-Condição
 
-A conclusão deste caso de uso permite ao jogador realizar leitura do diálogo no jogo, no qual foi cadastrado no sistema para seus respectivos estados de aprovação e disponibiliza suas informações para os casos de uso [Criar fornecedor](uc-fornecedor-criar) e [Alterar fornecedor](uc-fornecedor-alterar).
+A conclusão deste caso de uso permite ao jogador realizar leitura do diálogo no jogo, no qual foi cadastrado previamente no sistema para disponibilizar suas informações ao longo do jogo.
 
 ## Regras do Negócio
 
