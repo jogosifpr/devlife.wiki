@@ -19,15 +19,15 @@ Para acessar esse caso de uso o jogador deve estar com seu controle desbloqueado
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | F1. O caso de uso inicia quando o jogador aciona o caso de uso [Movimentar](UC-Movimentar), pressionando as teclas para esquerda(a) ou direita(d). |  |
-| | F2. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Posiciona a direção do movimento, de acordo com a solicitação(direita ou esquerda);<li>Altera animação de estado parado para movimento;</li><li>Desloca o jogador para o ponto a que está sendo direcionado; ([E01][e01])</li><li>Reinicia o contador de inatividade.</li></ul> |
+| | F2. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Posiciona a direção do movimento, de acordo com a solicitação(direita ou esquerda);<li>Altera animação de status parado para movimento;</li><li>Desloca o jogador para o ponto a que está sendo direcionado; ([E01][e01])</li><li>Reinicia o contador de inatividade.</li></ul> |
 | F3. O jogador para de pressionar a tecla movimento. |  |
-| | F4. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Altera animação de estado movimento para parado;</li><li>Inicia o contador de inatividade. ([A01][a01])</li></ul> Em seguida finaliza este caso de uso. |
+| | F4. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Altera animação de status movimento para parado;</li><li>Inicia o contador de inatividade. ([A01][a01])</li></ul> Em seguida finaliza este caso de uso. |
 
 ### Fluxo Alternativo
 
 #### A01 - Inatividade
 
-Esse fluxo alternativo inicia quando o sistema identifica que jogador se encontra ausente, é alterado animação de estado parado para inativo, sendo possível alteração da animação a qualquer momento que for realizado uma interação, caso contrario, ao fim da animação de inatividade é retornado para animação parado, e por fim, retorna para o caso de uso.
+Esse fluxo alternativo inicia quando o sistema identifica que jogador se encontra ausente, é alterado animação de status parado para inativo, sendo possível alteração da animação a qualquer momento que for realizado uma interação, caso contrario, ao fim da animação de inatividade é retornado para animação parado, e por fim, retorna para o caso de uso.
 
 ### Fluxo de exceção
 
@@ -39,13 +39,13 @@ O sistema, ao identificar a existência de uma parede, realiza o bloqueio do des
 
 A conclusão deste caso de uso permite ao jogador realizar deslocamento pelo no jogo, no qual possui uma animação direcionada para a movimentação.
 
-## Fluxo de status do documento do fornecedor
+## Fluxo de status da movimentação.
 
-
+![uc.status.movimentar](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-DevLife-Status-Movimentar.png)
 
 1. **Parado**: É o status inicial do jogador. Ele é definido quando o jogo está sem interação.
 1. **Movimento**: É o status definido quando a solicitação de movimento é atribuída ao jogador.
-1. **Inativo**: É o status definido quando o jogador se encontra ausente do jogo.
+1. **Inativo**: É o status definido quando o jogador se encontra ausente no jogo.
 
 ## Regras do Negócio
 
