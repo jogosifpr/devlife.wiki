@@ -10,7 +10,7 @@ Este caso de uso tem a finalidade de apresentar a funcionalidade de movimentar. 
 
 ## Pré-condição
 
-Para acessar esse caso de uso o jogador deve estar com seu controle desbloqueado, e ter executado ação da pressionar a tecla de movimento.
+Para acessar esse caso de uso o jogador deve estar com seu controle desbloqueado, e ter executado ação de pressionar a tecla de movimento.
 
 ## Fluxo de Eventos
 
@@ -19,9 +19,9 @@ Para acessar esse caso de uso o jogador deve estar com seu controle desbloqueado
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | F1. O caso de uso inicia quando o jogador aciona o caso de uso [Movimentar](UC-Movimentar), pressionando as teclas para esquerda(a) ou direita(d). |  |
-| | F2. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Posiciona a direção do movimento, de acordo com a solicitação(direita ou esquerda);<li>Altera animação de estado parado para movimento;</li><li>Desloca o jogador para o ponto a que está sendo direcionado;</li><li>Reinicia o contador de inatividade.</li></ul> |
+| | F2. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Posiciona a direção do movimento, de acordo com a solicitação(direita ou esquerda);<li>Altera animação de estado parado para movimento;</li><li>Desloca o jogador para o ponto a que está sendo direcionado; ([E01][e01])</li><li>Reinicia o contador de inatividade.</li></ul> |
 | F3. O jogador para de pressionar a tecla movimento. |  |
-| | F4. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Altera animação de estado movimento para parado;</li><li>Inicia o contador de inatividade.</li></ul> Em seguida finaliza este caso de uso |
+| | F4. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Altera animação de estado movimento para parado;</li><li>Inicia o contador de inatividade. ([A01][a01])</li></ul> Em seguida finaliza este caso de uso. |
 
 ### Fluxo Alternativo
 
@@ -39,10 +39,19 @@ O sistema, ao identificar a existência de uma parede, realiza o bloqueio do des
 
 A conclusão deste caso de uso permite ao jogador realizar deslocamento pelo no jogo, no qual possui uma animação direcionada para a movimentação.
 
+## Fluxo de status do documento do fornecedor
+
+
+
+1. **Parado**: É o status inicial do jogador. Ele é definido quando o jogo está sem interação.
+1. **Movimento**: É o status definido quando a solicitação de movimento é atribuída ao jogador.
+1. **Inativo**: É o status definido quando o jogador se encontra ausente do jogo.
+
 ## Regras do Negócio
 
 1. O sistema não deve permitir que o jogador ultrapasse as paredes do jogo.
 1. O sistema não deve permitir que seja executado mais de uma animação simultaneamente.
+1. O sistema interpreta como jogador ausente quando ultrapassar 2 minutos de jogo sem interação.
 
 [a01]: UC-Movimentar#a01-inatividade
 
