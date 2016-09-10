@@ -20,7 +20,7 @@ Para acessar esse caso de uso o jogador deve estar com seu controle desbloqueado
 | :---------------- |:------------------- |
 | F1. O caso de uso inicia quando o jogador aciona o caso de uso [Movimentar](UC-Movimentar), pressionando as teclas para esquerda(a) ou direita(d). |  |
 | | F2. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Posiciona a direção do movimento, de acordo com a solicitação(direita ou esquerda);<li>Altera animação de status parado para movimento;</li><li>Desloca o jogador para o ponto a que está sendo direcionado; ([E01][e01])</li><li>Reinicia o contador de inatividade.</li></ul> |
-| F3. O jogador para de pressionar a tecla movimento. |  |
+| F3. O jogador para de pressionar a tecla de movimento. |  |
 | | F4. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Altera animação de status movimento para parado;</li><li>Inicia o contador de inatividade. ([A01][a01])</li></ul> Em seguida finaliza este caso de uso. |
 
 ### Fluxo Alternativo
