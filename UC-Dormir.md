@@ -49,7 +49,7 @@ A conclusão deste caso de uso permite ao jogador realizar ação de dormir, res
 
 ## Regras do Negócio
 
-1. O sistema deve considerar um ciclo do dia, a transição do período da **manhã**,**tarde**,**noite**,**madrugada**.
+1. O sistema deve considerar um ciclo do dia, a transição do período da **Manhã**, **Tarde**, **Noite**, **Madrugada**.
 1. O sistema deve permitir o envio de dados via webservice, somente quando houver transição de um dia para outro.
 1. O sistema deve incrementar o dia a cada ciclo do dia que foi realizado.
 
