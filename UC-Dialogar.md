@@ -19,7 +19,7 @@ Para acessar esse caso de uso o jogador do jogo deve estar dentro do campo de co
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | F1. O caso de uso inicia quando o jogador aciona o caso de uso [Dialogar](UC-Dialogar). |  |
-| | F2. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Bloqueio dos movimentos do jogador;</li><li>Leitura do diálogo definido no arquivo XML; ([E01][e01])</li><li>Verifica o tipo de diálogo que será apresentado na tela do jogo; ([A01][a01])</li><li>Apresenta os seguintes componentes:<ul><li>Uma caixa de diálogo semitransparente contendo:<ul><li>Ilustração do personagem;</li><li>Nome do personagem;</li><li>Texto do diálogo;</li><li>Um ícone de botão em animação do tipo space/espaço. ([A02][a02])</li></ul></li></ul></li></ul></li></ul> |
+| | F2. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Bloqueio dos movimentos do jogador;</li><li>Leitura do diálogo definido no arquivo XML; ([E01][e01])</li><li>Verifica o tipo de diálogo que será apresentado na tela do jogo; ([A01][a01])</li><li>Apresenta os seguintes componentes:<ul><li>Uma caixa de diálogo semitransparente contendo:<ul><li>Campo de imagem, contendo ilustração do personagem;</li><li>Campo de texto, contendo nome do personagem;</li><li>Campo de texto, contendo mensagem do diálogo;</li><li>Um ícone de botão em animação do tipo space/espaço. ([A02][a02])</li></ul></li></ul></li></ul></li></ul> |
 | F3. O jogador pressiona a tecla space/espaço, para seguir para próximo diálogo. |  |
 | | F4. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Verifica se existe próximo diálogo; ([A03][a03])</li><li>Apresenta as informações do diálogo definidas na leitura do arquivo XML.</li></ul> |
 
@@ -31,9 +31,9 @@ Esse fluxo alternativo descreve os passos para simular uma tela de diálogo com 
 
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
-|F1. Esse fluxo alternativo inicia quando o usuário aciona o botão *Alterar* em um dos registros da listagem de documentos do fornecedor. | |
-| | F2. O sistema, recebendo essa ação, busca, no banco de dados, as informações do documento e apresenta a tela para alteração dos dados com os seguintes componentes do sistema: <ul><li>Um campo no formato oculto com a *Identificação do fornecedor* preenchido com o código do fornecedor;</li><li>Um campo no formato oculto com a *Identificação do tipo de documento* preenchido com o código do tipo de documento;</li><li>Um campo no formato texto, desabilitado, com a legenda *Tipo de documento*, preenchido com o nome do tipo do documento;</li><li>Um campo no formato texto com a legenda *Número do documento* ([E03][e03]);</li><li>Dois botões com as seguintes legendas: **Gravar** e **Voltar** ([A04][a04])</li></ul> |
-| F3. O usuário preenche o número do documento e aciona o botão **Gravar**. | |
+|F1. Esse fluxo alternativo inicia quando o jogador aciona o caso de uso [Dialogar](UC-Dialogar) e o sistema identifica que o tipo do diálogo é multidialogo.| |
+| | F2. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Apresenta os seguintes componentes:<ul><li>Campo de imagem, contendo ilustração do personagem;</li><li>Campo de texto, contendo nome do personagem;</li><li>Campo de texto contendo uma pergunta;</li><li>Três campos de texto contendo uma resposta distinta para ser selecionada.</li></ul></li><li>Um botão com legenda **Voltar**; ([A02][a02])</li><li>Apresenta a mensagem para o jogador contendo a legenda: *Selecione a resposta utilizando o mouse para escolher*.</li></ul> |
+| F3. O jogador seleciona o diálogo de resposta. | |
 | | F4. O sistema, recebendo essa ação, atualiza o campo *Updated* da tabela *supplier_documents* com a data de alteração da informação, no formato dd/mm/YYYY H:i:s, grava os dados ([E02][e02]) e retorna para a listagem de documentos do fornecedor |
 
 #### A02 - Voltar
@@ -53,13 +53,6 @@ O sistema, ao identificar a inexistência de dados no diálogo, realiza o desblo
 ## Pós-Condição
 
 A conclusão deste caso de uso permite ao jogador realizar leitura do diálogo no jogo, no qual foi cadastrado no sistema para seus respectivos estados de aprovação e disponibiliza suas informações para os casos de uso [Criar fornecedor](uc-fornecedor-criar) e [Alterar fornecedor](uc-fornecedor-alterar).
-
-## Fluxo de status do documento do fornecedor
-
-1. **(P) Pendente**: é o status inicial do cadastro. Ele é definido quando o fornecedor, ou o analista de compras, inicia seu cadastro.
-1. **(E) Em avaliação**: é o status definido quando a solicitação de avaliação é atribuída a um analista de compras.
-1. **(A) Aprovado**: é o status definido quando o anexo é legível e atende as necessidades de controle do analista de compras.
-1. **(R) Reprovado**: é o status definido quando o analista de compras não aprova o documento submetido.
 
 ## Regras do Negócio
 
