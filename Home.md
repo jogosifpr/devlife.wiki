@@ -1,4 +1,4 @@
-# Projeto Integrador II - Projeto Galactus
+# Projeto Integrador II
 
 ## Orientações iniciais
 
