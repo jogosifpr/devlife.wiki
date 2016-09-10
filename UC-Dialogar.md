@@ -19,13 +19,17 @@ Para acessar esse caso de uso o jogador deve estar dentro do campo de colisão d
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | F1. O caso de uso inicia quando o jogador aciona o caso de uso [Dialogar](UC-Dialogar). |  |
-| | F2. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Bloqueio dos movimentos do jogador;</li><li>Leitura do diálogo definido no arquivo XML; ([E01][e01])</li><li>Verifica o tipo de diálogo que será apresentado na tela do jogo; ([A01][a01])</li><li>Apresenta os seguintes componentes:<ul><li>Uma caixa de diálogo semitransparente contendo:<ul><li>Ilustração do personagem;</li><li>Nome do personagem;</li><li>Mensagem do diálogo;</li><li>Um ícone de botão em animação do tipo space/espaço. ([A02][a02])</li></ul></li></ul></li></ul></li></ul> |
+| | F2. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Bloqueio dos movimentos do jogador;</li><li>Leitura do diálogo definido no arquivo XML; ([E01][e01])</li><li>Apresenta os seguintes componentes:<ul><li>Uma caixa de diálogo semitransparente contendo:<ul><li>Ilustração do personagem;</li><li>Nome do personagem;</li><li>Mensagem do diálogo;</li><li>Um ícone de botão em animação do tipo space/espaço.</li></ul></li></ul></li></ul></li></ul> |
 | F3. O jogador pressiona a tecla space/espaço, para seguir para próximo diálogo. |  |
-| | F4. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Verifica se existe próximo diálogo; ([A03][a03])</li><li>Apresenta as informações do diálogo definidas na leitura do arquivo XML.</li></ul> |
+| | F4. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Verifica se existe próximo diálogo; ([A01][a01])</li><li>Verifica o tipo de diálogo que será apresentado na tela do jogo; ([A02][a02])</li><li>Apresenta as informações do diálogo definidas na leitura do arquivo XML.</li></ul> |
 
 ### Fluxo Alternativo
 
-#### A01 - Multidiálogo
+#### A01 - Finalizar diálogo
+
+Esse fluxo alternativo inicia quando o sistema identifica que não existe diálogos disponíveis para continuação do caso de uso. Então, realiza o desbloqueio do controle do jogador, e por fim, remove a tela de diálogo.
+
+#### A02 - Multidiálogo
 
 Esse fluxo alternativo descreve os passos para simular uma tela de diálogo com opções de resposta. Em seguida finaliza este caso de uso.
 
@@ -36,13 +40,9 @@ Esse fluxo alternativo descreve os passos para simular uma tela de diálogo com 
 | F3. O jogador seleciona o diálogo de resposta. | |
 | | F4. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Verifica se existe próximo diálogo; ([A03][a03])</li><li>Apresenta as informações do diálogo definidas na leitura do arquivo XML.</li></ul> |
 
-#### A02 - Voltar
+#### A03 - Voltar
 
 Esse fluxo alternativo inicia quando o jogador aciona o botão *Voltar* no fluxo alternativo ([A01][a01]). O sistema, ao receber essa ação, retorna para o diálogo anterior.
-
-#### A03 - Finalizar diálogo
-
-Esse fluxo alternativo inicia quando o sistema identifica que não existe diálogos disponíveis para continuação do caso de uso. Então, realiza o desbloqueio do controle do jogador, e por fim, remove a tela de diálogo.
 
 ### Fluxo de exceção
 
@@ -59,8 +59,8 @@ A conclusão deste caso de uso permite ao jogador realizar leitura do diálogo n
 1. O sistema deve realizar leitura de forma sequencial do id do dialogo, no qual foi definido no arquivo XML;
 1. O sistema não deve permitir a exibição do diálogo com informações incompletas em relação a **Ilustração do personagem**, **Nome do personagem** e **Texto do diálogo**.
 
-[a01]: UC-Dialogar#a01-multidialogo
-[a02]: UC-Dialogar#a02-voltar
-[a03]: UC-Dialogar#a03-finalizar-dialogo
+[a03]: UC-Dialogar#a01-finalizar-dialogo
+[a01]: UC-Dialogar#a02-multidialogo
+[a02]: UC-Dialogar#a03-voltar
 
 [e01]: UC-Dialogar#e01-sem-resultados
