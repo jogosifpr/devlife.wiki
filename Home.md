@@ -25,5 +25,6 @@ A aplicação web foi desenvolvida com a tecnologia Java, seguido os procediment
 * Auxilio na ilustração do jogo - Gimp - [download](https://www.gimp.org/downloads/)
 * Modelagem do banco de dados - pgModeler - [acesse](http://pgmodeler.com.br/wiki/doku.php?id=installation)
 
-
-``` Utilize o Google Chrome para visualizar a documentação ```
+<p align="center">
+  <b>Utilize o Google Chrome para visualizar a documentação.</b>
+</p>
