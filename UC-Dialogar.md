@@ -42,7 +42,7 @@ Esse fluxo alternativo descreve os passos para simular uma tela de diálogo com 
 
 #### A03 - Voltar
 
-Esse fluxo alternativo inicia quando o jogador aciona o botão *Voltar* no fluxo alternativo ([A01][a01]). O sistema, ao receber essa ação, retorna para o diálogo anterior.
+Esse fluxo alternativo inicia quando o jogador aciona o botão *Voltar* no fluxo alternativo ([A02][a02]). O sistema, ao receber essa ação, retorna para o diálogo anterior.
 
 ### Fluxo de exceção
 
