@@ -1,4 +1,4 @@
-# Caso de uso - Manutenção de documentos do fornecedor
+# Caso de uso - Diálogo entre os personagens do jogo
 - - - - 
 ## Descrição
 
