@@ -36,9 +36,9 @@ Esse fluxo alternativo descreve os passos para simular uma tela de diálogo com 
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 |F1. Esse fluxo alternativo inicia quando o jogador aciona o caso de uso [Dialogar](UC-Dialogar) e o sistema identifica que o tipo do diálogo é multidiálogo.| |
-| | F2. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Apresenta os seguintes componentes:<ul><li>Ilustração do personagem;</li><li>Nome do personagem;</li><li>Três campos de texto contendo uma resposta distinta para ser selecionada;</li><li>Um botão com legenda **Voltar**. ([A02][a02])</li></ul></li><li>Apresenta a mensagem para o jogador: *Selecione a resposta utilizando o mouse para escolher*.</li></ul> |
+| | F2. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Apresenta os seguintes componentes:<ul><li>Ilustração do personagem;</li><li>Nome do personagem;</li><li>Três campos de texto contendo uma resposta distinta para ser selecionada;</li><li>Um botão com legenda **Voltar**. ([A03][a03])</li></ul></li><li>Apresenta a mensagem para o jogador: *Selecione a resposta utilizando o mouse para escolher*.</li></ul> |
 | F3. O jogador seleciona o diálogo de resposta. | |
-| | F4. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Verifica se existe próximo diálogo; ([A03][a03])</li><li>Apresenta as informações do diálogo definidas na leitura do arquivo XML.</li></ul> |
+| | F4. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Apresenta as informações do diálogo definidas na leitura do arquivo XML.</li><li>Finaliza este caso de uso</li></ul> |
 
 #### A03 - Voltar
 
