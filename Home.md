@@ -2,7 +2,11 @@
 
 ## Orientações iniciais
 
-O jogo foi desenvolvido com a arquitetura Unity - Game Engine, em C#(C-Sharp), com base na documentação técnica disponibilizada pela Unity Technologies. Portanto, foi seguido os procedimentos e padrões iniciais estabelecidos por está arquitetura. Assim sendo, este repositório conterá as informações de negócio e mecânica do jogo bem como foi tratado.
+O projeto consiste em duas partes distintas que se comunicam, são elas o jogo Dev Life e o sistema web Galactus. O jogo deverá fornecer dados ao sistema web que irá analisar e armazenar esses dados em forma de informação. As informações por sua vez serão transformadas em conhecimento através de gráficos de uma determinada estatística.
+
+O jogo foi desenvolvido com a arquitetura Unity - Game Engine, em C#(C-Sharp), com base na documentação técnica disponibilizada pela [Unity Technologies](https://docs.unity3d.com/ScriptReference).
+
+A aplicação web foi desenvolvida com a tecnologia Java, seguido os procedimentos estabelecidos pela arquitetura MVC e padrões de desenvolvimento, com base na documentação técnica disponibilizado pela [Oracle Technology Network](https://docs.oracle.com/javase/7/docs/api).
 
 ## Sumário (Andamento)
 
