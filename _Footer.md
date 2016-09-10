@@ -1,1 +1,0 @@
-```Utilize o Google Chrome para visualizar a documentação.```
