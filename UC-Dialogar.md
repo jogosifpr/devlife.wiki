@@ -38,7 +38,7 @@ Esse fluxo alternativo descreve os passos para simular uma tela de diálogo com 
 |F1. Esse fluxo alternativo inicia quando o jogador aciona o caso de uso [Dialogar](UC-Dialogar) e o sistema identifica que o tipo do diálogo é multidiálogo.| |
 | | F2. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Apresenta os seguintes elementos:<ul><li>Ilustração do personagem;</li><li>Nome do personagem;</li><li>Três campos de texto contendo uma resposta distinta para ser selecionada;</li><li>Um botão com legenda **Voltar**. ([A03][a03])</li></ul></li><li>Apresenta a mensagem para o jogador: *Selecione a resposta utilizando o mouse para escolher*.</li></ul> |
 | F3. O jogador seleciona o diálogo de resposta. | |
-| | F4. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Apresenta as informações do diálogo definidas na leitura do arquivo XML.</li><li>Finaliza este caso de uso</li></ul> |
+| | F4. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Apresenta as informações do diálogo, no qual foi definido na leitura do arquivo XML;</li><li>Finaliza este caso de uso.</li></ul> |
 
 #### A03 - Voltar
 
@@ -59,8 +59,8 @@ A conclusão deste caso de uso permite ao jogador realizar leitura do diálogo n
 1. O sistema deve realizar leitura de forma sequencial do id do dialogo, no qual foi definido no arquivo XML;
 1. O sistema não deve permitir a exibição do diálogo com informações incompletas em relação a **Ilustração do personagem**, **Nome do personagem** e **Texto do diálogo**.
 
-[a03]: UC-Dialogar#a01-finalizar-dialogo
-[a01]: UC-Dialogar#a02-multidialogo
-[a02]: UC-Dialogar#a03-voltar
+[a01]: UC-Dialogar#a01-finalizar-dialogo
+[a02]: UC-Dialogar#a02-multidialogo
+[a03]: UC-Dialogar#a03-voltar
 
 [e01]: UC-Dialogar#e01-sem-resultados
