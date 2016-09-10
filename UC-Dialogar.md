@@ -10,7 +10,7 @@ Este caso de uso tem a finalidade de apresentar a funcionalidade de dialogar. Es
 
 ## Pré-condição
 
-Para acessar esse caso de uso o jogador deve estar dentro do campo de colisão de dialogo, ter executado ação do clique space/espaço.
+Para acessar esse caso de uso o jogador deve estar dentro do campo de colisão de diálogo, e ter executado ação do clique space/espaço.
 
 ## Fluxo de Eventos
 
