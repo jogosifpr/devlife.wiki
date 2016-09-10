@@ -19,15 +19,13 @@ Para acessar esse caso de uso o jogador do jogo deve estar dentro do campo de co
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | F1. O caso de uso inicia quando o jogador aciona o caso de uso [Dialogar](UC-Dialogar). |  |
-| | F2. O sistema, recebendo essa ação, apresenta a tela de dialogo do jogo com os seguintes componentes:<ul><li>Uma caixa de diálogo semitransparente contendo:<ul><li>Ilustração do personagem;</li><li>Nome do personagem;</li><li>Texto do diálogo;</li><li>Um ícone de botão em animação do tipo space/espaço. ([A01][a01])</li></ul></li></ul></li></ul>Em seguida finaliza este caso de uso. |
+| | F2. O sistema, recebendo essa ação, verifica o tipo de diálogo que será apresentado na tela do jogo ([A01][a01]) com os seguintes componentes:<ul><li>Uma caixa de diálogo semitransparente contendo:<ul><li>Ilustração do personagem;</li><li>Nome do personagem;</li><li>Texto do diálogo;</li><li>Um ícone de botão em animação do tipo space/espaço. ([A02][a02])</li></ul></li></ul></li></ul> |
+| F3. O jogador pressiona a tecla space/espaço, para seguir para próximo diálogo. |  |
+| | F4. O sistema verifica se existe próximo diálogo ([A03][a03]), então apresenta as informações definidas na leitura do arquivo XML. |
 
 ### Fluxo Alternativo
 
-#### A01 - Finalizar diálogo
-
-Esse fluxo alternativo inicia quando o sistema identifica que não existe diálogos disponíveis para continuação do caso de uso. Então, realiza o desbloqueio do controle do jogador, e por fim, remove a tela de diálogo,
-
-#### A02 - Multidialogo
+#### A01 - Multidialogo
 
 Esse fluxo alternativo descreve os passos para simular uma tela de diálogo com opções de resposta. Em seguida finaliza este caso de uso.
 
@@ -38,9 +36,13 @@ Esse fluxo alternativo descreve os passos para simular uma tela de diálogo com 
 | F3. O usuário preenche o número do documento e aciona o botão **Gravar**. | |
 | | F4. O sistema, recebendo essa ação, atualiza o campo *Updated* da tabela *supplier_documents* com a data de alteração da informação, no formato dd/mm/YYYY H:i:s, grava os dados ([E02][e02]) e retorna para a listagem de documentos do fornecedor |
 
-#### A03 - Voltar
+#### A02 - Voltar
 
 Esse fluxo alternativo inicia quando o jogador aciona o botão *Voltar* no fluxo alternativo ([A02][a02]). O sistema, ao receber essa ação, retorna para o diálogo anterior.
+
+#### A03 - Finalizar diálogo
+
+Esse fluxo alternativo inicia quando o sistema identifica que não existe diálogos disponíveis para continuação do caso de uso. Então, realiza o desbloqueio do controle do jogador, e por fim, remove a tela de diálogo,
 
 ### Fluxo de exceção
 
@@ -64,8 +66,8 @@ A conclusão deste caso de uso permite ao jogador realizar leitura do diálogo n
 1. O sistema deve realizar leitura de forma sequencial do id do dialogo, no qual foi definido no arquivo XML;
 1. O sistema não deve permitir a exibição do diálogo com informações incompletas em relação a **Ilustração do personagem**, **Nome do personagem** e **Texto do diálogo**.
 
-[a01]: uc-documentos-do-fornecedor#a01-finalizar-dialogo
-[a02]: uc-documentos-do-fornecedor#a02-multidialogo
-[a03]: uc-documentos-do-fornecedor#a03-voltar
+[a01]: UC-Dialogar#a01-multidialogo
+[a02]: UC-Dialogar#a02-voltar
+[a03]: UC-Dialogar#a03-finalizar-dialogo
 
 [e01]: uc-documentos-do-fornecedor#e01-sem-resultados
