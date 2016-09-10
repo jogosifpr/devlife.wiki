@@ -19,9 +19,9 @@ Para acessar esse caso de uso o jogador do jogo deve estar dentro do campo de co
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | F1. O caso de uso inicia quando o jogador aciona o caso de uso [Dialogar](UC-Dialogar). |  |
-| | F2. O sistema, recebendo essa ação, verifica o tipo de diálogo que será apresentado na tela do jogo ([A01][a01]) com os seguintes componentes:<ul><li>Uma caixa de diálogo semitransparente contendo:<ul><li>Ilustração do personagem;</li><li>Nome do personagem;</li><li>Texto do diálogo;</li><li>Um ícone de botão em animação do tipo space/espaço. ([A02][a02])</li></ul></li></ul></li></ul> |
+| | F2. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Bloqueio dos movimentos do jogador;</li><li>Leitura do diálogo definido no arquivo XML; ([E01][e01])</li><li>Verifica o tipo de diálogo que será apresentado na tela do jogo; ([A01][a01])</li><li>Apresenta os seguintes componentes:<ul><li>Uma caixa de diálogo semitransparente contendo:<ul><li>Ilustração do personagem;</li><li>Nome do personagem;</li><li>Texto do diálogo;</li><li>Um ícone de botão em animação do tipo space/espaço. ([A02][a02])</li></ul></li></ul></li></ul></li></ul> |
 | F3. O jogador pressiona a tecla space/espaço, para seguir para próximo diálogo. |  |
-| | F4. O sistema verifica se existe próximo diálogo ([A03][a03]), então apresenta as informações definidas na leitura do arquivo XML. |
+| | F4. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Verifica se existe próximo diálogo; ([A03][a03])</li><li>Apresenta as informações do diálogo definidas na leitura do arquivo XML.</li></ul> |
 
 ### Fluxo Alternativo
 
@@ -38,17 +38,17 @@ Esse fluxo alternativo descreve os passos para simular uma tela de diálogo com 
 
 #### A02 - Voltar
 
-Esse fluxo alternativo inicia quando o jogador aciona o botão *Voltar* no fluxo alternativo ([A02][a02]). O sistema, ao receber essa ação, retorna para o diálogo anterior.
+Esse fluxo alternativo inicia quando o jogador aciona o botão *Voltar* no fluxo alternativo ([A01][a01]). O sistema, ao receber essa ação, retorna para o diálogo anterior.
 
 #### A03 - Finalizar diálogo
 
-Esse fluxo alternativo inicia quando o sistema identifica que não existe diálogos disponíveis para continuação do caso de uso. Então, realiza o desbloqueio do controle do jogador, e por fim, remove a tela de diálogo,
+Esse fluxo alternativo inicia quando o sistema identifica que não existe diálogos disponíveis para continuação do caso de uso. Então, realiza o desbloqueio do controle do jogador, e por fim, remove a tela de diálogo.
 
 ### Fluxo de exceção
 
 #### E01 - Sem resultados
 
-O sistema, ao identificar a inexistência de dados no diálogo, encerra automaticamente a tela de diálogo, e retorna para o jogo.
+O sistema, ao identificar a inexistência de dados no diálogo, realiza o desbloqueio do controle do jogador e encerra automaticamente a tela de diálogo, em seguida, retorna para o jogo.
 
 ## Pós-Condição
 
