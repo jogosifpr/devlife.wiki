@@ -2,7 +2,7 @@
 
 ## Orientações iniciais
 
-O projeto consiste em duas partes distintas que se comunicam, são elas o jogo Dev Life e o sistema web Galactus. O jogo deverá fornecer dados ao sistema web que irá analisar e armazenar esses dados em forma de informação. As informações por sua vez serão transformadas em conhecimento através de gráficos de uma determinada estatística.
+O projeto consiste em duas partes distintas que se comunicam, são elas o jogo Dev Life e o aplicação web Galactus. O jogo deverá fornecer dados ao sistema web que irá analisar e armazenar esses dados em forma de informação. As informações por sua vez serão transformadas em conhecimento através de gráficos de uma determinada estatística.
 
 O jogo foi desenvolvido com a arquitetura Unity - Game Engine, em C#(C-Sharp), com base na documentação técnica disponibilizada pela [Unity Technologies](https://docs.unity3d.com/ScriptReference).
 
