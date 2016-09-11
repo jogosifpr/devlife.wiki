@@ -19,7 +19,7 @@ Para acessar esse caso de uso o jogador deve estar com seu controle desbloqueado
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | **F1.** O caso de uso inicia quando o jogador aciona o caso de uso [Pagar Dívida](UC-Pagar-Divida). |  |
-| | **F2.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Bloqueio dos movimentos do jogador;</li><li>Apresenta a tela de dívidas, contendo uma lista dupla de contas, sobrepondo a tela do jogo, com os seguintes componentes:<ul><li>Nome da conta;</li><li>Valor da conta;</li><li>Caixa de marcação;</li><li>Valor total das contas marcadas;</li><li>Botão com a legenda **Pagar**.</li></ul></li></ul> |
+| | **F2.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Bloqueio dos movimentos do jogador;</li><li>Verifica se existe dívidas que foram pagas; ([A01][a01])</li><li>Apresenta a tela de dívidas, contendo uma lista dupla de contas, sobrepondo a tela do jogo, com os seguintes componentes:<ul><li>Nome da conta;</li><li>Valor da conta;</li><li>Caixa de marcação;</li><li>Valor total das contas marcadas;</li><li>Botão com a legenda **Pagar**.</li></ul></li></ul> |
 | **F3.** O jogador marca as contas que deseja e aciona o botão **Pagar**. |  |
 | | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Altera caixa de marcação como paga;</li><li>Desconta o dinheiro do jogador pelo valor total das contas que foram marcadas. ([E01][e01])</li></ul> |
 | **F5.** O jogador aciona a tecla TAB. |  |
@@ -27,7 +27,9 @@ Para acessar esse caso de uso o jogador deve estar com seu controle desbloqueado
 
 ### Fluxo Alternativo
 
-Este caso de uso não possui fluxo alternativo.
+#### A01 - Carregar dívidas
+
+Esse fluxo alternativo inicia quando o sistema identifica que existem dívidas que foram pagas. Então, o sistema realiza o carregamento prévio das despesas para apresentação da tela de dívidas, em seguida, retorna para o caso de uso.
 
 ### Fluxo de exceção
 
@@ -41,7 +43,10 @@ A conclusão deste caso de uso permite ao jogador realizar pagamento das dívida
 
 ## Regras do Negócio
 
-1. O sistema não deve permitir que o jogador realize o pagamento de uma dívida sem possuir dinheiro suficiente.
+1. O sistema deve gerar uma nova lista de dívidas a cada 15 dias do jogo.
 1. O sistema deve gerar o game over, após o número de dívidas atrasadas ser maior que 10.
+1. O sistema não deve permitir que o jogador realize o pagamento de uma dívida sem possuir dinheiro suficiente.
+
+[a01]: UC-Pagar-Divida#a01-carregar-divida
 
 [e01]: UC-Pagar-Divida#e01-sem-dinheiro
