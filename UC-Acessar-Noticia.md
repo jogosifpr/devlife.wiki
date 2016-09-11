@@ -25,7 +25,7 @@ Para acessar esse caso de uso o jogador deve estar na cena do computador, e ter 
 
 #### A01 - Fechar
 
-Esse fluxo alternativo inicia quando o jogador aciona o botão com ícone de fechar, remove a tela de acesso ao projeto, em seguida, encerra este caso de uso e retorna para o caso de uso [Acessar Computador](UC-Acessar-Computador).
+Esse fluxo alternativo inicia quando o jogador aciona o botão com ícone de fechar. Então, o sistema remove a tela de acesso ao projeto, em seguida, encerra este caso de uso e retorna para o caso de uso [Acessar Computador](UC-Acessar-Computador).
 
 #### A02 - Desligar computador
 
