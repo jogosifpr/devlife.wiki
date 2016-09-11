@@ -12,8 +12,6 @@ A aplicação web foi desenvolvida com a tecnologia Java, seguido os procediment
 
 1. [Plano de Gerenciamento](plano-de-gerenciamento)
 1. [Padrão de Desenvolvimento](padrao-de-desenvolvimento)
-1. [Mecânica](Mecanica)
-1. [Game Design](Game-Design)
 1. [Casos de Uso](Casos-de-Uso)
 1. [Banco de Dados](Banco-de-Dados)
 1. [Especificação do Webservice (Integração)](webservice-unity)
