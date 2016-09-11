@@ -23,7 +23,7 @@ Para acessar esse caso de uso o jogador deve estar na cena do computador, e ter 
 
 ### Fluxo Alternativo
 
-#### A02 - Desligar computador
+#### A01 - Desligar computador
 
 Esse fluxo alternativo inicia quando o jogador aciona o botão com ícone de desligar. Então, o sistema realiza a troca da cena do computador para casa, desbloqueio do personagem e a restauração dos objetos que fazem parte da casa, em seguida, finaliza este caso de uso.
 
@@ -49,6 +49,6 @@ A conclusão deste caso de uso permite ao jogador realizar acesso as notícias p
 1. O sistema deve deve remover as notícias para consulta após ultrapassar 5 dias, desde a sua instância no navegador.
 
 [a01]: UC-Acessar-Projeto#a01-desligar-computador
-[A02]: UC-Acessar-Projeto#e02-fechar
+[A02]: UC-Acessar-Projeto#a02-fechar
 
 [e01]: UC-Acessar-Projeto#e01-sem-noticias-disponivel
