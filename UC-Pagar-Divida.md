@@ -19,7 +19,7 @@ Para acessar esse caso de uso o jogador deve estar com seu controle desbloqueado
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | **F1.** O caso de uso inicia quando o jogador aciona o caso de uso [Pagar Dívida](UC-Pagar-Divida). |  |
-| | **F2.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Bloqueio dos movimentos do jogador;</li><li>Verifica se existe dívidas que foram pagas; ([A01][a01])</li><li>Apresenta a tela de dívidas, contendo uma lista dupla de dívidas, sobrepondo a tela do jogo, com os seguintes componentes:<ul><li>Dois títulos com a legenda **À pagar** e **Contas Atrasadas**</li><li>Nome da dívida;</li><li>Valor da dívida;</li><li>Caixa de marcação;</li><li>Valor total das dívidas;</li><li>Botão com a legenda **Pagar**.</li></ul></li></ul> |
+| | **F2.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Bloqueio dos movimentos do jogador;</li><li>Verifica se existe dívidas que foram pagas; ([A01][a01])</li><li>Apresenta a tela de dívidas, contendo uma lista dupla de dívidas, sobrepondo a tela do jogo, com os seguintes componentes:<ul><li>Dois títulos com a legenda **À pagar** e **Antigas**</li><li>Nome da dívida;</li><li>Valor da dívida;</li><li>Caixa de marcação;</li><li>Valor total das dívidas;</li><li>Botão com a legenda **Pagar**.</li></ul></li></ul> |
 | **F3.** O jogador marca as dívidas que deseja e aciona o botão **Pagar**. |  |
 | | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Altera caixa de marcação como paga;</li><li>Desconta o dinheiro do jogador pelo valor total das contas que foram marcadas na lista selecionada. ([E01][e01])</li></ul> |
 | **F5.** O jogador aciona a tecla TAB. |  |
