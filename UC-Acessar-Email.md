@@ -19,7 +19,7 @@ Para acessar esse caso de uso o jogador deve estar na cena do computador, e ter 
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | **F1.** O caso de uso inicia quando o jogador aciona o ícone de e-mail no caso de uso [Acessar Computador](UC-Acessar-Computador). |  |
-| | **F2.** O sistema, recebendo essa ação, apresenta uma tela contendo uma lista de e-mails com os seguintes componentes: ([E01][e01])<ul><li>Caixa de e-mail, com os seguintes elementos: ([A01][a01])<ul><li>Remetente;</li><li>Título;</li><li>Dia que foi enviado;</li></li></ul><li>Barra de rolagem para auxiliar na visualização dos e-mails;</li><li>Botão com ícone de fechar; ([A04][a04])</li><li>Botão com ícone de desligar. ([A05][a05])</li></ul> Em seguida finaliza este caso de uso. |
+| | **F2.** O sistema, recebendo essa ação, apresenta uma tela contendo uma lista de e-mails com os seguintes componentes: ([E01][e01])<ul><li>Caixa de e-mail, com os seguintes elementos: ([A01][a01])<ul><li>Remetente;</li><li>Título;</li><li>Dia que foi enviado;</li></li></ul><li>Barra de rolagem para auxiliar na visualização dos e-mails;</li><li>Botão com a legenda **Entrada**; ([A05][a05])</li><li>Botão com ícone de fechar; ([A06][a06])</li><li>Botão com ícone de desligar. ([A07][a07])</li></ul> Em seguida finaliza este caso de uso. |
 
 ### Fluxo Alternativo
 
@@ -30,7 +30,7 @@ Esse fluxo alternativo descreve os passos para simular uma tela de resposta do e
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | **F1.** Esse fluxo alternativo inicia quando o jogador aciona o caso de uso [Acessar E-mail](UC-Acessar-Email), e realiza clique na caixa de e-mail.| |
-| | **F2.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Apresenta a tela de resposta do e-mail, com os seguintes elementos:<ul><li>Título;</li><li>Remetente;</li><li>Foto;</li><li>Endereço;</li><li>Perfil;</li><li>Mensagem;</li><li>Botão com a legenda **Aceitar**; ([A02][a02])</li><li>Botão com a legenda **Recusar**; ([A03][a03])</li><li>Botão com a legenda **Entrada**; ([A04][a04])</li><li>Botão com a legenda **Lixeira**; ([A05][a05])</li><li>Botão com ícone de fechar; ([A06][a06])</li><li>Botão com ícone de desligar. ([A07][a07])</li></ul></li></ul> Em seguida finaliza este caso de uso. |
+| | **F2.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Apresenta a tela de resposta do e-mail, com os seguintes elementos:<ul><li>Título;</li><li>Remetente;</li><li>Foto;</li><li>Endereço;</li><li>Perfil;</li><li>Mensagem;</li><li>Botão com a legenda **Aceitar**; ([A02][a02])</li><li>Botão com a legenda **Recusar**; ([A03][a03])</li><li>Botão com a legenda **Lixeira**; ([A04][a04])</li><li>Botão com a legenda **Entrada**; ([A05][a05])</li><li>Botão com ícone de fechar; ([A06][a06])</li><li>Botão com ícone de desligar. ([A07][a07])</li></ul></li></ul> Em seguida finaliza este caso de uso. |
 
 #### A02 - Escolher projeto
 
@@ -40,13 +40,13 @@ Esse fluxo alternativo inicia quando o jogador aciona o botão com a legenda **A
 
 Esse fluxo alternativo inicia quando o jogador aciona o botão com a legenda **Recusar**. Então, remove os botões de resposta, verifica se projeto recusado possui uma notícia, caso tenha é adicionado na lista de notícias, e exibe a seguinte mensagem: "Projeto foi recusado!", em seguida, retorna para o caso de uso.
 
-#### A04 - Caixa de Entrada
-
-Esse fluxo alternativo inicia quando o jogador aciona o botão com a legenda **Entrada**. Então, retorna para tela anterior contendo a lista de e-mails recebido.
-
-#### A05 - Remover projeto
+#### A04 - Remover projeto
 
 Esse fluxo alternativo inicia quando o jogador aciona o botão com a legenda **Recusar**. Então, exclui o e-mail que estava selecionado, em seguida, retorna para tela anterior contendo a lista de e-mails recebido.
+
+#### A05 - Caixa de Entrada
+
+Esse fluxo alternativo inicia quando o jogador aciona o botão com a legenda **Entrada**. Então, retorna para tela anterior contendo a lista de e-mails recebido.
 
 #### A06 - Fechar
 
@@ -72,11 +72,11 @@ A conclusão deste caso de uso permite ao jogador realizar acesso aos e-mails pa
 1. O sistema deve gerar os e-mails de forma aleatória.
 1. O sistema não deve permitir informações incompletas na tela de acesso ao e-mail.
 
-[a01]: UC-Acessar-Email#a01-escolher projeto
-[a02]: UC-Acessar-Email#a02-recusar projeto
-[a03]: UC-Acessar-Email#a03-caixa-de-entrada
+[a01]: UC-Acessar-Email#a01-selecionar-email
+[a02]: UC-Acessar-Email#a02-escolher-email
+[a03]: UC-Acessar-Email#a03-recusar-email
 [a04]: UC-Acessar-Email#a04-remover-email
-[a05]: UC-Acessar-Email#a05-selecionar-email
+[a05]: UC-Acessar-Email#a05-caixa-de-entrada
 [a06]: UC-Acessar-Email#a06-desligar-computador
 [A07]: UC-Acessar-Email#a07-fechar
 
