@@ -19,17 +19,17 @@ Para acessar esse caso de uso o jogador deve estar na cena do computador, e ter 
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | **F1.** O caso de uso inicia quando o jogador aciona o ícone de navegador no caso de uso [Acessar Computador](UC-Acessar-Computador). |  |
-| | **F2.** O sistema, recebendo essa ação, apresenta uma tela contendo uma lista de notícias com os seguintes componentes: ([E01][e01])<ul><li>Título da notícia;</li><li>Texto da notícia;</li><li>Imagem ilustrativa;</li><li>Barra de rolagem para auxiliar na visualização das notícias;</li><li>Botão com ícone de desligar; ([A01][a01])</li><li>Botão com ícone de fechar. ([A02][a02])</li></ul> Em seguida finaliza este caso de uso. |
+| | **F2.** O sistema, recebendo essa ação, apresenta uma tela contendo uma lista de notícias com os seguintes componentes: ([E01][e01])<ul><li>Título da notícia;</li><li>Texto da notícia;</li><li>Imagem ilustrativa;</li><li>Barra de rolagem para auxiliar na visualização das notícias;</li><li>Botão com ícone de fechar. ([A01][a01])</li><li>Botão com ícone de desligar; ([A02][a02])</li></ul> Em seguida finaliza este caso de uso. |
 
 ### Fluxo Alternativo
 
-#### A01 - Desligar computador
-
-Esse fluxo alternativo inicia quando o jogador aciona o botão com ícone de desligar. Então, o sistema realiza a troca da cena do computador para casa, desbloqueio do personagem e a restauração dos objetos que fazem parte da casa, em seguida, finaliza este caso de uso.
-
-#### A02 - Fechar
+#### A01 - Fechar
 
 O sistema, ao identificar o clique no ícone de fechar, remove a tela de acesso ao projeto, em seguida, encerra este caso de uso e retorna para o caso de uso [Acessar Computador](UC-Acessar-Computador).
+
+#### A02 - Desligar computador
+
+Esse fluxo alternativo inicia quando o jogador aciona o botão com ícone de desligar. Então, o sistema realiza a troca da cena do computador para casa, desbloqueio do personagem e a restauração dos objetos que fazem parte da casa, em seguida, finaliza este caso de uso.
 
 ### Fluxo de exceção
 
