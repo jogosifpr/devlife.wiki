@@ -25,7 +25,7 @@ Para acessar esse caso de uso o jogador deve estar na cena do computador, e ter 
 
 #### A01 - Fechar
 
-Esse fluxo alternativo inicia quando o jogador aciona o botão com ícone de fechar. Então, o sistema remove a tela de acesso ao projeto, em seguida, encerra este caso de uso e retorna para o caso de uso [Acessar Computador](UC-Acessar-Computador).
+Esse fluxo alternativo inicia quando o jogador aciona o botão com ícone de fechar. Então, o sistema remove a tela de acesso as notícias, em seguida, encerra este caso de uso e retorna para o caso de uso [Acessar Computador](UC-Acessar-Computador).
 
 #### A02 - Desligar computador
 
@@ -33,7 +33,7 @@ Esse fluxo alternativo inicia quando o jogador aciona o botão com ícone de des
 
 ### Fluxo de exceção
 
-#### E01 - Sem notícias disponível
+#### E01 - Nenhum conteúdo disponível
 
 O sistema, ao identificar a inexistência de notícias, apresenta a mensagem: "Nenhuma notícia no momento".
 
@@ -51,4 +51,4 @@ A conclusão deste caso de uso permite ao jogador realizar acesso as notícias p
 [a01]: UC-Acessar-Noticia#a01-desligar-computador
 [A02]: UC-Acessar-Noticia#a02-fechar
 
-[e01]: UC-Acessar-Noticia#e01-sem-noticias-disponivel
+[e01]: UC-Acessar-Noticia#e01-nenhum-conteudo-disponivel
