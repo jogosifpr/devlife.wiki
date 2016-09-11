@@ -1,0 +1,46 @@
+# Caso de uso - Acessar computador
+- - - - 
+## Descrição
+
+Este caso de uso tem a finalidade de apresentar a funcionalidade de acessar computador. Essa funcionalidade é composta por controle de cenas do jogo.
+
+## Atores Relacionados
+
+1. Jogador: ator responsável por executar o caso de uso.
+
+## Pré-condição
+
+Para acessar esse caso de uso o jogador deve estar com seu controle desbloqueado, estar dentro do campo de colisão do computador, e ter executado ação da tecla space/espaço.
+
+## Fluxo de Eventos
+
+### Fluxo Básico
+
+| **[ator]**        | **[sistema]**       |
+| :---------------- |:------------------- |
+| **F1.** O caso de uso inicia quando o jogador aciona o caso de uso [Acessar Computador](UC-Acessar-Computador). |  |
+| | **F2.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Bloqueio dos movimentos do jogador;</li><li>Salva os objetos da cena da casa; ([A01][a01])</li><li>Troca a cena da casa para computador; ([E01][e01])</li><li>Apresenta a tela do computador, com os seguintes componentes:<ul><li>Ícone de e-mail, com a legenda **E-MAILS**;</li><li>Ícone de navegador, com a legenda **NAVEGADOR**;</li><li>Ícone de computador, com a legenda **ESTAÇÃO DE TRABALHO**;</li><li>Botão com ícone de desligar;</li><li>Barra de pontos de energia do jogador.</li></ul></li></ul> Em seguida finaliza este caso de uso. |
+
+### Fluxo Alternativo
+
+#### A01 - Salvar objetos da casa
+
+Esse fluxo alternativo inicia quando o sistema irá realizar transição de cena da casa para o computador. Então, o sistema realiza o gravação dos objetos que fazem parte da casa, em seguida, retorna para o caso de uso.
+
+### Fluxo de exceção
+
+#### E01 - Acesso indisponível
+
+O sistema, ao identificar a inexistência da cena do computador, permanece na cena da casa, em seguida, finaliza o caso de uso.
+
+## Pós-Condição
+
+A conclusão deste caso de uso permite ao jogador realizar acesso ao computador e disponibilizar as informações para o caso de uso [Acessar Projeto](UC-Acessar-Projeto), [Trabalhar](UC-Trabalhar), [Acessar Notícia](UC-Acessar-Noticia), [Acessar E-mail](UC-Acessar-Email), [Escolher Projeto](UC-Escolher-Projeto);
+
+## Regras do Negócio
+
+1. O sistema deve possuir apenas uma cena ativa no jogo.
+
+[a01]: UC-Acessar-Computador#a01-salvar-objetos-da-casa
+
+[e01]: UC-Acessar-Computador#e01-acesso-indisponivel
