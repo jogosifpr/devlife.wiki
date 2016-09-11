@@ -35,7 +35,7 @@ Esse fluxo alternativo inicia quando o jogador aciona o botão com ícone de des
 
 #### E01 - Nenhum conteúdo disponível
 
-O sistema, ao identificar a inexistência de notícias, apresenta a mensagem: "Nenhuma notícia no momento".
+O sistema, ao identificar a inexistência de notícias, apresenta a tela com a lista de notícias em branco.
 
 ## Pós-Condição
 
