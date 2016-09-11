@@ -19,7 +19,7 @@ Para acessar esse caso de uso o jogador deve estar na cena do computador, e ter 
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | **F1.** O caso de uso inicia quando o jogador aciona o ícone de e-mail no caso de uso [Acessar Computador](UC-Acessar-Computador). |  |
-| | **F2.** O sistema, recebendo essa ação, apresenta uma tela contendo uma lista de e-mails com os seguintes componentes: ([E01][e01])<ul><li>Caixa de e-mail, com os seguintes elementos: ([A01][a01])<ul><li>Remetente;</li><li>Título;</li><li>Dia que foi enviado;</li></li></ul><li>Barra de rolagem para auxiliar na visualização dos e-mails;</li><li>Botão com a legenda **Entrada**; ([A05][a05])</li><li>Botão com ícone de fechar; ([A06][a06])</li><li>Botão com ícone de desligar. ([A07][a07])</li></ul> Em seguida finaliza este caso de uso. |
+| | **F2.** O sistema, recebendo essa ação, apresenta a tela de e-mail contendo uma lista de e-mails com os seguintes componentes: ([E01][e01])<ul><li>Caixa de e-mail, com os seguintes elementos: ([A01][a01])<ul><li>Remetente;</li><li>Título;</li><li>Dia que foi enviado;</li></li></ul><li>Barra de rolagem para auxiliar na visualização dos e-mails;</li><li>Botão com a legenda **Entrada**; ([A05][a05])</li><li>Botão com ícone de fechar; ([A06][a06])</li><li>Botão com ícone de desligar. ([A07][a07])</li></ul> Em seguida finaliza este caso de uso. |
 
 ### Fluxo Alternativo
 
