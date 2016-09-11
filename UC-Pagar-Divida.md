@@ -23,7 +23,7 @@ Para acessar esse caso de uso o jogador deve estar com seu controle desbloqueado
 | **F3.** O jogador marca as contas que deseja e aciona o botão **Pagar**. |  |
 | | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Altera caixa de marcação como paga;</li><li>Desconta o dinheiro do jogador pelo valor total das contas que foram marcadas. ([E01][e01])</li></ul> |
 | **F5.** O jogador aciona a tecla TAB. |  |
-| | **F4.** O sistema, recebendo essa ação, remove a tela de dívidas, em seguida, finaliza este caso de uso. |
+| | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Desbloqueio dos movimentos do jogador;</li><li>Remove a tela de dívidas.</li></ul> Em seguida finaliza este caso de uso. |
 
 ### Fluxo Alternativo
 
