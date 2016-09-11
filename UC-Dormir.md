@@ -1,4 +1,4 @@
-# Caso de uso - Ação de Dormir
+# Caso de uso - Ação de dormir
 - - - - 
 ## Descrição
 
@@ -19,8 +19,8 @@ Para acessar esse caso de uso o jogador deve estar com seu controle desbloqueado
 
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
-| F1. O caso de uso inicia quando o jogador aciona o caso de uso [Dormir](UC-Dormir). |  |
-| | F2. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Bloqueio dos movimentos do jogador;</li><li>Inicia animação de transição de período do tempo, durante o processo da animação é realizado: <ul><li>Troca do perído do relógio; ([A01][a01])</li><li>Realiza o envio dos dados do comportamento e desempenho do jogador via webservice para aplicação Galactus. ([A02][a02])</li></ul></li><li>Restaura os pontos de energia do jogador;</li></ul> Após o fim da animação de transição de período é realizado o desbloqueio dos movimentos do jogador, em seguida, é finalizado este caso de uso. |
+| **F1.** O caso de uso inicia quando o jogador aciona o caso de uso [Dormir](UC-Dormir). |  |
+| | **F2.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Bloqueio dos movimentos do jogador;</li><li>Inicia animação de transição de período do tempo, durante o processo da animação é realizado: <ul><li>Troca do perído do relógio; ([A01][a01])</li><li>Realiza o envio dos dados do comportamento e desempenho do jogador via webservice para aplicação Galactus. ([A02][a02])</li></ul></li><li>Restaura os pontos de energia do jogador;</li></ul> Após o fim da animação de transição de período é realizado o desbloqueio dos movimentos do jogador, em seguida, é finalizado este caso de uso. |
 
 ### Fluxo Alternativo
 
@@ -28,15 +28,15 @@ Para acessar esse caso de uso o jogador deve estar com seu controle desbloqueado
 
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
-|F1. Esse fluxo alternativo inicia quando o jogador aciona o caso de uso [Dormir](UC-Dormir), e o sistema está processando animação de transição de período do tempo.| |
-| | F2. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Verifica qual período o jogo se encontra, sendo eles:<ul><li>**Manhã**;</li><li>**Tarde**;</li><li>**Noite**;</li><li>**Madrugada**.</li></ul></li><li>Realiza transição para o próximo período no relógio, de forma sequencial;</li><li>Atualiza o relógio.</li></ul> Em seguida finaliza este caso de uso. |
+| **F1.** Esse fluxo alternativo inicia quando o jogador aciona o caso de uso [Dormir](UC-Dormir), e o sistema está processando animação de transição de período do tempo.| |
+| | **F2.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Verifica qual período o jogo se encontra, sendo eles:<ul><li>**Manhã**;</li><li>**Tarde**;</li><li>**Noite**;</li><li>**Madrugada**.</li></ul></li><li>Realiza transição para o próximo período no relógio, de forma sequencial;</li><li>Atualiza o relógio.</li></ul> Em seguida finaliza este caso de uso. |
 
 #### A02 - Webservice
 
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
-|F1. Esse fluxo alternativo inicia quando o jogador aciona o caso de uso [Dormir](UC-Dormir), e o sistema está processando animação de transição de período do tempo.| |
-| | F2. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Verifica se período o jogo é madrugada, no qual é realizado transição de um dia para outro;</li><li>Realiza o envio dos dados via webservice; ([E01][e01])</li><li>Reinicia os dados enviados para o próximo envio.</li></ul> Em seguida finaliza este caso de uso. |
+| **F1.** Esse fluxo alternativo inicia quando o jogador aciona o caso de uso [Dormir](UC-Dormir), e o sistema está processando animação de transição de período do tempo.| |
+| | **F2.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Verifica se período o jogo é madrugada, no qual é realizado transição de um dia para outro;</li><li>Realiza o envio dos dados via webservice; ([E01][e01])</li><li>Reinicia os dados enviados para o próximo envio.</li></ul> Em seguida finaliza este caso de uso. |
 
 ### Fluxo de exceção
 
