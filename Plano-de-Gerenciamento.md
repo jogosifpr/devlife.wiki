@@ -27,6 +27,11 @@ Para registrar o percentual das atividades de desenvolvimento, o seguinte padrã
 
 O acompanhamento das atividades acontecerão diariamente com uma reunião semanal de 1 hora. Nesta reunião todos os envolvidos apresentarão as atividades que estão executado, especificamente do projeto, e seu respectivo andamento.
 
+
+### Diagrama de atividades
+
+![diagrama.atividades](https://github.com/jogosifpr/devlife/blob/master/documentation/ACTIVITY-DIAGRAM.png)
+
 ## Recursos disponíveis
 
 1. Game Engine - [Unity](https://unity3d.com/pt);
