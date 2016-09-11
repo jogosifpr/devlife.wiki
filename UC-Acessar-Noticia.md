@@ -46,7 +46,7 @@ A conclusão deste caso de uso permite ao jogador realizar acesso as notícias p
 1. O sistema não deve permitir informações incompletas na tela de acesso as notícias.
 1. O sistema deve inserir uma nova notícia após concluir um projeto na estação de trabalho.
 1. O sistema deve inserir uma nova notícia após passar um dia caso o projeto foi recusado pelo jogador.
-1. O sistema deve deve remover as notícias para consulta após ultrapassar 5 dias, desde a sua instância no navegador.
+1. O sistema deve remover a notícia para consulta após ultrapassar 5 dias, desde a sua instância no navegador.
 
 [a01]: UC-Acessar-Projeto#a01-desligar-computador
 [A02]: UC-Acessar-Projeto#a02-fechar
