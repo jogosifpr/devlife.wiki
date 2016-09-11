@@ -19,13 +19,17 @@ Para acessar esse caso de uso o jogador deve estar com seu controle desbloqueado
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | **F1.** O caso de uso inicia quando o jogador aciona o caso de uso [Acessar Computador](UC-Acessar-Computador). |  |
-| | **F2.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Bloqueio dos movimentos do jogador;</li><li>Salva os objetos da cena da casa; ([A01][a01])</li><li>Troca a cena da casa para computador; ([E01][e01])</li><li>Apresenta a tela do computador, com os seguintes componentes:<ul><li>Ícone de e-mail, com a legenda **E-MAILS**;</li><li>Ícone de navegador, com a legenda **NAVEGADOR**;</li><li>Ícone de computador, com a legenda **ESTAÇÃO DE TRABALHO**;</li><li>Botão com ícone de desligar;</li><li>Barra de pontos de energia do jogador.</li></ul></li></ul> Em seguida finaliza este caso de uso. |
+| | **F2.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Bloqueio dos movimentos do jogador;</li><li>Salva os objetos da cena da casa; ([A01][a01])</li><li>Troca a cena da casa para computador; ([E01][e01])</li><li>Apresenta a tela do computador, com os seguintes componentes:<ul><li>Ícone de e-mail, com a legenda **E-MAILS**;</li><li>Ícone de navegador, com a legenda **NAVEGADOR**;</li><li>Ícone de computador, com a legenda **ESTAÇÃO DE TRABALHO**;</li><li>Botão com ícone de desligar; ([A02][a02])</li><li>Barra de pontos de energia do jogador.</li></ul></li></ul> Em seguida finaliza este caso de uso. |
 
 ### Fluxo Alternativo
 
 #### A01 - Salvar objetos da casa
 
 Esse fluxo alternativo inicia quando o sistema irá realizar transição de cena da casa para o computador. Então, o sistema realiza o gravação dos objetos que fazem parte da casa, em seguida, retorna para o caso de uso.
+
+#### A02 - Desligar computador
+
+Esse fluxo alternativo inicia quando é acionado o botão com ícone de desligar. Então, o sistema realiza a troca da cena do computador para casa, desbloqueio do personagem e a restauração dos objetos que fazem parte da casa, em seguida, finaliza este caso de uso.
 
 ### Fluxo de exceção
 
@@ -35,12 +39,13 @@ O sistema, ao identificar a inexistência da cena do computador, permanece na ce
 
 ## Pós-Condição
 
-A conclusão deste caso de uso permite ao jogador realizar acesso ao computador e disponibilizar as informações para o caso de uso [Acessar Projeto](UC-Acessar-Projeto), [Trabalhar](UC-Trabalhar), [Acessar Notícia](UC-Acessar-Noticia), [Acessar E-mail](UC-Acessar-Email), [Escolher Projeto](UC-Escolher-Projeto);
+A conclusão deste caso de uso permite ao jogador realizar acesso ao computador e disponibilizar as informações para o caso de uso [Acessar Projeto](UC-Acessar-Projeto), [Trabalhar](UC-Trabalhar), [Acessar Notícia](UC-Acessar-Noticia), [Acessar E-mail](UC-Acessar-Email) e [Escolher Projeto](UC-Escolher-Projeto).
 
 ## Regras do Negócio
 
 1. O sistema deve possuir apenas uma cena ativa no jogo.
 
 [a01]: UC-Acessar-Computador#a01-salvar-objetos-da-casa
+[a02]: UC-Acessar-Computador#a02-desligar-computador
 
 [e01]: UC-Acessar-Computador#e01-acesso-indisponivel
