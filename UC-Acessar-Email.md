@@ -72,10 +72,10 @@ A conclusão deste caso de uso permite ao jogador realizar acesso aos e-mails pa
 1. O sistema deve gerar os e-mails de forma aleatória.
 1. O sistema não deve permitir informações incompletas na tela de acesso ao e-mail.
 
-[a01]: UC-Acessar-Email#a01-selecionar-email
+[a01]: UC-Acessar-Email#a01-selecionar-e-mail
 [a02]: UC-Acessar-Email#a02-escolher-projeto
-[a03]: UC-Acessar-Email#a03-recusar-email
-[a04]: UC-Acessar-Email#a04-remover-email
+[a03]: UC-Acessar-Email#a03-recusar-e-mail
+[a04]: UC-Acessar-Email#a04-remover-e-mail
 [a05]: UC-Acessar-Email#a05-caixa-de-entrada
 [a06]: UC-Acessar-Email#a06-desligar-computador
 [A07]: UC-Acessar-Email#a07-fechar
