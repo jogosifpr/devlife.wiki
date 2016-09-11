@@ -38,7 +38,7 @@ O acompanhamento das atividades acontecerão diariamente com uma reunião semana
 1. Gerenciador de ip - [No-IP](http://www.noip.com/pt-BR);
 1. Gerenciador de dependência - [Maven](https://maven.apache.org);
 1. Banco de dados - [PostgreSQL 9.3](https://www.postgresql.org);
-1. Drive para backup do projeto - [Google Drive](drive.google.com);
+1. Drive para backup do projeto - [Google Drive](https://drive.google.com);
 1. Ambiente de Desenvolvimento (IDE) - [Eclipse](https://eclipse.org);
 1. Bibliotecas/Plugins de desenvolvimento - [jQuery](https://jquery.com);
 1. Servidor para aplicação WEB - [Apache Tomcat](http://tomcat.apache.org).
