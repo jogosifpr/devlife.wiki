@@ -29,7 +29,7 @@ Esse fluxo alternativo descreve os passos para simular uma tela de resposta do e
 
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
-| **F1.** Esse fluxo alternativo inicia quando o jogador aciona o caso de uso [Acessar E-mail](UC-Acessar-Email), e realiza clique na caixa de e-mail.| |
+| **F1.** Esse fluxo alternativo inicia quando o jogador aciona o caso de uso [Acessar E-mail](UC-Acessar-Email), e realiza o clique na caixa de e-mail.| |
 | | **F2.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Apresenta a tela de resposta do e-mail, com os seguintes elementos:<ul><li>Título;</li><li>Remetente;</li><li>Foto;</li><li>Endereço;</li><li>Perfil;</li><li>Mensagem;</li><li>Botão com a legenda **Aceitar**; ([A02][a02])</li><li>Botão com a legenda **Recusar**; ([A03][a03])</li><li>Botão com a legenda **Lixeira**; ([A04][a04])</li><li>Botão com a legenda **Entrada**; ([A05][a05])</li><li>Botão com ícone de fechar; ([A06][a06])</li><li>Botão com ícone de desligar. ([A07][a07])</li></ul></li></ul> Em seguida finaliza este caso de uso. |
 
 #### A02 - Escolher projeto
