@@ -38,15 +38,15 @@ Esse fluxo alternativo inicia quando o jogador aciona o botão com a legenda **A
 
 #### A03 - Recusar projeto
 
-Esse fluxo alternativo inicia quando o jogador aciona o botão com a legenda **Recusar**. Então, remove os botões de resposta, verifica se projeto recusado possui uma notícia, caso tenha é adicionado na lista de notícias, e exibe a seguinte mensagem: "Projeto foi recusado!", em seguida, retorna para o caso de uso.
+Esse fluxo alternativo inicia quando o jogador aciona o botão com a legenda **Recusar**. Então, o sistema remove os botões de resposta, verifica se projeto recusado possui uma notícia, caso tenha é adicionado na lista de notícias, e exibe a seguinte mensagem: "Projeto foi recusado!", em seguida, retorna para o caso de uso.
 
 #### A04 - Remover projeto
 
-Esse fluxo alternativo inicia quando o jogador aciona o botão com a legenda **Recusar**. Então, exclui o e-mail que estava selecionado, em seguida, retorna para tela anterior contendo a lista de e-mails recebido.
+Esse fluxo alternativo inicia quando o jogador aciona o botão com a legenda **Recusar**. Então, o sistema exclui o e-mail que estava selecionado, em seguida, e retorna para o caso de uso [Acessar E-mail](UC-Acessar-Email).
 
 #### A05 - Caixa de Entrada
 
-Esse fluxo alternativo inicia quando o jogador aciona o botão com a legenda **Entrada**. Então, retorna para tela anterior contendo a lista de e-mails recebido.
+Esse fluxo alternativo inicia quando o jogador aciona o botão com a legenda **Entrada**. Então, o sistema executa o caso de uso [Acessar E-mail](UC-Acessar-Email).
 
 #### A06 - Fechar
 
