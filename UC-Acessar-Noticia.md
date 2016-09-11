@@ -48,7 +48,7 @@ A conclusão deste caso de uso permite ao jogador realizar acesso as notícias p
 1. O sistema deve inserir uma nova notícia após passar um dia caso o projeto foi recusado pelo jogador.
 1. O sistema deve remover a notícia para consulta após ultrapassar 5 dias, desde a sua instância no navegador.
 
-[a01]: UC-Acessar-Projeto#a01-desligar-computador
-[A02]: UC-Acessar-Projeto#a02-fechar
+[a01]: UC-Acessar-Noticia#a01-desligar-computador
+[A02]: UC-Acessar-Noticia#a02-fechar
 
-[e01]: UC-Acessar-Projeto#e01-sem-noticias-disponivel
+[e01]: UC-Acessar-Noticia#e01-sem-noticias-disponivel
