@@ -36,13 +36,13 @@ Esse fluxo alternativo descreve os passos para simular uma tela de resposta do e
 
 Esse fluxo alternativo inicia quando o jogador aciona o botão com a legenda **Aceitar**. O sistema, ao receber essa ação, encerra este caso de uso e executa o caso de uso [Escolher Projeto]([UC-Escolher-Projeto]).
 
-#### A03 - Recusar projeto
+#### A03 - Recusar e-mail
 
 Esse fluxo alternativo inicia quando o jogador aciona o botão com a legenda **Recusar**. Então, o sistema remove os botões de resposta, verifica se projeto recusado possui uma notícia, caso tenha é adicionado na lista de notícias, e exibe a seguinte mensagem: "Projeto foi recusado!", em seguida, retorna para o caso de uso.
 
-#### A04 - Remover projeto
+#### A04 - Remover e-mail
 
-Esse fluxo alternativo inicia quando o jogador aciona o botão com a legenda **Recusar**. Então, o sistema exclui o e-mail que estava selecionado, em seguida, e retorna para o caso de uso [Acessar E-mail](UC-Acessar-Email).
+Esse fluxo alternativo inicia quando o jogador aciona o botão com a legenda **Lixeira**. Então, o sistema exclui o e-mail que estava selecionado, em seguida, e retorna para o caso de uso [Acessar E-mail](UC-Acessar-Email).
 
 #### A05 - Caixa de Entrada
 
@@ -73,7 +73,7 @@ A conclusão deste caso de uso permite ao jogador realizar acesso aos e-mails pa
 1. O sistema não deve permitir informações incompletas na tela de acesso ao e-mail.
 
 [a01]: UC-Acessar-Email#a01-selecionar-email
-[a02]: UC-Acessar-Email#a02-escolher-email
+[a02]: UC-Acessar-Email#a02-escolher-projeto
 [a03]: UC-Acessar-Email#a03-recusar-email
 [a04]: UC-Acessar-Email#a04-remover-email
 [a05]: UC-Acessar-Email#a05-caixa-de-entrada
