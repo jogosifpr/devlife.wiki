@@ -10,11 +10,10 @@ A aplicação web foi desenvolvida com a tecnologia Java, seguido os procediment
 
 ## Sumário (Andamento)
 
-1. [Plano de Gerenciamento](plano-de-gerenciamento)
-1. [Padrão de Desenvolvimento](padrao-de-desenvolvimento)
+1. [Plano de Gerenciamento](Plano-de-Gerenciamento)
 1. [Casos de Uso](Casos-de-Uso)
 1. [Banco de Dados](Banco-de-Dados)
-1. [Especificação do Webservice (Integração)](webservice-unity)
+1. [Especificação do Webservice (Integração)](Webservice-Unity)
 
 ## Ferramentas utilizadas
 
