@@ -1,4 +1,4 @@
-# Caso de uso - Acessar computador
+# Caso de uso - Acessar projeto
 - - - - 
 ## Descrição
 
@@ -19,13 +19,17 @@ Para acessar esse caso de uso o jogador deve estar na cena do computador, e ter 
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | **F1.** O caso de uso inicia quando o jogador aciona o ícone de computador no caso de uso [Acessar Computador](UC-Acessar-Computador). |  |
-| | **F2.** O sistema, recebendo essa ação, apresenta uma tela com os seguintes componentes:<ul><li>Ícone para cada projeto;</li><li>Nome do projeto;</li><li>Quantidade de turnos para concluir;</li><li>Barra de progresso;</li><li>Botão com ícone de trabalhar; ([A01][a01])</li><li>Botão com ícone de fechar. ([E01][e01])</li></ul> Em seguida finaliza este caso de uso. |
+| | **F2.** O sistema, recebendo essa ação, apresenta uma tela com os seguintes componentes:<ul><li>Ícone para cada projeto;</li><li>Nome do projeto;</li><li>Quantidade de turnos para concluir;</li><li>Barra de progresso;</li><li>Botão com ícone de trabalhar; ([A01][a01])</li><li>Botão com ícone de desligar; ([A02][a02])</li><li>Botão com ícone de fechar. ([E01][e01])</li></ul> Em seguida finaliza este caso de uso. |
 
 ### Fluxo Alternativo
 
 #### A01 - Trabalhar
 
 Esse fluxo alternativo inicia quando o jogador aciona o ícone de trabalhar. O sistema, ao receber essa ação, encerra este caso de uso e executa o caso de uso [Trabalhar](UC-Trabalhar).
+
+#### A02 - Desligar computador
+
+Esse fluxo alternativo inicia quando o jogador aciona o botão com ícone de desligar. Então, o sistema realiza a troca da cena do computador para casa, desbloqueio do personagem e a restauração dos objetos que fazem parte da casa, em seguida, finaliza este caso de uso.
 
 ### Fluxo de exceção
 
@@ -42,5 +46,6 @@ A conclusão deste caso de uso permite ao jogador realizar acesso aos projetos e
 1. O sistema não deve permitir informações incompletas na tela de acesso ao projeto.
 
 [a01]: UC-Acessar-Projeto#a01-trabalhar
+[a02]: UC-Acessar-Projeto#a02-desligar-computador
 
 [e01]: UC-Acessar-Projeto#e01-fechar
