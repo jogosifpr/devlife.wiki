@@ -36,13 +36,13 @@ Para acessar esse caso de uso o jogador deve estar com seu controle desbloqueado
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | **F1.** Esse fluxo alternativo inicia quando o jogador aciona o caso de uso [Dormir](UC-Dormir), e o sistema está processando animação de transição de período do tempo.| |
-| | **F2.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Verifica se período o jogo é madrugada, no qual é realizado transição de um dia para outro;</li><li>Realiza o envio dos dados via webservice; ([E01][e01])</li><li>Reinicia os dados enviados para o próximo envio.</li></ul> Em seguida finaliza este caso de uso. |
+| | **F2.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Verifica se período o jogo é madrugada, no qual é realizado transição de um dia para outro;</li><li>Realiza o envio dos dados via webservice; ([E01][e01])</li><li>Reinicia as informações coletadas para o próximo envio.</li></ul> Em seguida finaliza este caso de uso. |
 
 ### Fluxo de exceção
 
 #### E01 - Sem conexão com aplicação
 
-O sistema, ao identificar a inexistência de conectividade com aplicação Galactus, desconsidera os dados enviados, em seguida, reinicia as informações coletadas e retorna para o caso de uso.
+O sistema, ao identificar a inexistência de conectividade com aplicação Galactus, desconsidera os dados enviados, em seguida, retorna para o caso de uso.
 
 ## Pós-Condição
 
@@ -59,7 +59,7 @@ A conclusão deste caso de uso permite ao jogador realizar ação de dormir, res
 
 ## Regras do Negócio
 
-1. O sistema deve considerar um ciclo do dia, a transição do período da **Manhã**, **Tarde**, **Noite**, **Madrugada**.
+1. O sistema deve considerar um ciclo do dia, a transição do período da **Manhã**, **Tarde**, **Noite** e **Madrugada**.
 1. O sistema deve permitir o envio de dados via webservice, somente quando houver transição de um dia para outro.
 1. O sistema deve incrementar o dia, após realizar um ciclo do dia.
 
