@@ -8,7 +8,7 @@ O jogo foi desenvolvido com a arquitetura Unity - Game Engine, em C#(C-Sharp), c
 
 A aplicação web foi desenvolvida com a tecnologia Java, seguido os procedimentos estabelecidos pela arquitetura MVC e padrões de desenvolvimento, com base na documentação técnica disponibilizado pela [Oracle Technology Network](https://docs.oracle.com/javase/7/docs/api).
 
-## Sumário (Andamento)
+## Sumário
 
 1. [Plano de Gerenciamento](Plano-de-Gerenciamento)
 1. [Casos de Uso](Casos-de-Uso)
