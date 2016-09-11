@@ -19,7 +19,7 @@ Para acessar esse caso de uso o jogador deve estar na cena do computador, e ter 
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | **F1.** O caso de uso inicia quando o jogador aciona o ícone de navegador no caso de uso [Acessar Computador](UC-Acessar-Computador). |  |
-| | **F2.** O sistema, recebendo essa ação, apresenta uma tela contendo uma lista de notícias com os seguintes componentes: ([E01][e01])<ul><li>Título da notícia;</li><li>Texto da notícia;</li><li>Imagem ilustrativa;</li><li>Barra de rolagem para auxiliar na visualização das notícias;</li><li>Botão com ícone de fechar. ([A01][a01])</li><li>Botão com ícone de desligar; ([A02][a02])</li></ul> Em seguida finaliza este caso de uso. |
+| | **F2.** O sistema, recebendo essa ação, apresenta uma tela contendo uma lista de notícias com os seguintes componentes: ([E01][e01])<ul><li>Título da notícia;</li><li>Texto da notícia;</li><li>Imagem ilustrativa;</li><li>Barra de rolagem para auxiliar na visualização das notícias;</li><li>Botão com ícone de fechar; ([A01][a01])</li><li>Botão com ícone de desligar. ([A02][a02])</li></ul> Em seguida finaliza este caso de uso. |
 
 ### Fluxo Alternativo
 
