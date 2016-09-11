@@ -19,7 +19,7 @@ Para acessar esse caso de uso o jogador deve estar na cena do computador, e ter 
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | **F1.** O caso de uso inicia quando o jogador aciona o ícone de computador no caso de uso [Acessar Computador](UC-Acessar-Computador). |  |
-| | **F2.** O sistema, recebendo essa ação, apresenta uma tela com os seguintes componentes:<ul><li>Ícone para cada projeto;</li><li>Nome do projeto;</li><li>Quantidade de turnos para concluir;</li><li>Barra de progresso;</li><li>Botão com ícone de trabalhar; ([A01][a01])</li><li>Botão com ícone de desligar; ([A02][a02])</li><li>Botão com ícone de fechar. ([A03][a03])</li></ul> Em seguida finaliza este caso de uso. |
+| | **F2.** O sistema, recebendo essa ação, apresenta uma tela com os seguintes componentes: ([E01][e01])<ul><li>Ícone para cada projeto;</li><li>Nome do projeto;</li><li>Quantidade de turnos para concluir;</li><li>Barra de progresso;</li><li>Botão com ícone de trabalhar; ([A01][a01])</li><li>Botão com ícone de desligar; ([A02][a02])</li><li>Botão com ícone de fechar. ([A03][a03])</li></ul> Em seguida finaliza este caso de uso. |
 
 ### Fluxo Alternativo
 
