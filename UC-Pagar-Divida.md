@@ -1,0 +1,47 @@
+# Caso de uso - Pagar dívida
+- - - - 
+## Descrição
+
+Este caso de uso tem a finalidade de apresentar a funcionalidade de pagar dívida. Essa funcionalidade é composta por controle de despesas que são atribuídas ao jogador.
+
+## Atores Relacionados
+
+1. Jogador: ator responsável por executar o caso de uso.
+
+## Pré-condição
+
+Para acessar esse caso de uso o jogador deve estar com seu controle desbloqueado, estar dentro do campo de colisão da dívida, e ter executado ação da tecla TAB.
+
+## Fluxo de Eventos
+
+### Fluxo Básico
+
+| **[ator]**        | **[sistema]**       |
+| :---------------- |:------------------- |
+| **F1.** O caso de uso inicia quando o jogador aciona o caso de uso [Pagar Dívida](UC-Pagar-Divida). |  |
+| | **F2.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Apresenta a tela de dívidas, contendo uma lista dupla de contas, sobrepondo a tela do jogo, com os seguintes componentes:<ul><li>Nome da conta;</li><li>Valor da conta;</li><li>Caixa de marcação;</li><li>Valor total das contas marcadas;</li><li>Botão com a legenda **Pagar**.</li></ul></li></ul> |
+| **F3.** O jogador marca as contas que deseja e aciona o botão **Pagar**. |  |
+| | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Altera caixa de marcação como paga;</li><li>Desconta o dinheiro do jogador pelo valor total das contas que foram marcadas. ([E01][e01])</li></ul> |
+| **F5.** O jogador aciona a tecla TAB. |  |
+| | **F4.** O sistema, recebendo essa ação, remove a tela de dívidas, em seguida, finaliza este caso de uso. |
+
+### Fluxo Alternativo
+
+Este caso de uso não possui fluxo alternativo.
+
+### Fluxo de exceção
+
+#### E01 - Sem dinheiro
+
+O sistema, ao identificar a insuficiência de dinheiro, realiza o bloqueio do pagamento, em seguida, retorna para o caso de uso.
+
+## Pós-Condição
+
+A conclusão deste caso de uso permite ao jogador realizar pagamento das dívidas, desta forma, evitando o endividamento do jogador, e a consequência do game over.
+
+## Regras do Negócio
+
+1. O sistema não deve permitir que o jogador realize o pagamento de uma dívida sem possuir dinheiro suficiente.
+1. O sistema deve gerar o game over, após o número de dívidas atrasadas ser maior que 10.
+
+[e01]: UC-Pagar-Divida#e01-sem-dinheiro
