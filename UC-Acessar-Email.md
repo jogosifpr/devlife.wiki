@@ -25,7 +25,7 @@ Para acessar esse caso de uso o jogador deve estar na cena do computador, e ter 
 
 #### A01 - Fechar
 
-Esse fluxo alternativo inicia quando o jogador aciona o botão com ícone de fechar. Então, o sistema remove a tela de acesso as notícias, em seguida, encerra este caso de uso e retorna para o caso de uso [Acessar Computador](UC-Acessar-Computador).
+Esse fluxo alternativo inicia quando o jogador aciona o botão com ícone de fechar. Então, o sistema remove a tela de acesso aos e-mails, em seguida, encerra este caso de uso e retorna para o caso de uso [Acessar Computador](UC-Acessar-Computador).
 
 #### A02 - Desligar computador
 
@@ -39,7 +39,7 @@ O sistema, ao identificar a inexistência de e-mails, apresenta a tela com a lis
 
 ## Pós-Condição
 
-A conclusão deste caso de uso permite ao jogador realizar acesso aos e-mails para leitura ao longo do jogo e disponibilizar as informações para o caso de uso [Escolher Projeto](UC-Escolher-Projeto).
+A conclusão deste caso de uso permite ao jogador realizar acesso aos e-mails para leitura ao longo do jogo, e disponibilizar as informações para o caso de uso [Escolher Projeto](UC-Escolher-Projeto).
 
 ## Regras do Negócio
 
