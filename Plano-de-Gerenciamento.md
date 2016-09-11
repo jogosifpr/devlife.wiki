@@ -1,4 +1,4 @@
-# Plano de Gerenciamento do Projeto
+# Plano de Gerenciamento
 
 ## Plano de gerenciamento do cronograma
 
