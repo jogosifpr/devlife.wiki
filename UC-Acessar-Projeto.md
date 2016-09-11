@@ -19,7 +19,7 @@ Para acessar esse caso de uso o jogador deve estar na cena do computador, e ter 
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | **F1.** O caso de uso inicia quando o jogador aciona o ícone de computador no caso de uso [Acessar Computador](UC-Acessar-Computador). |  |
-| | **F2.** O sistema, recebendo essa ação, apresenta uma tela com os seguintes componentes:<ul><li>Ícone para cada projeto;</li><li>Nome do projeto;</li><li>Quantidade de turnos para concluir;</li><li>Barra de progresso;</li><li>Botão com ícone de trabalhar; ([A01][a01])</li><li>Botão com ícone de desligar; ([A02][a02])</li><li>Botão com ícone de fechar. ([E01][e01])</li></ul> Em seguida finaliza este caso de uso. |
+| | **F2.** O sistema, recebendo essa ação, apresenta uma tela com os seguintes componentes:<ul><li>Ícone para cada projeto;</li><li>Nome do projeto;</li><li>Quantidade de turnos para concluir;</li><li>Barra de progresso;</li><li>Botão com ícone de trabalhar; ([A01][a01])</li><li>Botão com ícone de desligar; ([A02][a02])</li><li>Botão com ícone de fechar. ([A03][a03])</li></ul> Em seguida finaliza este caso de uso. |
 
 ### Fluxo Alternativo
 
@@ -31,11 +31,15 @@ Esse fluxo alternativo inicia quando o jogador aciona o ícone de trabalhar. O s
 
 Esse fluxo alternativo inicia quando o jogador aciona o botão com ícone de desligar. Então, o sistema realiza a troca da cena do computador para casa, desbloqueio do personagem e a restauração dos objetos que fazem parte da casa, em seguida, finaliza este caso de uso.
 
-### Fluxo de exceção
-
-#### E01 - Fechar
+#### A03 - Fechar
 
 O sistema, ao identificar o clique no ícone de fechar, remove a tela de acesso ao projeto, em seguida, encerra este caso de uso e executa caso de uso [Acessar Computador](UC-Acessar-Computador).
+
+### Fluxo de exceção
+
+#### E01 - Nenhum conteúdo disponível
+
+O sistema, ao identificar a inexistência de projetos, apresenta a tela com a lista de projetos em branco.
 
 ## Pós-Condição
 
@@ -47,5 +51,6 @@ A conclusão deste caso de uso permite ao jogador realizar acesso aos projetos e
 
 [a01]: UC-Acessar-Projeto#a01-trabalhar
 [a02]: UC-Acessar-Projeto#a02-desligar-computador
+[a03]: UC-Acessar-Projeto#a01-fechar
 
-[e01]: UC-Acessar-Projeto#e01-fechar
+[e01]: UC-Acessar-Projeto#e01-nenhum-conteudo-disponivel
