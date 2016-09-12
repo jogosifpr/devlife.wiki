@@ -74,7 +74,7 @@ O sistema, ao identificar a inexistência de e-mails, apresenta a tela com a lis
 
 ## Pós-Condição
 
-A conclusão deste caso de uso permite ao jogador realizar acesso aos e-mails para leitura ao longo do jogo, e disponibilizar as informações para o caso de uso [Escolher Projeto](UC-Escolher-Projeto).
+A conclusão deste caso de uso permite ao jogador realizar acesso aos e-mails para leitura, e escolher proposta de e-mail ao longo do jogo.
 
 ## Regras do Negócio
 
