@@ -24,7 +24,6 @@ Os dados que o jogo fornecerá poderão ser usados pelos professores com as segu
  * Percentual de progresso:
    * Avaliação de desempenho no projeto;
    * Comprometimento com a profissão.
- * Prazo de entrega:
    * Organização com as tarefas;
    * Desempenho em resolver problemas.
 1. <b>Definir quantidade de pessoas que terminaram o jogo de modo a:</b>
