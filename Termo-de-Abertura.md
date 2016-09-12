@@ -32,18 +32,18 @@ Os dados que o jogo fornecerá poderão ser usados pelos professores com as segu
  * Baixo desempenho social (divorciado).
 1. <b>Definir comparação entre os impactos realizados na sociedade:</b>
  * Áreas da sociedade afetadas:
-   * Levantamento de quais áreas da sociedade foram mais interferidas pelos jogadores(meio ambiente, tecnologia, educação, criminalidade, saúde, desigualdade social);
-   * Levantamento específico de como as áreas sociais foram afetadas, desenvolvimento ou retrocesso.
+    * Levantamento de quais áreas da sociedade foram mais interferidas pelos jogadores(meio ambiente, tecnologia, educação, criminalidade, saúde, desigualdade social);
+    * Levantamento específico de como as áreas sociais foram afetadas, desenvolvimento ou retrocesso.
 1. <b>Definir um padrão de comportamento entre os jogadores através:</b>
  * Situação:
-   * Quantidade de dinheiro;
-   * Quantidade de despesa;
-   * Socialização.
+    * Quantidade de dinheiro;
+    * Quantidade de despesa;
+    * Socialização.
  * Tempo de ação:
-   * Passagem dos dias para o jogador;
-   * Tempo de jogo.
+    * Passagem dos dias para o jogador;
+    * Tempo de jogo.
  * Quantidade de cliques:
-   * Nível em relação a ansiedade, insegurança e confiança.
+    * Nível em relação a ansiedade, insegurança e confiança.
 
 ## Considerações Finais
 
