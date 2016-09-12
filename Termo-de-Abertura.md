@@ -49,7 +49,7 @@ Os dados que o jogo fornecerá poderão ser usados pelos professores com as segu
 ## Considerações Finais
 
 Foz do Iguaçu é uma região muito conhecida pelo turismo, entretanto, aqui é um forte ponto de incentivo ao desenvolvimento tecnológico, com incubadora de empresas na área de tecnologia, sendo uma região com incentivo ao desenvolvimento de softwares. Neste sentido, o desenvolvimento do jogo, com posterior disponibilização tem o intuito de trabalhar o desenvolvimento associado à reflexão, não só com valores tecnológicos, mas no desenvolvimento humano também.
-Atualmente o jogo encontra-se em estágio de desenvolvimento, com previsão de lançamento de uma versão beta para o final do ano de 2016.
+O jogo encontra-se na plataforma web, em sua versão beta.
 
 ## Referências Bibliográficas
 
