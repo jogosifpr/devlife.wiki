@@ -25,7 +25,12 @@ Para acessar esse caso de uso o jogador deve estar na cena do computador, e ter 
 
 #### A01 - Trabalhar
 
-Esse fluxo alternativo inicia quando o jogador aciona o ícone de trabalhar. O sistema, ao receber essa ação, encerra este caso de uso e executa o caso de uso [Trabalhar](UC-Trabalhar).
+Esse fluxo alternativo descreve os passos para simular ação de trabalhar no projeto. Em seguida finaliza este caso de uso.
+
+| **[ator]**        | **[sistema]**       |
+| :---------------- |:------------------- |
+| **F1.** O caso de uso inicia quando o jogador aciona o ícone de trabalhar, no caso de uso [Acessar Projeto](UC-Acessar-Projeto). |  |
+| | **F2.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Aumenta o progresso;</li><li>Diminui um turno para entrega;</li><li>Diminui um ponto de energia do jogador;</li><li>Altera para o próximo período do dia;</li><li>Verifica se o projeto chegou no nível de progresso 100%, para receber o pagamento pelo trabalho e gerar uma nova notícia no navegador.</li></ul> Em seguida finaliza este caso de uso. |
 
 #### A02 - Desligar computador
 
