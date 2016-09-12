@@ -1,6 +1,6 @@
 # Análise e Especificação de Requisitos
 
-Essa página tem por finalidade registrar as informações relacionadas a analise e as especificações de requisitos do projeto Galactus e do jogo Dev Life, envolvendo as atividades que determinarão os seus objetivos e todas as restrições associadas a eles.
+Essa página tem por finalidade registrar as informações relacionadas a análise e as especificação de requisitos do projeto Galactus e do jogo Dev Life, envolvendo as atividades que determinarão os seus objetivos e todas as restrições associadas a eles.
 
 ### **Especificações:**
 
