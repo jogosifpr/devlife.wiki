@@ -1,6 +1,6 @@
 # Análise e Especificação de Requisitos
 
-Especificação técnica para a criação do serviço de integração entre o Dev Life e o sistema Galactus, para isto, foi utilizado o consumo do webservice do Unity - Game Engine para uma aplicação Java, no qual é demostrado abaixo.
+Está área é destinada para a analise e as especificações de requisitos do projeto Galactus e do jogo Dev Life, envolvendo as atividades que determinarão os seus objetivos e todas as restrições associadas a eles.
 
 ### **Especificações:**
 
