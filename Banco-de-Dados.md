@@ -2,7 +2,7 @@
 
 ![MER-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/MER-DevLife.png)
 
-## Dicionário de Dados
+## Dicionário de Dados (clique para expandir)
 
 <details>
 <summary>Tutorial - Define as instruções que serão exibidas para os jogadores</summary>
@@ -81,7 +81,7 @@ id_noticia | Código da notícia  | SERIAL  |     | Não | | Referência tabela 
 
 ![MER-Galactus](https://github.com/jogosifpr/devlife/blob/master/documentation/MER-Galactus.png)
 
-## Dicionário de Dados
+## Dicionário de Dados (clique para expandir)
 
 <details>
 <summary>Permissão - Define as permissões dos jogadores</summary>
