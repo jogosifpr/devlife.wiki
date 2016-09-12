@@ -52,7 +52,6 @@ A conclusão deste caso de uso permite ao jogador realizar acesso aos projetos e
 
 ## Regras do Negócio
 
-1. O sistema deve gerar uma notícia após o projeto completar 100%.
 1. O sistema não deve permitir interação de projetos superior à 100%.
 1. O sistema não deve permitir informações incompletas na tela de acesso ao projeto.
 1. Após realizar ação de trabalhar, o sistema deve aumentar o progresso do projeto em 20%.
