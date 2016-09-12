@@ -4,7 +4,47 @@
 
 A era atual, dita como era da informação traz consigo uma bagagem tecnológica, dentre as quais, um elemento relevante nesse contexto são os jogos. Que apesar da sua forte atuação junto ao entretenimento, seu uso enquanto ferramenta educacional, terapêutica e formativa vem se expandindo cada vez mais. Dentro desta linha, este projeto se propõe a apresentar uma aplicação web que envolve o jogo que está sendo desenvolvido no Instituto Federal do Paraná (IFPR), Campus Foz do Iguaçu, PR. O jogo encontra-se inserido na linha educacional formativa, no intuito de reflexões sociais e pessoais para as pessoas, principalmente para os que trabalham com desenvolvimento de softwares.
 
+## Justificativa
 
+O jogo desenvolvido pelo grupo de pesquisa e desenvolvimento de jogos do IFPR, campus Foz do Iguaçu, tem a intenção de ser usado em sala de aula pelos professores. Este projeto pretende coletar e disponibilizar de maneira intuitiva, os dados dos jogadores a fim de aprimorar e facilitar o uso do jogo como ferramenta de aprendizado pelos docentes.
+
+## Objetivo
+
+Utilizar o jogo como ferramenta acadêmica, levando conscientização/reflexão de forma lúdica para aplicação em sala de aula para os alunos de graduação ou nível técnico, com o propósito de coletar dados para análise a respeito dos futuros profissionais de Tecnologia da Informação. Sendo necessário desenvolver uma aplicação web que esteja integrada com o jogo Dev Life - Programação Consciente para manipular e apresentar de maneira detalhada os dados que serão fornecidos pelos jogadores.
+
+Os dados que o jogo fornecerá poderão ser usados pelos professores com as seguintes intenções:
+
+1. Definir o perfil dos jogadores através:
+ * Idade;
+ * Sexo;
+ * Nacionalidade ou Estado.
+1. Definir os projetos aceitos e realizados pelos jogadores:
+ * Projetos aceitos;
+ * Projetos concluídos;
+ * Percentual de progresso;
+   * Avaliação de desempenho no projeto;
+   * Comprometimento com a profissão.
+ * Prazo de entrega
+   * Organização com as tarefas;
+   * Desempenho em resolver problemas.
+1. Definir quantidade de pessoas que terminaram o jogo de modo a: 
+ * Completar o jogo;
+ * Baixo desempenho financeiro (falência);
+ * Baixo desempenho social (divorciado).
+1. Definir comparação entre os impactos realizados na sociedade: 
+ * Áreas da sociedade afetadas
+   * Levantamento de quais áreas da sociedade foram mais interferidas pelos jogadores(meio ambiente, tecnologia, educação, criminalidade, saúde, desigualdade social);
+   * Levantamento específico de como as áreas sociais foram afetadas, desenvolvimento ou retrocesso.
+1. Definir um padrão de comportamento entre os jogadores através:
+ * Situação
+   * Quantidade de dinheiro;
+   * Quantidade de despesa;
+   * Socialização.
+ * Tempo de ação
+   * Passagem dos dias para o jogador;
+   * Tempo de jogo.
+ * Quantidade de cliques
+   * Nível em relação a ansiedade, insegurança e confiança.
 
 ## Considerações Finais
 
