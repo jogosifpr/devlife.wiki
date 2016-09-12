@@ -21,10 +21,10 @@ Os dados que o jogo fornecerá poderão ser usados pelos professores com as segu
 1. Definir as escolhas dos projetos realizados pelos jogadores:
  * Projetos aceitos;
  * Projetos concluídos;
- * Percentual de progresso;
+ * Percentual de progresso:
    * Avaliação de desempenho no projeto;
    * Comprometimento com a profissão.
- * Prazo de entrega
+ * Prazo de entrega:
    * Organização com as tarefas;
    * Desempenho em resolver problemas.
 1. Definir quantidade de pessoas que terminaram o jogo de modo a: 
@@ -32,18 +32,18 @@ Os dados que o jogo fornecerá poderão ser usados pelos professores com as segu
  * Baixo desempenho financeiro (falência);
  * Baixo desempenho social (divorciado).
 1. Definir comparação entre os impactos realizados na sociedade: 
- * Áreas da sociedade afetadas
+ * Áreas da sociedade afetadas:
    * Levantamento de quais áreas da sociedade foram mais interferidas pelos jogadores(meio ambiente, tecnologia, educação, criminalidade, saúde, desigualdade social);
    * Levantamento específico de como as áreas sociais foram afetadas, desenvolvimento ou retrocesso.
 1. Definir um padrão de comportamento entre os jogadores através:
- * Situação
+ * Situação:
    * Quantidade de dinheiro;
    * Quantidade de despesa;
    * Socialização.
- * Tempo de ação
+ * Tempo de ação:
    * Passagem dos dias para o jogador;
    * Tempo de jogo.
- * Quantidade de cliques
+ * Quantidade de cliques:
    * Nível em relação a ansiedade, insegurança e confiança.
 
 ## Considerações Finais
