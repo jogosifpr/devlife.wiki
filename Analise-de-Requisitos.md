@@ -5,7 +5,6 @@
 | **[Código]**      | **[Descrição]**     |
 | :---------------- |:------------------- |
 | **RF01**  | O jogo deve coletar dados do jogador durante seu gameplay. |
-| ****  |  |
 
 ## Requisitos funcionais - Galactus
 
