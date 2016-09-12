@@ -1,5 +1,3 @@
-# Análise e Especificação de Requisitos
-
 ## Requisitos funcionais - Dev Life
 
 | **[Código]**      | **[Descrição]**     |
