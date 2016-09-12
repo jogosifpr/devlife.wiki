@@ -14,10 +14,8 @@
 1. [UC - Pagar Dívida] (UC-Pagar-Divida)
 1. [UC - Acessar Computador] (UC-Acessar-Computador)
     * 5.1 [UC - Acessar Projeto] (UC-Acessar-Projeto)
-    * 5.1.1 [UC - Trabalhar] (UC-Trabalhar)
     * 5.2 [UC - Acessar Notícia] (UC-Acessar-Noticia)
     * 5.3 [UC - Acessar E-mail] (UC-Acessar-Email)
-    * 5.3.1 [UC - Escolher Projeto] (UC-Escolher-Projeto)
 
 # Diagrama de Caso de Uso Geral - Galactus
 
