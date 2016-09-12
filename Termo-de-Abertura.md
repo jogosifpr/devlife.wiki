@@ -2,7 +2,7 @@
 
 ## Introdução
 
-A era atual, dita como era da informação traz consigo uma bagagem tecnológica, dentre as quais, um elemento relevante nesse contexto são os jogos. Que apesar da sua forte atuação junto ao entretenimento, seu uso enquanto ferramenta educacional, terapêutica e formativa vem se expandindo cada vez mais. Dentro desta linha, este projeto se propõe a apresentar uma aplicação web que envolve o jogo que está sendo desenvolvido no Instituto Federal do Paraná (IFPR), Campus Foz do Iguaçu, PR. O jogo encontra-se inserido na linha educacional formativa, no intuito de reflexões sociais e pessoais para as pessoas, principalmente para os que trabalham com desenvolvimento de softwares.
+A era atual, dita como era da informação traz consigo uma bagagem tecnológica, dentre as quais, um elemento relevante nesse contexto são os jogos. Que apesar da sua forte atuação junto ao entretenimento, seu uso enquanto ferramenta educacional, terapêutica e formativa vem se expandindo cada vez mais. Dentro desta linha, este projeto se propõe a apresentar uma aplicação web (Galactus) que envolve o jogo que está sendo desenvolvido no Instituto Federal do Paraná (IFPR), Campus Foz do Iguaçu, PR. O jogo encontra-se inserido na linha educacional formativa, no intuito de reflexões sociais e pessoais para as pessoas, principalmente para os que trabalham com desenvolvimento de softwares.
 
 ## Justificativa
 
