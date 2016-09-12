@@ -46,7 +46,7 @@ Esse fluxo alternativo inicia quando o jogador aciona o botão com a legenda **L
 
 #### A05 - Caixa de Entrada
 
-Esse fluxo alternativo inicia quando o jogador aciona o botão com a legenda **Entrada**. Então, o sistema executa o caso de uso [Acessar E-mail](UC-Acessar-Email).
+Esse fluxo alternativo inicia quando o jogador aciona o botão com a legenda **Entrada**. Então, o sistema retorna para o caso de uso [Acessar E-mail](UC-Acessar-Email).
 
 #### A06 - Fechar
 
@@ -70,6 +70,7 @@ A conclusão deste caso de uso permite ao jogador realizar acesso aos e-mails pa
 
 1. O sistema deve gerar os e-mails uma vez por dia.
 1. O sistema deve gerar os e-mails de forma aleatória.
+1. O sistema deve gerar uma notícia no próximo dia, após e-mail ser recusado.
 1. O sistema não deve permitir informações incompletas na tela de acesso ao e-mail.
 
 [a01]: UC-Acessar-Email#a01-selecionar-e-mail
