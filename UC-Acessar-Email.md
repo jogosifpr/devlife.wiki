@@ -76,6 +76,15 @@ O sistema, ao identificar a inexistência de e-mails, apresenta a tela com a lis
 
 A conclusão deste caso de uso permite ao jogador realizar acesso aos e-mails para leitura, e escolher proposta de e-mail ao longo do jogo.
 
+## Fluxo de status da movimentação.
+
+![uc.status.movimentar](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-DevLife-Status-Email.png)
+
+1. **Novo**: É o status inicial do e-mail. Ele é definido quando está sem interação.
+1. **Visualizado**: É o status definido quando foi solicitado visualização do e-mail.
+1. **Aceito**: É o status definido quando o jogador escolhe aceitar proposta do e-mail.
+1. **Recusado**: É o status definido quando o jogador escolhe recusar proposta do e-mail.
+
 ## Regras do Negócio
 
 1. O sistema deve gerar os e-mails uma vez por dia.
