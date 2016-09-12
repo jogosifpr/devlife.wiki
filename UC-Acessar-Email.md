@@ -48,7 +48,7 @@ Esse fluxo alternativo descreve os passos para simular a escolha de recusar uma 
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | **F1.** O caso de uso inicia quando o jogador aciona o botão com a legenda **Recusar**, no caso de uso [Acessar E-mail](UC-Acessar-Email). |  |
-| | **F2.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Altera o status do e-mail para recusado;</li><li>Verifica se projeto recusado possui uma notícia, caso tenha é adicionado na lista de notícias;</li><li>Remove os botões de resposta;</li><li>Exibe a seguinte mensagem: "Projeto foi recusado!".</li></ul> Em seguida finaliza este caso de uso. |
+| | **F2.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Altera o status do e-mail para recusado;</li><li>Verifica se projeto possui uma notícia, caso tenha é adicionado na lista de notícias;</li><li>Remove os botões de resposta;</li><li>Exibe a seguinte mensagem: "Projeto foi recusado!".</li></ul> Em seguida finaliza este caso de uso. |
 
 #### A04 - Remover e-mail
 
