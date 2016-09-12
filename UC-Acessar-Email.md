@@ -83,7 +83,7 @@ A conclusão deste caso de uso permite ao jogador realizar acesso aos e-mails pa
 1. O sistema deve permitir escolher apenas uma resposta por e-mail.
 1. O sistema não deve permitir informações incompletas na tela de acesso ao e-mail.
 1. Após o e-mail ser recusado, o sistema deve gerar uma notícia no próximo dia.
-1. Após o e-mail ser respondido, o sistema não deve permitir realizar interações com e-mail.
+1. Após o e-mail ser respondido, o sistema não deve permitir interações com e-mail.
 
 [a01]: UC-Acessar-Email#a01-selecionar-e-mail
 [a02]: UC-Acessar-Email#a02-aceitar-e-mail
