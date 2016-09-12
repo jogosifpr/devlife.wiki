@@ -2,14 +2,14 @@
 
 ## Requisitos funcionais - Dev Life
 
-| **[código]**      | **[descrição]**     |
+| **[Código]**      | **[Descrição]**     |
 | :---------------- |:------------------- |
 | **RF01**  | O jogo deve coletar dados do jogador durante seu gameplay. |
 | ****  |  |
 
 ## Requisitos funcionais - Galactus
 
-| **[código]**      | **[descrição]**     |
+| **[Código]**      | **[Descrição]**     |
 | :---------------- |:------------------- |
 | **RF01**  | O sistema deve cadastrar, alterar, remover e visualizar Turma; |
 | **RF02**  | O sistema deve cadastrar, alterar, remover e visualizar Aluno; |
@@ -32,14 +32,14 @@
 
 ## Regras de Negócios - Dev Life
 
-| **[código]**      | **[descrição]**     |
+| **[Código]**      | **[Descrição]**     |
 | :---------------- |:------------------- |
 | **RN01** | Se não possuir conexão via internet não será possível jogar. |
 | **RN02** | É necessário estar autenticado para poder jogar. |
 
 ## Regras de Negócios - Galactus
 
-| **[código]**      | **[descrição]**     |
+| **[Código]**      | **[Descrição]**     |
 | :---------------- |:------------------- |
 | **RN01** | Para se cadastrar no sistema o usuário deverá aceitar os termos de uso do sistema; |
 | **RN02** | Os dados os usuários devem ser anônimos no sistema; |
@@ -48,7 +48,7 @@
 
 ## Requisitos não funcionais (tecnológica) - Dev Life
 
-| **[código]**      | **[descrição]**     |
+| **[Código]**      | **[Descrição]**     |
 | :---------------- |:------------------- |
 | **RNF01** | O jogo foi desenvolvido através da Unity Game Engine; |
 | **RNF02** | O jogo foi desenvolvido utilizando tecnologia C#(C-Sharp); |
@@ -57,7 +57,7 @@
 
 ## Requisitos não funcionais (tecnológica) - Galactus
 
-| **[código]**      | **[descrição]**     |
+| **[Código]**      | **[Descrição]**     |
 | :---------------- |:------------------- |
 | **RNF01** | O sistema deve ser desenvolvido com base na tecnologia JavaServer Faces(JSF); |
 | **RNF02** | O sistema deve possuir complemento no desenvolvimento utilizando tecnologia PrimeFaces; |
