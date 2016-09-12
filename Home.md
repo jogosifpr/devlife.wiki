@@ -6,7 +6,7 @@ O projeto consiste em duas partes distintas que se comunicam, são elas o jogo D
 
 O jogo foi desenvolvido com a arquitetura Unity - Game Engine, em C#(C-Sharp), com base na documentação técnica disponibilizada pela [Unity Technologies](https://docs.unity3d.com/ScriptReference).
 
-A aplicação web foi desenvolvida com a tecnologia Java, seguido os procedimentos estabelecidos pela arquitetura MVC e padrões de desenvolvimento, com base na documentação técnica disponibilizado pela [Oracle Technology Network](https://docs.oracle.com/javase/7/docs/api).
+A aplicação web (Galactus) foi desenvolvida com a tecnologia Java, seguido os procedimentos estabelecidos pela arquitetura MVC e padrões de desenvolvimento, com base na documentação técnica disponibilizado pela [Oracle Technology Network](https://docs.oracle.com/javase/7/docs/api).
 
 ## Sumário
 
