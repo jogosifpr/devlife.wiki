@@ -14,11 +14,11 @@ Utilizar o jogo como ferramenta acadêmica, levando conscientização/reflexão 
 
 Os dados que o jogo fornecerá poderão ser usados pelos professores com as seguintes intenções:
 
-1. Definir o perfil dos jogadores através:
+1. <b>Definir o perfil dos jogadores através:</b>
  * Idade;
  * Sexo;
  * Nacionalidade ou Estado.
-1. Definir as escolhas dos projetos realizados pelos jogadores:
+1. <b>Definir as escolhas dos projetos realizados pelos jogadores:</b>
  * Projetos aceitos;
  * Projetos concluídos;
  * Percentual de progresso:
@@ -27,15 +27,15 @@ Os dados que o jogo fornecerá poderão ser usados pelos professores com as segu
  * Prazo de entrega:
    * Organização com as tarefas;
    * Desempenho em resolver problemas.
-1. Definir quantidade de pessoas que terminaram o jogo de modo a: 
+1. <b>Definir quantidade de pessoas que terminaram o jogo de modo a:</b>
  * Completar o jogo;
  * Baixo desempenho financeiro (falência);
  * Baixo desempenho social (divorciado).
-1. Definir comparação entre os impactos realizados na sociedade: 
+1. <b>Definir comparação entre os impactos realizados na sociedade:</b>
  * Áreas da sociedade afetadas:
    * Levantamento de quais áreas da sociedade foram mais interferidas pelos jogadores(meio ambiente, tecnologia, educação, criminalidade, saúde, desigualdade social);
    * Levantamento específico de como as áreas sociais foram afetadas, desenvolvimento ou retrocesso.
-1. Definir um padrão de comportamento entre os jogadores através:
+1. <b>Definir um padrão de comportamento entre os jogadores através:</b>
  * Situação:
    * Quantidade de dinheiro;
    * Quantidade de despesa;
