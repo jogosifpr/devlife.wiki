@@ -10,6 +10,7 @@ A aplicação web foi desenvolvida com a tecnologia Java, seguido os procediment
 
 ## Sumário
 
+1. [Termo de Abertura](Termo-de-Abertura)
 1. [Plano de Gerenciamento](Plano-de-Gerenciamento)
 1. [Casos de Uso](Casos-de-Uso)
 1. [Banco de Dados](Banco-de-Dados)
