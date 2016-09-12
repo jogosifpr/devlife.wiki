@@ -111,8 +111,8 @@ public class Jogo {
 	}
 	
 	// Verificando inconsistência no desempenho do jogador.	
-	private boolean isValidoDesempenho(String aceito, String projeto, String progresso){
-		return aceito!=null && projeto!=null && progresso!=null;
+	private boolean isValidoDesempenho(String situacao, String projeto, String progresso){
+		return situacao!=null && projeto!=null && progresso!=null;
 	}
 }
 ```
