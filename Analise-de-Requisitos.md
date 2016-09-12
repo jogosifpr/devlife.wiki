@@ -10,5 +10,5 @@ Especificação técnica para a criação do serviço de integração entre o De
 ### **Definições**
 
   - Requisitos funcionais: Eles vão estabelecer como o sistema vai agir, e o que deve fazer;
-  - Requisitos não funcionais (tecnológica): Definem as propriedades do sistema e suas restrições;
+  - Requisitos não funcionais (tecnológica): Define as propriedades do sistema e suas restrições;
   - Regras de negócios: Define a forma de fazer o negócio, regras, e normas do sistema.
