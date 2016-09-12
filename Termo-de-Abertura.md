@@ -10,7 +10,7 @@ O jogo desenvolvido pelo grupo de pesquisa e desenvolvimento de jogos do IFPR, c
 
 ## Objetivo
 
-Utilizar o jogo como ferramenta acadêmica, levando conscientização/reflexão de forma lúdica para aplicação em sala de aula para os alunos de graduação ou nível técnico, com o propósito de coletar dados para análise a respeito dos futuros profissionais de Tecnologia da Informação. Sendo necessário desenvolver uma aplicação web que esteja integrada com o jogo Dev Life - Programação Consciente para manipular e apresentar de maneira detalhada os dados que serão fornecidos pelos jogadores.
+Utilizar o jogo como ferramenta acadêmica, levando conscientização/reflexão de forma lúdica para aplicação em sala de aula para os alunos de graduação ou nível técnico, com o propósito de coletar dados para análise a respeito dos futuros profissionais de Tecnologia da Informação. Sendo necessário desenvolver uma aplicação web (Galactus) que esteja integrada com o jogo Dev Life - Programação Consciente para manipular e apresentar de maneira detalhada os dados que serão fornecidos pelos jogadores.
 
 Os dados que o jogo fornecerá poderão ser usados pelos professores com as seguintes intenções:
 
@@ -18,7 +18,7 @@ Os dados que o jogo fornecerá poderão ser usados pelos professores com as segu
  * Idade;
  * Sexo;
  * Nacionalidade ou Estado.
-1. Definir os projetos aceitos e realizados pelos jogadores:
+1. Definir as escolhas dos projetos realizados pelos jogadores:
  * Projetos aceitos;
  * Projetos concluídos;
  * Percentual de progresso;
