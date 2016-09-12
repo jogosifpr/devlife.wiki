@@ -22,10 +22,10 @@ Os dados que o jogo fornecerá poderão ser usados pelos professores com as segu
  * Projetos aceitos;
  * Projetos concluídos;
  * Percentual de progresso:
-   * Avaliação de desempenho no projeto;
-   * Comprometimento com a profissão.
-   * Organização com as tarefas;
-   * Desempenho em resolver problemas.
+    * Avaliação de desempenho no projeto;
+    * Comprometimento com a profissão.
+    * Organização com as tarefas;
+    * Desempenho em resolver problemas.
 1. <b>Definir quantidade de pessoas que terminaram o jogo de modo a:</b>
  * Completar o jogo;
  * Baixo desempenho financeiro (falência);
