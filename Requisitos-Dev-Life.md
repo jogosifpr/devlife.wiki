@@ -18,17 +18,16 @@ Este documento especifica os requisitos do jogo Dev Life - Programação Conscie
 | **RF10**  | O jogo possui sistema de e-mail; |
 | **RF11**  | O jogo possui sistema de estação de trabalh; |
 | **RF12**  | O jogo possui sistema de notícias; |
-| **RF13**  | O jogo possui sistema de gravação do jogo; |
-| **RF14**  | O jogo possui sistema de game over. |
 
 ## Regras de Negócios - Dev Life
 
 | **[Código]**      | **[Descrição]**     |
 | :---------------- |:------------------- |
-| **RN01** | Após um ciclo do período será incrementado em 1; |
+| **RN01** | Após um ciclo do período do relógio, o dia será incrementado em 1; |
 | **RN02** | O jogo irá armazenar apenas um jogo salvo; |
 | **RN03** | O período do dia, sendo **manhã**, **tarde**, **noite** e **madrugada**; |
-| **RN04** | O jogo controla 4 cenas, sendo **Abertura**, **Empresa**, **Casa** e **Computador**. |
+| **RN04** | O jogo controla 4 cenas, sendo **Abertura**, **Empresa**, **Casa** e **Computador**; |
+| **RN05** | Se o jogador possuir 0 de energia, não será liberado ação de trabalhar; |
 
 ## Requisitos não funcionais (tecnológica) - Dev Life
 
