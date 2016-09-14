@@ -1,4 +1,4 @@
-# Projeto Galactus 
+# Galactus - Projeto Integrador II
 
 Este documento especifica os requisitos do sistema Galactus, fornecendo aos envolvidos as informações necessárias para o projeto e implementação, assim como para a realização das tarefas, regras internas, e tecnologias do sistema.
 
