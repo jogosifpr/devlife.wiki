@@ -6,7 +6,7 @@ Este documento especifica os requisitos do jogo Dev Life - Programação Conscie
 
 | **[Código]**      | **[Descrição]**     |
 | :---------------- |:------------------- |
-| **RF01**  | O jogo foi elaborado em 4 cenas, sendo **Abertura**, **Empresa**, **Casa** e **Computador**; |
+| **RF01**  | O jogo possui sistema de controle de cenas; |
 | **RF02**  | O jogo possui sistema de interação do personagem com objetos; |
 | **RF03**  | O jogo possui sistema de dialogo entre os personagens da cena; |
 | **RF04**  | O jogo possui sistema de estado emocional para esposa (Camila); |
@@ -25,9 +25,10 @@ Este documento especifica os requisitos do jogo Dev Life - Programação Conscie
 
 | **[Código]**      | **[Descrição]**     |
 | :---------------- |:------------------- |
-| **RN01** | O período do dia será: **manhã**, **tarde**, **noite** e **madrugada**; |
-| **RN02** | Após um ciclo do período será incrementado em 1; |
-| **RN03** | O jogo irá armazenar apenas um jogo salvo; |
+| **RN01** | Após um ciclo do período será incrementado em 1; |
+| **RN02** | O jogo irá armazenar apenas um jogo salvo; |
+| **RN03** | O período do dia, sendo **manhã**, **tarde**, **noite** e **madrugada**; |
+| **RN04** | O jogo controla 4 cenas, sendo **Abertura**, **Empresa**, **Casa** e **Computador**. |
 
 ## Requisitos não funcionais (tecnológica) - Dev Life
 
