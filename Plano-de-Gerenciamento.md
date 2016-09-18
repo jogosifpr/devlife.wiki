@@ -31,7 +31,7 @@ O acompanhamento das atividades acontecerão diariamente com uma reunião semana
 
 ![diagrama.atividades](https://github.com/jogosifpr/devlife/blob/master/documentation/ACTIVITY-DIAGRAM.png)
 
-## Estrutura Analítica do Projeto (EAP)
+## Estrutura analítica do projeto (EAP)
 
 ![eap](https://github.com/jogosifpr/devlife/blob/master/documentation/EAP.png)
 
