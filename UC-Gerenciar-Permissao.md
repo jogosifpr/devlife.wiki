@@ -54,7 +54,7 @@ A conclusão deste caso de uso permite ao usuário realizar o gerenciamento de p
 ## Regras do Negócio
 
 1. O cadastro de base é classificado por **Administrador**, **Professor**, **Aluno**.
-1. O sistema deve desconsiderar letras maiúsculas ou minúsculas na busca por países.
+1. O sistema deve desconsiderar letras maiúsculas ou minúsculas na busca por permissões.
 
 [a01]: UC-Gerenciar-Permissao#a01-Criar-Permissao
 [a02]: UC-Gerenciar-Permissao#a02-Alterar-Permissao
