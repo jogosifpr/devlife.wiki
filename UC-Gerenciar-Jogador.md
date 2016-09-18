@@ -11,7 +11,7 @@ Este caso de uso tem a finalidade de listar os jogadores com base no cadastro do
 
 ## Pré-condição
 
-Para acessar esse caso de uso o usuário do sistema deve estar autenticado e identificado no sistema, e ter permissão de visualização dos dados dos jogadores.
+Para acessar esse caso de uso o usuário do sistema deve estar autenticado e identificado no sistema, e ter acesso de visualização dos dados dos jogadores.
 
 ## Fluxo de Eventos
 
