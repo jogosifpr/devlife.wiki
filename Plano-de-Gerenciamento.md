@@ -33,9 +33,13 @@ O acompanhamento das atividades acontecerão diariamente com uma reunião semana
 
 ## Cronograma
 
+Para mais informações, consulte pelo google driver o [cronograma detalhado de atividades.](https://docs.google.com/spreadsheets/d/1LZ9MLbV7Z_iZ15TVXEiPuEBRe46NqsHUmSEXq58YLBY/edit?usp=sharing)
+
 ### EAP
 
-Para mais informações, consulte pelo google driver o [cronograma detalhado das atividades.](https://docs.google.com/spreadsheets/d/1LZ9MLbV7Z_iZ15TVXEiPuEBRe46NqsHUmSEXq58YLBY/edit?usp=sharing)
+![eap](https://github.com/jogosifpr/devlife/blob/master/documentation/EAP.png)
+
+Para mais informações, faça o [download da EAP].(https://drive.google.com/file/d/0ByEROUNa-aGzUHdpMFJhaTJfazQ/view?usp=sharing)
 
 ## Recursos disponíveis
 
