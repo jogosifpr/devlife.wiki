@@ -31,7 +31,9 @@ O acompanhamento das atividades acontecerão diariamente com uma reunião semana
 
 ![diagrama.atividades](https://github.com/jogosifpr/devlife/blob/master/documentation/ACTIVITY-DIAGRAM.png)
 
-### Cronograma
+## Cronograma
+
+### EAP
 
 Para mais informações, consulte pelo google driver o [cronograma detalhado das atividades.](https://docs.google.com/spreadsheets/d/1LZ9MLbV7Z_iZ15TVXEiPuEBRe46NqsHUmSEXq58YLBY/edit?usp=sharing)
 
