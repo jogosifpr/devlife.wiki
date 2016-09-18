@@ -1,4 +1,4 @@
-# Caso de uso - Gerenciar permissão
+# Caso de uso - Gerenciar jogador
 - - - - 
 ## Descrição
 
