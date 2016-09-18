@@ -10,7 +10,7 @@ Este caso de uso tem a finalidade de listar as permissões com base no cadastro 
 
 ## Pré-condição
 
-Para acessar esse caso de uso o usuário do sistema deve estar autenticado e identificado no sistema, e ter permissão de visualização dos dados de permissões.
+Para acessar esse caso de uso o usuário do sistema deve estar autenticado e identificado no sistema, e ter acesso de visualização dos dados de permissões.
 
 ## Fluxo de Eventos
 
@@ -25,19 +25,19 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 
 ### Fluxo Alternativo
 
-#### A01 - Criar Permissão
+#### A01 - Criar permissão
 
 O fluxo alternativo inicia quando o usuário aciona o botão *Novo*. O sistema, recebendo essa ação, executa o caso de uso [Criar Permissão](UC-Permissao-Criar).
 
-#### A02 - Alterar Permissão
+#### A02 - Alterar permissão
 
 O fluxo alternativo inicia quando o usuário aciona o botão *Alterar* em um dos registros da listagem de permissões. O sistema, recebendo essa ação, executa o caso de uso [Alterar Permissão](UC-Permissao-Alterar).
 
-#### A03 - Excluir Permissão
+#### A03 - Excluir permissão
 
 O fluxo alternativo inicia quando o usuário aciona o botão *Excluir* em um dos registros da listagem de permissões. O sistema, recebendo essa ação, executa o caso de uso [Excluir Permissão](UC-Permissao-Excluir).
 
-#### A04 - Atribuir Permissão
+#### A04 - Atribuir permissão
 
 O fluxo alternativo inicia quando o usuário aciona o botão *Atribuir* em um dos registros da listagem de permissões. O sistema, recebendo essa ação, executa o caso de uso [Atribuir Permissão](UC-Permissao-Atribuir).
 
