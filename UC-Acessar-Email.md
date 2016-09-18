@@ -79,7 +79,7 @@ O sistema, ao identificar a inexistência de e-mails, apresenta a tela com a lis
 
 A conclusão deste caso de uso permite ao jogador realizar acesso aos e-mails para leitura, e escolher proposta de e-mail ao longo do jogo.
 
-## Fluxo de status da movimentação.
+## Fluxo de status do e-mail.
 
 ![uc.status.movimentar](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-DevLife-Status-Email.png)
 
