@@ -5,7 +5,7 @@
 Este caso de uso tem a finalidade de apresentar a funcionalidade de pagar dívida. Essa funcionalidade é composta por controle de despesas que são atribuídas ao jogador.
 
 ## Diagrama do Caso de Uso (UML)
-![devlife.pagardivida](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-DevLife-Details-PagarDivida.png)
+![devlife.pagar.divida](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-DevLife-Details-PagarDivida.png)
 
 ## Atores Relacionados
 
