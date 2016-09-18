@@ -1,4 +1,15 @@
-# Projeto Integrador II
+# Projeto Integrador II - Galactus/DevLife
+
+## Equipe 
+
+* Clelionei Caetano Galvão
+* João Pedro dos Santos Thomé
+* Lucas Moares de Mendonça
+
+## Orientadores
+
+* Msc. Felippe Alex Scheidt
+* Msc. Estevan Braz Brandt Costa
 
 ## Orientações iniciais
 
