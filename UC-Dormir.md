@@ -4,6 +4,9 @@
 
 Este caso de uso tem a finalidade de apresentar a funcionalidade de dormir. Essa funcionalidade é composta por controle de status do dia, envio de dados via webservice e restauração dos pontos de energia do jogador.
 
+## Diagrama do Caso de Uso (UML)
+![devlife.dormir](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-DevLife-Details-Dormir.png)
+
 ## Atores Relacionados
 
 1. Jogador: ator responsável por executar o caso de uso.
