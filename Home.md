@@ -3,8 +3,8 @@
 ## Equipe 
 
 * Clelionei Caetano Galvão
-* João Pedro dos Santos Thomé
 * Lucas Moares de Mendonça
+* João Pedro dos Santos Thomé
 
 ## Orientadores
 
