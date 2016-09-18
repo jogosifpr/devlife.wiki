@@ -41,7 +41,7 @@ O sistema apresenta a mensagem: "Falha ao gravar os dados da permissão!".
 
 ## Pós-Condição
 
-A conclusão deste caso de uso permite ao usuário cadastrar uma nova permissão e disponibiliza suas informações para seleção nos casos de uso [Atribuir Permissão](UC-Permissao-Atribuir).
+A conclusão deste caso de uso permite ao usuário cadastrar uma nova permissão e disponibiliza suas informações para seleção no caso de uso [Atribuir Permissão](UC-Permissao-Atribuir).
 
 ## Regras do Negócio
 
