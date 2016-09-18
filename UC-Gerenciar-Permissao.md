@@ -10,7 +10,7 @@ Este caso de uso tem a finalidade de listar as permissões com base no cadastro 
 
 ## Pré-condição
 
-Para acessar esse caso de uso o usuário do sistema deve estar autenticado e identificado no sistema, e ter permissão de visualização dos dados de permissão.
+Para acessar esse caso de uso o usuário do sistema deve estar autenticado e identificado no sistema, e ter permissão de visualização dos dados de permissões.
 
 ## Fluxo de Eventos
 
