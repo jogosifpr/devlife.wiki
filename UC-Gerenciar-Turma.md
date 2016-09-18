@@ -50,7 +50,7 @@ O sistema, ao identificar a inexistência de dados, atualiza a tabela com a info
 
 ## Pós-Condição
 
-A conclusão deste caso de uso permite ao usuário realizar o gerenciamento de turmas e disponibiliza suas informações para os casos de uso [Criar Turma](UC-Turma-Criar), [Alterar Turma](UC-Turma-Alterar) e [Matricular Turma](UC-Turma-Matricular).
+A conclusão deste caso de uso permite ao usuário realizar o gerenciamento de turmas e disponibiliza suas informações para os casos de uso [Criar Turma](UC-Turma-Criar), [Alterar Turma](UC-Turma-Alterar), [Excluir Turma](UC-Turma-Excluir) e [Matricular Turma](UC-Turma-Matricular).
 
 ## Regras do Negócio
 
