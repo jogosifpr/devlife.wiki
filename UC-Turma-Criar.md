@@ -46,11 +46,11 @@ O sistema apresenta a mensagem: "Falha ao gravar os dados da turma!".
 
 ## Pós-Condição
 
-A conclusão deste caso de uso permite ao usuário cadastrar uma nova turma e disponibiliza suas informações para seleção nos casos de uso [Matricular Turma](UC-Turma-Matricular).
+A conclusão deste caso de uso permite ao usuário cadastrar uma nova turma e disponibiliza suas informações para seleção no caso de uso [Matricular Turma](UC-Turma-Matricular).
 
 ## Regras do Negócio
 
-1. O campo *Nome* aceita somente letras (exceto apóstrofe, hífen e *underline*), maiúsculas ou minúsculas, e está limitado a 15 caracteres;
+1. O campo *Nome* aceita somente letras (exceto apóstrofe, hífen e *underline*), maiúsculas ou minúsculas, e está limitado a 55 caracteres;
 
 [a01]: UC-Permissao-Criar#a01-fechar
 
