@@ -9,6 +9,6 @@ Essa página tem por finalidade registrar as informações relacionadas a análi
 
 ### **Definições**
 
-  - **Requisitos funcionais:** Eles vão estabelecer como o sistema vai agir, e o que deve fazer;
+  - **Requisitos funcionais:** Define como o sistema vai agir, e o que deve fazer;
   - **Requisitos não funcionais (tecnológica):** Define as propriedades do sistema e suas restrições;
   - **Regras de negócios:** Define a forma de fazer o negócio, regras, e normas do sistema.
