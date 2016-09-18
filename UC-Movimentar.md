@@ -42,7 +42,7 @@ O sistema, ao identificar a existência de uma parede, realiza o bloqueio do des
 
 A conclusão deste caso de uso permite ao jogador realizar deslocamento pelo no jogo, no qual possui uma animação direcionada para a movimentação.
 
-## Fluxo de status da movimentação.
+## Fluxo de status da movimentação
 
 ![uc.status.movimentar](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-DevLife-Status-Movimentar.png)
 
