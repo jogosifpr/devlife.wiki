@@ -31,15 +31,15 @@ O acompanhamento das atividades acontecerão diariamente com uma reunião semana
 
 ![diagrama.atividades](https://github.com/jogosifpr/devlife/blob/master/documentation/ACTIVITY-DIAGRAM.png)
 
-## Cronograma
-
-Para mais informações, consulte pelo google driver o [cronograma detalhado de atividades.](https://docs.google.com/spreadsheets/d/1LZ9MLbV7Z_iZ15TVXEiPuEBRe46NqsHUmSEXq58YLBY/edit?usp=sharing)
-
-### EAP
+## Estrutura Analítica do Projeto (EAP)
 
 ![eap](https://github.com/jogosifpr/devlife/blob/master/documentation/EAP.png)
 
 Para mais informações, faça o [download da EAP](https://drive.google.com/file/d/0ByEROUNa-aGzUHdpMFJhaTJfazQ/view?usp=sharing).
+
+## Cronograma
+
+Para mais informações, consulte pelo google driver o [cronograma detalhado de atividades.](https://docs.google.com/spreadsheets/d/1LZ9MLbV7Z_iZ15TVXEiPuEBRe46NqsHUmSEXq58YLBY/edit?usp=sharing)
 
 ## Recursos disponíveis
 
