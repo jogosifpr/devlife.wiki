@@ -19,7 +19,7 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | F1. O caso de uso inicia quando o usuário aciona o fluxo alternativo **Criar permissão** no caso de uso [Gerenciar Permissão](UC-Gerenciar-Permissao). | |
-| | F2. O sistema, recebendo essa ação, apresenta a ficha de cadastro da permissão com os seguintes componentes: <ul><li>Um campo no formato texto com a legenda *Nome*; ([E01][e01])</li><li>Dois botões com as respectivas legendas: *Gravar* e *Fechar*. ([A01][a01])</li></ul> |
+| | F2. O sistema, recebendo essa ação, apresenta a ficha de cadastro da permissão com os seguintes componentes: <ul><li>Um campo no formato texto com a legenda *Nome*; ([E01][e01])</li><li>Dois botões com as respectivas legendas:<ul><li>*Gravar*;</li><li>*Fechar*. ([A01][a01])</li></ul></li></ul> |
 | F3. O usuário preenche o campo Nome, e aciona o botão **Gravar**; | |
 | | F4. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Gera o código da permissão;</li><li>Grava as informações no banco de dados; ([E02][e02])</li><li>Emite a mensagem: "Dados gravados com sucesso!".</li></ul> Em seguida finaliza este caso de uso. |
 
