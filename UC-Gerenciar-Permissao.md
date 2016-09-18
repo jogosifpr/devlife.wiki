@@ -56,9 +56,9 @@ A conclusão deste caso de uso permite ao usuário realizar o gerenciamento de p
 1. O cadastro de base é classificado por **Administrador**, **Professor**, **Aluno**.
 1. O sistema deve desconsiderar letras maiúsculas ou minúsculas na busca por permissões.
 
-[a01]: UC-Gerenciar-Permissao#a01-Criar-Permissao
-[a02]: UC-Gerenciar-Permissao#a02-Alterar-Permissao
-[a03]: UC-Gerenciar-Permissao#a03-Excluir-Permissao
-[a04]: UC-Gerenciar-Permissao#a04-Atribuir-Permissao
+[a01]: UC-Gerenciar-Permissao#a01-criar-permissao
+[a02]: UC-Gerenciar-Permissao#a02-alterar-permissao
+[a03]: UC-Gerenciar-Permissao#a03-excluir-permissao
+[a04]: UC-Gerenciar-Permissao#a04-atribuir-permissao
 
 [e01]: UC-Gerenciar-Permissao#e01-sem-resultados
