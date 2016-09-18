@@ -51,7 +51,7 @@ O sistema, ao identificar a inexistência de conectividade com aplicação Galac
 
 A conclusão deste caso de uso permite ao jogador realizar ação de dormir, restaurando seus pontos de energia, e realizar o envio das informações coletadas pelo webservice ao longo de cada dia do jogo.
 
-## Fluxo de status de transição de tempo ao dormir.
+## Fluxo de status da transição do tempo
 
 ![uc.status.dormir](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-DevLife-Status-Dormir.png)
 
