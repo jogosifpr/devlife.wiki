@@ -1,4 +1,4 @@
-# Caso de Uso - Gerenciar Permissão
+# Caso de uso - Gerenciar permissão
 - - - - 
 ## Descrição
 
