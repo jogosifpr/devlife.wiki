@@ -1,4 +1,4 @@
-# Caso de uso - Gerenciar Permissão
+# Caso de Uso - Gerenciar Permissão
 - - - - 
 ## Descrição
 
@@ -27,7 +27,7 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 
 #### A01 - Criar Permissão
 
-O fluxo alternativo inicia quando o usuário aciona o botão *Novo*. O sistema, recebendo essa ação, executa o caso de uso [Criar permissão](UC-Permissao-Criar).
+O fluxo alternativo inicia quando o usuário aciona o botão *Novo*. O sistema, recebendo essa ação, executa o caso de uso [Criar Permissão](UC-Permissao-Criar).
 
 #### A02 - Alterar Permissão
 
@@ -37,7 +37,7 @@ O fluxo alternativo inicia quando o usuário aciona o botão *Alterar* em um dos
 
 O fluxo alternativo inicia quando o usuário aciona o botão *Excluir* em um dos registros da listagem de permissões. O sistema, recebendo essa ação, executa o caso de uso [Excluir Permissão](UC-Permissao-Excluir).
 
-#### A04 - Atribuir permissão
+#### A04 - Atribuir Permissão
 
 O fluxo alternativo inicia quando o usuário aciona o botão *Atribuir* em um dos registros da listagem de permissões. O sistema, recebendo essa ação, executa o caso de uso [Atribuir Permissão](UC-Permissao-Atribuir).
 
