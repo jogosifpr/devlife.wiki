@@ -39,7 +39,7 @@ Para mais informações, consulte pelo google driver o [cronograma detalhado de 
 
 ![eap](https://github.com/jogosifpr/devlife/blob/master/documentation/EAP.png)
 
-Para mais informações, faça o [download da EAP].(https://drive.google.com/file/d/0ByEROUNa-aGzUHdpMFJhaTJfazQ/view?usp=sharing)
+Para mais informações, faça o [download da EAP](https://drive.google.com/file/d/0ByEROUNa-aGzUHdpMFJhaTJfazQ/view?usp=sharing).
 
 ## Recursos disponíveis
 
