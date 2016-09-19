@@ -56,9 +56,9 @@ A conclusão deste caso de uso permite ao usuário realizar o gerenciamento de t
 
 1. O sistema deve desconsiderar letras maiúsculas ou minúsculas na busca por turmas.
 
-[a01]: UC-Gerenciar-Turma#a01-criar-turma
-[a02]: UC-Gerenciar-Turma#a02-alterar-turma
-[a03]: UC-Gerenciar-Turma#a03-excluir-turma
-[a04]: UC-Gerenciar-Turma#a04-matricular-turma
+[a01]: UC-Gerenciar-Turma#a01---criar-turma
+[a02]: UC-Gerenciar-Turma#a02---alterar-turma
+[a03]: UC-Gerenciar-Turma#a03---excluir-turma
+[a04]: UC-Gerenciar-Turma#a04---matricular-turma
 
-[e01]: UC-Gerenciar-Turma#e01-sem-resultados
+[e01]: UC-Gerenciar-Turma#e01---sem-resultados
