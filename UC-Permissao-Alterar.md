@@ -18,7 +18,7 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
-| F1. O caso de uso inicia quando o usuário executa o fluxo alternativo **Alterar permissão** do caso de uso [Gerenciar Permissão](UC-Gerenciar-Permissao). | |
+| F1. O caso de uso inicia quando o usuário executa o fluxo alternativo **Alterar permissão** no caso de uso [Gerenciar Permissão](UC-Gerenciar-Permissao). | |
 | | F2. O sistema, recebendo essa ação, busca, no banco de dados, os dados da permissão que será alterado e apresenta a ficha de alteração da permissão com os seguintes componentes: <ul><li>Um campo no formato texto com a legenda *Nome* ([E01][e01]), preenchido com seu nome;</li><li>Dois botões com as respectivas legendas:<ul><li>*Gravar*;</li><li>*Fechar*. ([A01][a01])</li></ul></li></ul> |
 | F3. O usuário altera os dados do campo *Nome* e aciona o botão **Gravar**. | |
 | | F4. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Grava ([E02][e02]) as informações no banco de dados;</li><li>Emite a mensagem: "Dados gravados com sucesso!";</li><li>Retorna ao caso de uso [Gerenciar Permissão](UC-Gerenciar-Permissao).</li></ul></li></ul> |
