@@ -67,8 +67,9 @@ A conclusão deste caso de uso permite ao jogador realizar ação de dormir, res
 1. O sistema deve incrementar o dia, após realizar um ciclo do dia.
 1. O envio dos dados por webservice deve ser utilizado como referência o [documento de integração][webservice].
 
-[a01]: UC-Dormir#a01---relogio
+[a01]: UC-Dormir#a01---relógio
 [a02]: UC-Dormir#a02---webservice
 
-[e01]: UC-Dormir#e01-sem-conexao-com-aplicacao
+[e01]: UC-Dormir#e01-sem-conexão-com-aplicação
+
 [webservice]: https://github.com/jogosifpr/devlife/wiki/webservice-unity
