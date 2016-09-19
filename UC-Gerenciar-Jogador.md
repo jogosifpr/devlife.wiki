@@ -52,8 +52,8 @@ A conclusão deste caso de uso permite ao usuário realizar o gerenciamento dos 
 
 1. O sistema deve desconsiderar letras maiúsculas ou minúsculas na busca por jogadores.
 
-[a01]: UC-Gerenciar-Jogador#a01-criar-jogador
-[a02]: UC-Gerenciar-Jogador#a02-alterar-jogador
-[a03]: UC-Gerenciar-Jogador#a03-redefinir-senha-jogador
+[a01]: UC-Gerenciar-Jogador#a01---criar-jogador
+[a02]: UC-Gerenciar-Jogador#a02---alterar-jogador
+[a03]: UC-Gerenciar-Jogador#a03---redefinir-senha-jogador
 
-[e01]: UC-Gerenciar-Jogador#e01-sem-resultados
+[e01]: UC-Gerenciar-Jogador#e01---sem-resultados
