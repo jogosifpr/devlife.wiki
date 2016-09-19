@@ -16,7 +16,7 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 
 ### Fluxo Básico
 
-| **[Ator]**        | **[Sistema]**       |
+| **Ator**        | **Sistema**       |
 | :---------------- |:------------------- |
 | **F1.** O caso de uso inicia quando o usuário executa o fluxo alternativo **Excluir Permissão** no caso de uso [Gerenciar Permissão](UC-Gerenciar-Permissao). | |
 | | **F2.** O sistema, recebendo essa ação, busca, no banco de dados, os dados da permissão que será alterado e apresenta a ficha de visualização da permissão com os seguintes componentes: <ul><li>Um campo no formato oculto para *Identificação da permissão* preenchido com seu código;</li><li>Um campo no formato texto, desabilitado, com a legenda *Nome*, preenchido com seu nome;</li><li>Dois botões com as respectivas legendas:<ul><li>*Confirma a exclusão?*;</li><li>*Fechar*. ([A01][a01])</li></ul></li></ul> |
