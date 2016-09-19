@@ -84,7 +84,7 @@ A conclusão deste caso de uso permite ao usuário cadastrar um novo jogador e d
 [a01]: UC-Jogador-Criar#a01---fechar
 
 [e01]: UC-Jogador-Criar#e01---nome-em-branco
-[e02]: UC-Jogador-Criar#e02---e--mail-em-branco
+[e02]: UC-Jogador-Criar#e02---e---mail-em-branco
 [e03]: UC-Jogador-Criar#e03---senha-em-branco
 [e04]: UC-Jogador-Criar#e04---estado-em-branco
 [e05]: UC-Jogador-Criar#e05---cidade-em-branco
