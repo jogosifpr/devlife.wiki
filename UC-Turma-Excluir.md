@@ -48,7 +48,7 @@ A conclusão deste caso de uso permite ao usuário excluir dados de uma turma qu
 
 1. O sistema não deve realizar a exclusão de uma turma quando este tiver vínculo com um jogador.
 
-[a01]: UC-Permissao-Excluir#a01---fechar
+[a01]: UC-Turma-Excluir#a01---fechar
 
 [e01]: UC-Turma-Excluir#e01---falha-ao-excluir
 [e02]: UC-Turma-Excluir#e02---não-é-possível-excluir
