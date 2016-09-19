@@ -46,7 +46,7 @@ O sistema, ao identificar a inexistência de dados, atualiza a tabela com a info
 
 ## Pós-Condição
 
-A conclusão deste caso de uso permite ao usuário realizar o gerenciamento dos jogadores e disponibiliza suas informações para os casos de uso [Criar Jogador](UC-Jogador-Criar), [Alterar Jogador](UC-Jogador-Alterar) e [Redefinir Senha Jogador](UC-Jogador-Redefinir-Senha).
+A conclusão deste caso de uso permite ao usuário realizar o gerenciamento dos jogadores e disponibiliza suas informações para os casos de uso [Criar Jogador](UC-Jogador-Criar), [Alterar Jogador](UC-Jogador-Alterar) e [Detalhar Jogador](UC-Jogador-Detalhar).
 
 ## Regras do Negócio
 
