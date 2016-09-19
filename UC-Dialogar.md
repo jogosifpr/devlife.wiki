@@ -62,8 +62,8 @@ A conclusão deste caso de uso permite ao jogador realizar leitura do diálogo n
 1. O sistema deve realizar leitura de forma sequencial do id do dialogo, no qual foi definido no arquivo XML;
 1. O sistema não deve permitir a exibição do diálogo com informações incompletas em relação a **Ilustração do personagem**, **Nome do personagem** e **Texto do diálogo**.
 
-[a01]: UC-Dialogar#a01-finalizar-dialogo
-[a02]: UC-Dialogar#a02-multidialogo
-[a03]: UC-Dialogar#a03-voltar
+[a01]: UC-Dialogar#a01---finalizar-dialogo
+[a02]: UC-Dialogar#a02---multidialogo
+[a03]: UC-Dialogar#a03---voltar
 
-[e01]: UC-Dialogar#e01-sem-resultados
+[e01]: UC-Dialogar#e01---sem-resultados
