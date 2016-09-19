@@ -80,6 +80,7 @@ A conclusão deste caso de uso permite ao usuário cadastrar um novo jogador e d
 1. O campo *Estado* aceita letras e está limitado a 2 caracteres;
 1. O campo *Cidade* aceita letras e está limitado a 55 caracteres;
 1. O campo *Data de Nascimento* deve ser no formato dd/mm/YYYY;
+1. O campo *Estado* e *Cidade* do país Brasil deve ser populada exatamente com os dados registrados na tabela de estados/cidades do IBGE.
 
 [a01]: UC-Jogador-Criar#a01---fechar
 
