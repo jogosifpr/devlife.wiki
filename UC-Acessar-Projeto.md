@@ -59,8 +59,8 @@ A conclusão deste caso de uso permite ao jogador realizar acesso aos projetos e
 1. O sistema não deve permitir informações incompletas na tela de acesso ao projeto.
 1. Após realizar ação de trabalhar, o sistema deve aumentar o progresso do projeto em 20%.
 
-[a01]: UC-Acessar-Projeto#a01-trabalhar
-[a02]: UC-Acessar-Projeto#a02-desligar-computador
-[a03]: UC-Acessar-Projeto#a01-fechar
+[a01]: UC-Acessar-Projeto#a01---trabalhar
+[a02]: UC-Acessar-Projeto#a02---desligar-computador
+[a03]: UC-Acessar-Projeto#a03---fechar
 
-[e01]: UC-Acessar-Projeto#e01-nenhum-conteudo-disponivel
+[e01]: UC-Acessar-Projeto#e01---nenhum-conteúdo-disponível
