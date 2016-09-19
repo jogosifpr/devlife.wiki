@@ -54,6 +54,6 @@ A conclusão deste caso de uso permite ao usuário cadastrar uma nova turma e di
 
 [a01]: UC-Permissao-Criar#a01-fechar
 
-[e01]: UC-Permissao-Criar#e01---nome-em-branco
-[e02]: UC-Permissao-Criar#e02---ano-em-branco
-[e03]: UC-Permissao-Criar#e03---falha-ao-gravar
+[e01]: UC-Turma-Criar#e01---nome-em-branco
+[e02]: UC-Turma-Criar#e02---ano-em-branco
+[e03]: UC-Turma-Criar#e03---falha-ao-gravar
