@@ -50,6 +50,6 @@ A conclusão deste caso de uso permite ao jogador realizar pagamento das dívida
 1. O sistema deve gerar o game over, após o número de dívidas atrasadas ser maior que 10.
 1. O sistema não deve permitir que o jogador realize o pagamento de uma dívida sem possuir dinheiro suficiente.
 
-[a01]: UC-Pagar-Divida#a01-carregar-divida
+[a01]: UC-Pagar-Divida#a01---carregar-dívida
 
-[e01]: UC-Pagar-Divida#e01-sem-dinheiro
+[e01]: UC-Pagar-Divida#e01---sem-dinheiro
