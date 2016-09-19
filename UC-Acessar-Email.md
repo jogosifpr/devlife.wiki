@@ -97,12 +97,12 @@ A conclusão deste caso de uso permite ao jogador realizar acesso aos e-mails pa
 1. Após o e-mail ser recusado, o sistema deve gerar uma notícia no próximo dia.
 1. Após o e-mail ser respondido, o sistema não deve permitir interações com e-mail.
 
-[a01]: UC-Acessar-Email#a01-selecionar-e-mail
-[a02]: UC-Acessar-Email#a02-aceitar-e-mail
-[a03]: UC-Acessar-Email#a03-recusar-e-mail
-[a04]: UC-Acessar-Email#a04-remover-e-mail
-[a05]: UC-Acessar-Email#a05-caixa-de-entrada
-[a06]: UC-Acessar-Email#a06-desligar-computador
-[A07]: UC-Acessar-Email#a07-fechar
+[a01]: UC-Acessar-Email#a01---selecionar-e-mail
+[a02]: UC-Acessar-Email#a02---aceitar-e-mail
+[a03]: UC-Acessar-Email#a03---recusar-e-mail
+[a04]: UC-Acessar-Email#a04---remover-e-mail
+[a05]: UC-Acessar-Email#a05---caixa-de-entrada
+[a06]: UC-Acessar-Email#a06---desligar-computador
+[a07]: UC-Acessar-Email#a07---fechar
 
-[e01]: UC-Acessar-Email#e01-nenhum-conteudo-disponivel
+[e01]: UC-Acessar-Email#e01---nenhum-conteúdo-disponível
