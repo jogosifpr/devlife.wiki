@@ -19,7 +19,7 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
-| **F1.** O caso de uso inicia quando o usuário aciona o fluxo alternativo **Criar turma** no caso de uso [Gerenciar Turma](UC-Gerenciar-Turma). | |
+| **F1.** O caso de uso inicia quando o usuário aciona o fluxo alternativo [Criar turma](UC-Gerenciar-Turma#a01---criar-turma) no caso de uso [Gerenciar Turma](UC-Gerenciar-Turma). | |
 | | **F2.** O sistema, recebendo essa ação, apresenta a ficha de cadastro da turma com os seguintes componentes: <ul><li>Um campo no formato texto com a legenda *Nome*; ([E01][e01])</li><li>Um campo no formato seleção com a legenda *Ano*; ([E02][e02])</li><li>Dois botões com as respectivas legendas:<ul><li>*Gravar*;</li><li>*Fechar*. ([A01][a01])</li></ul></li></ul> |
 | **F3.** O usuário preenche o campo *Nome*, seleciona o campo *Ano*, e aciona o botão **Gravar**. | |
 | | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Gera o código da turma;</li><li>Gera o serial da turma;</li><li>Grava as informações no banco de dados; ([E03][e03])</li><li>Emite a mensagem: "Dados gravados com sucesso!";</li><li>Retorna ao caso de uso [Gerenciar Permissão](UC-Gerenciar-Permissao).</li></ul> |
