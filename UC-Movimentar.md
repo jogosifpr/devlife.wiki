@@ -56,6 +56,6 @@ A conclusão deste caso de uso permite ao jogador realizar deslocamento pelo no 
 1. O sistema não deve permitir que seja executado mais de uma animação simultaneamente.
 1. O sistema interpreta como jogador ausente quando ultrapassar 2 minutos de jogo sem interação.
 
-[a01]: UC-Movimentar#a01-inatividade
+[a01]: UC-Movimentar#a01---inatividade
 
-[e01]: UC-Movimentar#e01-parede
+[e01]: UC-Movimentar#e01---parede
