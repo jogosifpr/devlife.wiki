@@ -43,7 +43,6 @@
     * 4.1 [UC - Criar Jogador](UC-Jogador-Criar)
     * 4.2 [UC - Alterar Jogador](UC-Jogador-Alterar)
     * 4.3 [UC - Detalhar Jogador](UC-Jogador-Detalhar)
-    * 4.4 [UC - Redefinir Senha Jogador](UC-Redefinir-Senha-Jogador)
 1. [UC - Gerenciar Turma](UC-Gerenciar-Turma)
     * 5.1 [UC - Criar Turma](UC-Turma-Criar)
     * 5.2 [UC - Alterar Turma](UC-Turma-Alterar)
