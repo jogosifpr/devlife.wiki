@@ -6,7 +6,7 @@ Este caso de uso tem a finalidade de cadastrar uma turma e garantir que seus dad
 
 ## Atores Relacionados
 
-1. Administrador: ator responsável por executar o caso de uso.
+1. Administrador: ator responsável por executar o caso de uso;
 1. Professor: ator secundários responsável por executar o caso de uso.
 
 ## Pré-condição
