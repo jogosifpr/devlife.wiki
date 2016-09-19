@@ -16,12 +16,12 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 
 ### Fluxo Básico
 
-| **[ator]**        | **[sistema]**       |
+| **[Ator]**        | **[Sistema]**       |
 | :---------------- |:------------------- |
-| F1. O caso de uso inicia quando o usuário executa o fluxo alternativo **Excluir Permissão** no caso de uso [Gerenciar Permissão](UC-Gerenciar-Permissao). | |
-| | F2. O sistema, recebendo essa ação, busca, no banco de dados, os dados da permissão que será alterado e apresenta a ficha de visualização da permissão com os seguintes componentes: <ul><li>Um campo no formato oculto para *Identificação da permissão* preenchido com seu código;</li><li>Um campo no formato texto, desabilitado, com a legenda *Nome*, preenchido com seu nome;</li><li>Dois botões com as respectivas legendas:<ul><li>*Confirma a exclusão?*;</li><li>*Fechar*. ([A01][a01])</li></ul></li></ul> |
-| F3. O usuário aciona o botão *Confirma a exclusão?*. | |
-| | F4. O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Exclui os dados da permissão; ([E01][e01]) ([E02][e02])</li><li>Emite a mensagem: "Dados excluídos com sucesso!";</li><li>Retorna ao caso de uso [Gerenciar Permissão](UC-Gerenciar-Permissao).</li></ul>  |
+| **F1.** O caso de uso inicia quando o usuário executa o fluxo alternativo **Excluir Permissão** no caso de uso [Gerenciar Permissão](UC-Gerenciar-Permissao). | |
+| | **F2.** O sistema, recebendo essa ação, busca, no banco de dados, os dados da permissão que será alterado e apresenta a ficha de visualização da permissão com os seguintes componentes: <ul><li>Um campo no formato oculto para *Identificação da permissão* preenchido com seu código;</li><li>Um campo no formato texto, desabilitado, com a legenda *Nome*, preenchido com seu nome;</li><li>Dois botões com as respectivas legendas:<ul><li>*Confirma a exclusão?*;</li><li>*Fechar*. ([A01][a01])</li></ul></li></ul> |
+| **F3.** O usuário aciona o botão *Confirma a exclusão?*. | |
+| | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Exclui os dados da permissão; ([E01][e01]) ([E02][e02])</li><li>Emite a mensagem: "Dados excluídos com sucesso!";</li><li>Retorna ao caso de uso [Gerenciar Permissão](UC-Gerenciar-Permissao).</li></ul>  |
 
 ### Fluxo Alternativo
 
@@ -47,7 +47,7 @@ A conclusão deste caso de uso permite ao usuário excluir dados de uma permiss�
 
 1. O sistema não deve realizar a exclusão de uma permissão quando este tiver vínculo com um jogador.
 
-[a01]: UC-Permissao-Excluir#a01---fechar
+[a01]: UC-Permissao-Excluir#a01-fechar
 
 [e01]: UC-Permissao-Excluir#e01-falha-ao-excluir
 [e02]: UC-Permissao-Excluir#e02-não-é-possível-excluir
