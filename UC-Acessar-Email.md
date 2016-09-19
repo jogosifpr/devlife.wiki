@@ -102,7 +102,7 @@ A conclusão deste caso de uso permite ao jogador realizar acesso aos e-mails pa
 [a03]: UC-Acessar-Email#a03---recusar-e-mail
 [a04]: UC-Acessar-Email#a04---remover-e-mail
 [a05]: UC-Acessar-Email#a05---caixa-de-entrada
-[a06]: UC-Acessar-Email#a06---desligar-computador
-[a07]: UC-Acessar-Email#a07---fechar
+[a06]: UC-Acessar-Email#a06---fechar
+[a07]: UC-Acessar-Email#a07---desligar-computador
 
 [e01]: UC-Acessar-Email#e01---nenhum-conteúdo-disponível
