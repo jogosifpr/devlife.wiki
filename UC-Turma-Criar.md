@@ -38,7 +38,7 @@ O sistema destaca o campo *Nome*, apresenta a mensagem: "O campo *Nome* não foi
 
 #### E01 - Ano em branco
 
-O sistema destaca o campo *Ano*, apresenta a mensagem: "O campo *Ano* não foi selecionado!" e coloca o foco no campo para que o usuário possa preenchê-lo.
+O sistema destaca o campo *Ano*, apresenta a mensagem: "O campo *Ano* não foi selecionado!" e coloca o foco no campo para que o usuário possa seleciona-lo.
 
 #### E03 - Falha ao gravar
 
