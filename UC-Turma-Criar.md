@@ -36,7 +36,7 @@ O fluxo alternativo inicia quando o usuário clica no botão *Fechar*. O sistema
 
 O sistema destaca o campo *Nome*, apresenta a mensagem: "O campo *Nome* não foi preenchido!" e coloca o foco no campo para que o usuário possa preenchê-lo.
 
-#### E01 - Ano em branco
+#### E02 - Ano em branco
 
 O sistema destaca o campo *Ano*, apresenta a mensagem: "O campo *Ano* não foi selecionado!" e coloca o foco no campo para que o usuário possa seleciona-lo.
 
