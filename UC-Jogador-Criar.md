@@ -1,0 +1,89 @@
+# Caso de uso - Criar jogador
+- - - - 
+## Descrição
+
+Este caso de uso tem a finalidade de cadastrar um jogador e garantir que seus dados estejam corretos.
+
+## Atores Relacionados
+
+1. Administrador: ator responsável por executar o caso de uso.
+
+## Pré-condição
+
+Para acessar esse caso de uso o usuário do sistema deve estar autenticado e identificado no sistema, ter executado o caso de uso [Gerenciar Jogador](UC-Gerenciar-Jogador) e ter acesso de incluir jogador.
+
+## Fluxo de Eventos
+
+### Fluxo Básico
+
+| **[ator]**        | **[sistema]**       |
+| :---------------- |:------------------- |
+| **F1.** O caso de uso inicia quando o usuário aciona o fluxo alternativo [Criar jogador](UC-Gerenciar-Jogador#a01---criar-jogador) no caso de uso [Gerenciar Jogador](UC-Gerenciar-Jogador). | |
+| | **F2.** O sistema, recebendo essa ação, apresenta a ficha de cadastro do jogador com os seguintes componentes: <ul><li>Um campo no formato texto com a legenda *Nome*; ([E01][e01])</li><li>Um campo no formato texto com a legenda *E-mail*; ([E02][e02])</li><li>Um campo no formato texto com a legenda *Senha*; ([E03][e03])</li><li>Um campo no formato seleção com a legenda *Estado*; ([E04][e04])</li><li>Um campo no formato texto com a legenda *Cidade*; ([E05][e05])</li><li>Um campo no formato texto com a legenda *Data de Nascimento*; ([E06][e06])</li><li>Dois campos no formato seleção com a legenda *Sexo*; ([E07][e07])</li><li>Dois botões com as respectivas legendas:<ul><li>*Gravar*.</li><li>*Fechar*. ([A01][a01])</li></ul></li></ul> |
+| **F3.** O usuário preenche o campo *Nome*, *E-mail*, *Senha*, *Estado*, *Cidade*, *Data de Nascimento*, *Sexo* e aciona o botão **Gravar**; | |
+| | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Gera o código do jogador;</li><li>Grava as informações no banco de dados; ([E08][e08])</li><li>Emite a mensagem: "Dados gravados com sucesso!";</li><li>Retorna ao caso de uso [Gerenciar Jogador](UC-Gerenciar-Jogador).</li></ul>|
+
+### Fluxo Alternativo
+
+#### A01 - Fechar
+
+O fluxo alternativo inicia quando o usuário clica no botão *Fechar*. O sistema, recebendo essa ação, retorna para o caso de uso [Gerenciar Jogador](UC-Gerenciar-Jogador).
+
+### Fluxo de exceção
+
+#### E01 - Nome em branco
+
+O sistema destaca o campo *Nome*, apresenta a mensagem: "O campo *Nome* não foi preenchido!" e coloca o foco no campo para que o usuário possa preenchê-lo.
+
+#### E02 - E-mail em branco
+
+O sistema destaca o campo *E-mail*, apresenta a mensagem: "O campo *E-mail* não foi preenchido!" e coloca o foco no campo para que o usuário possa preenchê-lo.
+
+#### E03 - Senha em branco
+
+O sistema destaca o campo *Senha*, apresenta a mensagem: "O campo *Senha* não foi preenchido!" e coloca o foco no campo para que o usuário possa preenchê-lo.
+
+#### E04 - Estado em branco
+
+O sistema destaca o campo *Estado*, apresenta a mensagem: "O campo *Estado* não foi preenchido!" e coloca o foco no campo para que o usuário possa seleciona-lo.
+
+#### E05 - Cidade em branco
+
+O sistema destaca o campo *Cidade*, apresenta a mensagem: "O campo *Cidade* não foi preenchido!" e coloca o foco no campo para que o usuário possa seleciona-lo.
+
+#### E06 - Data de nascimento em branco
+
+O sistema destaca o campo *Data de Nascimento*, apresenta a mensagem: "O campo *Data de Nascimento* não foi preenchido!" e coloca o foco no campo para que o usuário possa preenchê-lo.
+
+#### E07 - Sexo em branco
+
+O sistema destaca o campo *Sexo*, apresenta a mensagem: "O campo *Sexo* não foi preenchido!" e coloca o foco no campo para que o usuário possa seleciona-lo.
+
+#### E08 - Falha ao gravar
+
+O sistema apresenta a mensagem: "Falha ao gravar os dados do jogador!".
+
+## Pós-Condição
+
+A conclusão deste caso de uso permite ao usuário cadastrar um novo jogador e disponibiliza suas informações para seleção no caso de uso [Gerenciar Jogador](UC-Gerenciar-Jogador).
+
+## Regras do Negócio
+
+1. O campo *Nome* aceita somente letras (exceto apóstrofe, hífen e *underline*), maiúsculas ou minúsculas, e está limitado a 255 caracteres;
+1. O campo *E-mail* aceita números, letras, maiúsculas ou minúsculas, e está limitado a 255 caracteres;
+1. O campo *Senha* aceita números, letras, maiúsculas ou minúsculas, e está limitado a 255 caracteres;
+1. O campo *Sexo* aceita letras e está limitado a 15 caracteres;
+1. O campo *Estado* aceita letras e está limitado a 2 caracteres;
+1. O campo *Cidade* aceita letras e está limitado a 55 caracteres;
+1. O campo *Data de Nascimento* deve ser no formato dd/mm/YYYY;
+
+[a01]: UC-Jogador-Criar#a01---fechar
+
+[e01]: UC-Jogador-Criar#e01---nome-em-branco
+[e02]: UC-Jogador-Criar#e02---e--mail-em-branco
+[e03]: UC-Jogador-Criar#e03---senha-em-branco
+[e04]: UC-Jogador-Criar#e04---estado-em-branco
+[e05]: UC-Jogador-Criar#e05---cidade-em-branco
+[e06]: UC-Jogador-Criar#e06---sexo-em-branco
+[e07]: UC-Jogador-Criar#e07---data-de-nascimento-em-branco
+[e08]: UC-Jogador-Criar#e08---falha-ao-gravar
