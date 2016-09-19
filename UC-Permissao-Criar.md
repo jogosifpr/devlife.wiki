@@ -47,7 +47,7 @@ A conclusão deste caso de uso permite ao usuário cadastrar uma nova permissão
 
 1. O campo *Nome* aceita somente letras (exceto apóstrofe, hífen e *underline*), maiúsculas ou minúsculas, e está limitado a 15 caracteres;
 
-[a01]: UC-Permissao-Criar#a01-fechar
+[a01]: UC-Permissao-Criar#a01---fechar
 
-[e01]: UC-Permissao-Criar#e01-nome-em-branco
-[e02]: UC-Permissao-Criar#e02-falha-ao-gravar
+[e01]: UC-Permissao-Criar#e01---nome-em-branco
+[e02]: UC-Permissao-Criar#e02---falha-ao-gravar
