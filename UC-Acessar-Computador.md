@@ -56,9 +56,9 @@ A conclusão deste caso de uso permite ao jogador realizar acesso ao computador 
 
 1. O sistema deve possuir apenas uma cena ativa no jogo.
 
-[a01]: UC-Acessar-Computador#a01-acessar-email
-[a02]: UC-Acessar-Computador#a01-acessar-noticia
-[a03]: UC-Acessar-Computador#a01-acessar-projeto
-[a04]: UC-Acessar-Computador#a02-desligar-computador
+[a01]: UC-Acessar-Computador#a01---acessar-e-mail
+[a02]: UC-Acessar-Computador#a02---acessar-noticia
+[a03]: UC-Acessar-Computador#a03---acessar-projeto
+[a04]: UC-Acessar-Computador#a04---desligar-computador
 
-[e01]: UC-Acessar-Computador#e01-acesso-indisponivel
+[e01]: UC-Acessar-Computador#e01---acesso-indisponível
