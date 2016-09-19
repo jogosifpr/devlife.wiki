@@ -52,7 +52,7 @@ A conclusão deste caso de uso permite ao usuário cadastrar uma nova turma e di
 
 1. O campo *Nome* aceita somente letras (exceto apóstrofe, hífen e *underline*), maiúsculas ou minúsculas, e está limitado a 55 caracteres;
 
-[a01]: UC-Turma-Criar#a01-fechar
+[a01]: UC-Turma-Criar#a01---fechar
 
 [e01]: UC-Turma-Criar#e01---nome-em-branco
 [e02]: UC-Turma-Criar#e02---ano-em-branco
