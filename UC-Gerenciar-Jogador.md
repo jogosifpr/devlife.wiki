@@ -22,7 +22,7 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 | **F1.** O caso de uso inicia quando o usuário aciona o botão **Jogador** no menu de acesso do sistema. | |
 | | **F2.** O sistema, recebendo essa ação, apresenta a tela de listagem de jogador com os seguintes componentes: <ul><li>Um botão com a legenda _Novo_ para Criar um jogador; ([A01][a01])</li><li>Um campo no formato texto com a legenda *Nome*;</li><li>Um botão com a legenda *Buscar*;</li><li>Uma tabela com as seguintes colunas: <ul><li>Código;</li><li>Jogador;</li><li>Operações.</li></ul></li></ul> |
 | **F3.** O usuário preenche o campo *Nome* com os dados do jogador que deseja buscar e aciona o botão **Buscar**. | |
-| | **F4.** O sistema, recebendo essa ação, atualiza a tabela com a lista de jogadores contendo, para cada linha encontrada ([E01][e01]) de acordo com o valor do campo de pesquisa, as seguintes informações: <ul><li>Código;</li><li>Nome;</li><li>Três botões com as respectivas legendas:<ul><li>_Alterar_; ([A02][a02])</li><li>_Redefinir Senha_. ([A03][a03])</li></ul></li></ul> Em seguida finaliza este caso de uso. |
+| | **F4.** O sistema, recebendo essa ação, atualiza a tabela com a lista de jogadores contendo, para cada linha encontrada ([E01][e01]) de acordo com o valor do campo de pesquisa, as seguintes informações: <ul><li>Código;</li><li>Nome;</li><li>Três botões com as respectivas legendas:<ul><li>*Alterar*; ([A02][a02])</li><li>*Detalhar*. ([A03][a03])</li></ul></li></ul> Em seguida finaliza este caso de uso. |
 
 ### Fluxo Alternativo
 
@@ -34,9 +34,9 @@ O fluxo alternativo inicia quando o usuário aciona o botão *Novo*. O sistema, 
 
 O fluxo alternativo inicia quando o usuário aciona o botão *Alterar* em um dos registros da listagem de jogadores. O sistema, recebendo essa ação, executa o caso de uso [Alterar Jogador](UC-Jogador-Alterar).
 
-#### A03 - Redefinir senha jogador
+#### A03 - Detalhar jogador
 
-O fluxo alternativo inicia quando o usuário aciona o botão *Redefinir Senha* em um dos registros da listagem de jogadores. O sistema, recebendo essa ação, executa o caso de uso [Redefinir Senha Jogador](UC-Jogador-Redefinir-Senha).
+O fluxo alternativo inicia quando o usuário aciona o botão *Detalhar* em um dos registros da listagem de jogadores. O sistema, recebendo essa ação, executa o caso de uso [Detalhar Jogador](UC-Jogador-Detalhar).
 
 ### Fluxo de exceção
 
@@ -54,6 +54,6 @@ A conclusão deste caso de uso permite ao usuário realizar o gerenciamento dos 
 
 [a01]: UC-Gerenciar-Jogador#a01---criar-jogador
 [a02]: UC-Gerenciar-Jogador#a02---alterar-jogador
-[a03]: UC-Gerenciar-Jogador#a03---redefinir-senha-jogador
+[a03]: UC-Gerenciar-Jogador#a03---detalhar-jogador
 
 [e01]: UC-Gerenciar-Jogador#e01---sem-resultados
