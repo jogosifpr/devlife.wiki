@@ -47,7 +47,7 @@ A conclusão deste caso de uso permite ao usuário alterar os dados de uma permi
 
 1. O campo *Nome* aceita somente letras (exceto apóstrofe, hífen e *underline*), maiúsculas ou minúsculas, e está limitado a 15 caracteres;
 
-[a01]: UC-Permissao-Alterar#a01-fechar
+[a01]: UC-Permissao-Alterar#a01---fechar
 
-[e01]: UC-Permissao-Alterar#e01-nome-em-branco
-[e02]: UC-Permissao-Alterar#e02-falha-ao-gravar
+[e01]: UC-Permissao-Alterar#e01---nome-em-branco
+[e02]: UC-Permissao-Alterar#e02---falha-ao-gravar
