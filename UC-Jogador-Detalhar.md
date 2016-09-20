@@ -42,6 +42,4 @@ A conclusão deste caso de uso permite ao usuário detalhar os dados de um jogad
 
 Este caso de uso não contém nenhuma regra de negócio.
 
-[a01]: UC-Jogador-Detalhar#a01---fechar
-
-[e09]: UC-Jogador-Detalhar#e09---falha-ao-detalhar
+[e01]: UC-Jogador-Detalhar#e01---falha-ao-detalhar
