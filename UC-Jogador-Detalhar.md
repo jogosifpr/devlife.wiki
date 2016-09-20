@@ -32,7 +32,7 @@ Este caso de uso não contém nenhum fluxo alternativo.
 
 #### E01 - Falha ao detalhar
 
-O sistema apresenta a mensagem: "Falha ao visualizar os dados do jogador!", em seguida, retorna ao caso de uso [Gerenciar Jogador](UC-Gerenciar-Jogador).
+O sistema apresenta a mensagem: "Falha ao detalhar os dados do jogador!", em seguida, retorna ao caso de uso [Gerenciar Jogador](UC-Gerenciar-Jogador).
 
 ## Pós-Condição
 
