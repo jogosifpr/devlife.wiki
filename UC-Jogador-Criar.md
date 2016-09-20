@@ -20,8 +20,8 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | **F1.** O caso de uso inicia quando o usuário aciona o fluxo alternativo [Criar jogador](UC-Gerenciar-Jogador#a01---criar-jogador) no caso de uso [Gerenciar Jogador](UC-Gerenciar-Jogador). | |
-| | **F2.** O sistema, recebendo essa ação, apresenta a ficha de cadastro do jogador com os seguintes componentes: <ul><li>Um campo no formato texto com a legenda *Nome*; ([E01][e01])</li><li>Um campo no formato texto com a legenda *E-mail*; ([E02][e02])</li><li>Um campo no formato texto com a legenda *Senha*; ([E03][e03])</li><li>Um campo no formato seleção com a legenda *Estado*; ([E04][e04])</li><li>Um campo no formato seleção com a legenda *Cidade*; ([E05][e05])</li><li>Um campo no formato data com a legenda *Data de Nascimento*; ([E06][e06])</li><li>Dois campos no formato seleção com a legenda *Sexo*; ([E07][e07])</li><li>Um campo no formato seleção com a legenda *Permissão*; ([E08][e08])</li><li>Dois botões com as respectivas legendas:<ul><li>*Gravar*.</li><li>*Fechar*. ([A01][a01])</li></ul></li></ul> |
-| **F3.** O usuário preenche o campo *Nome*, *E-mail*, *Senha*, *Estado*, *Cidade*, *Data de Nascimento*, *Sexo*, *Permissão* e aciona o botão **Gravar**; | |
+| | **F2.** O sistema, recebendo essa ação, apresenta a ficha de cadastro do jogador com os seguintes componentes: <ul><li>Um campo no formato texto com a legenda *Nome*; ([E01][e01])</li><li>Um campo no formato data com a legenda *Data de Nascimento*; ([E02][e02])</li><li>Um campo no formato texto com a legenda *E-mail*; ([E03][e03])</li><li>Um campo no formato texto com a legenda *Senha*; ([E04][e04])</li><li>Um campo no formato seleção com a legenda *Estado*; ([E05][e05])</li><li>Um campo no formato seleção com a legenda *Cidade*; ([E06][e06])</li><li>Dois campos no formato seleção com a legenda *Sexo*; ([E07][e07])</li><li>Um campo no formato seleção com a legenda *Permissão*; ([E08][e08])</li><li>Dois botões com as respectivas legendas:<ul><li>*Gravar*.</li><li>*Fechar*. ([A01][a01])</li></ul></li></ul> |
+| **F3.** O usuário preenche o campo *Nome*, *Data de Nascimento*, *E-mail*, *Senha*, *Estado*, *Cidade*, *Sexo*, *Permissão* e aciona o botão **Gravar**; | |
 | | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Gera o código do jogador;</li><li>Grava as informações no banco de dados; ([E09][e09])</li><li>Emite a mensagem: "Dados gravados com sucesso!";</li><li>Retorna ao caso de uso [Gerenciar Jogador](UC-Gerenciar-Jogador).</li></ul>|
 
 ### Fluxo Alternativo
@@ -36,25 +36,25 @@ O fluxo alternativo inicia quando o usuário clica no botão *Fechar*. O sistema
 
 O sistema destaca o campo *Nome*, apresenta a mensagem: "O campo *Nome* não foi preenchido!" e coloca o foco no campo para que o usuário possa preenchê-lo.
 
-#### E02 - E-mail em branco
+#### E02 - Data de nascimento em branco
+
+O sistema destaca o campo *Data de Nascimento*, apresenta a mensagem: "O campo *Data de Nascimento* não foi preenchido!" e coloca o foco no campo para que o usuário possa preenchê-lo.
+
+#### E03 - E-mail em branco
 
 O sistema destaca o campo *E-mail*, apresenta a mensagem: "O campo *E-mail* não foi preenchido!" e coloca o foco no campo para que o usuário possa preenchê-lo.
 
-#### E03 - Senha em branco
+#### E04 - Senha em branco
 
 O sistema destaca o campo *Senha*, apresenta a mensagem: "O campo *Senha* não foi preenchido!" e coloca o foco no campo para que o usuário possa preenchê-lo.
 
-#### E04 - Estado em branco
+#### E05 - Estado em branco
 
 O sistema destaca o campo *Estado*, apresenta a mensagem: "O campo *Estado* não foi preenchido!" e coloca o foco no campo para que o usuário possa seleciona-lo.
 
-#### E05 - Cidade em branco
+#### E06 - Cidade em branco
 
 O sistema destaca o campo *Cidade*, apresenta a mensagem: "O campo *Cidade* não foi preenchido!" e coloca o foco no campo para que o usuário possa seleciona-lo.
-
-#### E06 - Data de nascimento em branco
-
-O sistema destaca o campo *Data de Nascimento*, apresenta a mensagem: "O campo *Data de Nascimento* não foi preenchido!" e coloca o foco no campo para que o usuário possa preenchê-lo.
 
 #### E07 - Sexo em branco
 
@@ -75,22 +75,22 @@ A conclusão deste caso de uso permite ao usuário cadastrar um novo jogador e d
 ## Regras do Negócio
 
 1. O campo *Nome* aceita somente letras (exceto apóstrofe, hífen e *underline*), maiúsculas ou minúsculas, e está limitado a 255 caracteres;
+1. O campo *Data de Nascimento* é no formato dd/mm/YYYY;
 1. O campo *E-mail* aceita números, letras, maiúsculas ou minúsculas, e está limitado a 255 caracteres;
 1. O campo *Senha* aceita números, letras, maiúsculas ou minúsculas, e está limitado a 255 caracteres;
-1. O campo *Sexo* aceita letras e está limitado a 15 caracteres;
 1. O campo *Estado* aceita letras e está limitado a 2 caracteres;
 1. O campo *Cidade* aceita letras e está limitado a 55 caracteres;
-1. O campo *Data de Nascimento* é no formato dd/mm/YYYY;
+1. O campo *Sexo* aceita letras e está limitado a 15 caracteres;
 1. O campo *Estado* e *Cidade* do país Brasil deve ser populada exatamente com os dados registrados na tabela de estados/cidades do IBGE.
 
 [a01]: UC-Jogador-Criar#a01---fechar
 
 [e01]: UC-Jogador-Criar#e01---nome-em-branco
-[e02]: UC-Jogador-Criar#e02---e---mail-em-branco
-[e03]: UC-Jogador-Criar#e03---senha-em-branco
-[e04]: UC-Jogador-Criar#e04---estado-em-branco
-[e05]: UC-Jogador-Criar#e05---cidade-em-branco
-[e06]: UC-Jogador-Criar#e06---sexo-em-branco
-[e07]: UC-Jogador-Criar#e07---data-de-nascimento-em-branco
+[e02]: UC-Jogador-Criar#e02---data-de-nascimento-em-branco
+[e03]: UC-Jogador-Criar#e03---e---mail-em-branco
+[e04]: UC-Jogador-Criar#e04---senha-em-branco
+[e05]: UC-Jogador-Criar#e05---estado-em-branco
+[e06]: UC-Jogador-Criar#e06---cidade-em-branco
+[e07]: UC-Jogador-Criar#e07---sexo-em-branco
 [e08]: UC-Jogador-Criar#e08---permissão-em-branco
 [e09]: UC-Jogador-Criar#e09---falha-ao-gravar
