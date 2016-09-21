@@ -4,6 +4,9 @@
 
 Este caso de uso tem a finalidade de cadastrar um jogador e garantir que seus dados estejam corretos.
 
+## Diagrama do Caso de Uso (UML)
+![galactus.criar.jogador](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-Details-Criar-Jogador.png)
+
 ## Atores Relacionados
 
 1. Administrador: ator responsável por executar o caso de uso;
