@@ -35,7 +35,7 @@ O fluxo alternativo inicia quando o usuário clica no botão *Fechar*. O sistema
 
 #### E01 - Falha ao matricular
 
-O sistema apresenta a mensagem: "Falha ao matricular com a turma!".
+O sistema apresenta a mensagem: "Falha ao realizar matricula na turma!".
 
 #### E02 - Não é possível matricular
 
