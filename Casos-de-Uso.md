@@ -27,11 +27,6 @@
 
 ## Detalhamento dos Casos de Uso
 
-1. [UC - Gerenciar Permissão](UC-Gerenciar-Permissao)
-    * 1.1 [UC - Criar Permissão](UC-Permissao-Criar)
-    * 1.2 [UC - Alterar Permissão](UC-Permissao-Alterar)
-    * 1.3 [UC - Excluir Permissão](UC-Permissao-Excluir)
-    * 1.4 [UC - Atribuir Permissão](UC-Permissao-Atribuir)
 1. [UC - Jogar](UC-Jogar)
 1. [UC - Visualizar Estatística](UC-Visualizar-Estatistica)
     * 3.1 [UC - Exibir Desempenho](UC-Exibir-Desempenho)
@@ -43,6 +38,7 @@
     * 4.1 [UC - Criar Jogador](UC-Jogador-Criar)
     * 4.2 [UC - Alterar Jogador](UC-Jogador-Alterar)
     * 4.3 [UC - Detalhar Jogador](UC-Jogador-Detalhar)
+    * 4.4 [UC - Atribuir Permissão](UC-Permissao-Atribuir)
 1. [UC - Gerenciar Turma](UC-Gerenciar-Turma)
     * 5.1 [UC - Criar Turma](UC-Turma-Criar)
     * 5.2 [UC - Alterar Turma](UC-Turma-Alterar)
