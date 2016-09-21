@@ -4,6 +4,9 @@
 
 Este caso de uso tem a finalidade de listar os jogadores com base no cadastro do sistema, e que serão utilizados na administração de jogadores.
 
+## Diagrama do Caso de Uso (UML)
+![galactus.gerenciar.jogador](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-Details-Gerenciar-Jogador.png)
+
 ## Atores Relacionados
 
 1. Administrador: ator responsável por executar o caso de uso;
