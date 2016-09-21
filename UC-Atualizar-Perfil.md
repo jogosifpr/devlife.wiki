@@ -1,4 +1,4 @@
-# Caso de uso - Alterar jogador
+# Caso de uso - Atualizar perfil do jogador
 - - - - 
 ## Descrição
 
