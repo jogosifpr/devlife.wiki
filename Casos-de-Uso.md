@@ -39,7 +39,7 @@
     * 3.2 [UC - Alterar Jogador](UC-Jogador-Alterar)
     * 3.3 [UC - Detalhar Jogador](UC-Jogador-Detalhar)
     * 3.4 [UC - Atribuir Permissão](UC-Permissao-Atribuir)
-    * 3.5 [UC - Perfil Jogador](UC-Perfil-Jogador)
+    * 3.5 [UC - Atualizar Perfil](UC-Atualizar-Perfil)
 1. [UC - Gerenciar Turma](UC-Gerenciar-Turma)
     * 4.1 [UC - Criar Turma](UC-Turma-Criar)
     * 4.2 [UC - Alterar Turma](UC-Turma-Alterar)
