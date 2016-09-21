@@ -4,11 +4,12 @@
 
 Este caso de uso tem a finalidade de realizar a matrícula de uma turma.
 
+## Diagrama do Caso de Uso (UML)
+![galactus.matricular.turma](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-Details-Matricular-Turma.png)
+
 ## Atores Relacionados
 
-1. Administrador: ator responsável por executar o caso de uso;
-1. Professor: ator secundário responsável por executar o caso de uso.
-1. Aluno: ator secundário responsável por executar o caso de uso.
+1. Aluno: ator responsável por executar o caso de uso;
 
 ## Pré-condição
 
