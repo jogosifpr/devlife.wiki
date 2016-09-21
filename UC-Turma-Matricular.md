@@ -7,8 +7,8 @@ Este caso de uso tem a finalidade de realizar a matricula de uma turma.
 ## Atores Relacionados
 
 1. Administrador: ator responsável por executar o caso de uso;
-1. Professor: ator secundários responsável por executar o caso de uso.
-1. Aluno: ator secundários responsável por executar o caso de uso.
+1. Professor: ator secundário responsável por executar o caso de uso.
+1. Aluno: ator secundário responsável por executar o caso de uso.
 
 ## Pré-condição
 
