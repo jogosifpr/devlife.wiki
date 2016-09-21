@@ -12,7 +12,7 @@ Este caso de uso tem a finalidade de realizar a matricula de uma turma.
 
 ## Pré-condição
 
-Para acessar esse caso de uso o usuário do sistema deve estar autenticado e identificado no sistema, ter executado o caso de uso [Gerenciar Turma](UC-Gerenciar-Turma) e ter acesso ao conteúdo das turmas.
+Para acessar esse caso de uso o usuário do sistema deve estar autenticado e identificado no sistema, ter executado o caso de uso [Gerenciar Turma](UC-Gerenciar-Turma) e ter acesso aos dados das turmas.
 
 ## Fluxo de Eventos
 
