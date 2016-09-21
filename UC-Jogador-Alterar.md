@@ -4,6 +4,9 @@
 
 Este caso de uso tem a finalidade de alterar os dados de um jogador.
 
+## Diagrama do Caso de Uso (UML)
+![galactus.alterar.jogador](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-Details-Alterar-Jogador.png)
+
 ## Atores Relacionados
 
 1. Administrador: ator responsável por executar o caso de uso.
