@@ -4,6 +4,9 @@
 
 Este caso de uso tem a finalidade de realizar a atribuição de uma permissão.
 
+## Diagrama do Caso de Uso (UML)
+![galactus.atribuir.permissao](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-Details-Atribuir-Permissao-Jogador.png)
+
 ## Atores Relacionados
 
 1. Administrador: ator responsável por executar o caso de uso;
