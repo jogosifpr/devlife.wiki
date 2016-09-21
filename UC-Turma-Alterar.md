@@ -4,10 +4,12 @@
 
 Este caso de uso tem a finalidade de alterar os dados de uma turma.
 
+## Diagrama do Caso de Uso (UML)
+![galactus.alterar.turma](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-Details-Alterar-Turma.png)
+
 ## Atores Relacionados
 
-1. Administrador: ator responsável por executar o caso de uso;
-1. Professor: ator secundários responsável por executar o caso de uso.
+1. Professor: ator responsável por executar o caso de uso;
 
 ## Pré-condição
 
