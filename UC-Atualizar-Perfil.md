@@ -1,0 +1,91 @@
+# Caso de uso - Alterar jogador
+- - - - 
+## Descrição
+
+Este caso de uso tem a finalidade de atualizar os dados de perfil do jogador.
+
+## Atores Relacionados
+
+1. Jogador: ator responsável por executar o caso de uso.
+
+## Pré-condição
+
+Para acessar esse caso de uso o usuário do sistema deve estar autenticado e identificado no sistema, e ter acesso de alteração do perfil.
+
+## Fluxo de Eventos
+
+### Fluxo Básico
+
+| **[ator]**        | **[sistema]**       |
+| :---------------- |:------------------- |
+| **F1.** O caso de uso inicia quando o usuário aciona o botão **Perfil** no menu de acesso do sistema. | |
+| | **F2.** O sistema, recebendo essa ação, busca, no banco de dados, os dados do jogador para alteração e apresenta a ficha do perfil do jogador com os seguintes componentes:<ul><li>Um campo no formato oculto para *Identificação do jogador* preenchido com seu código;</li><li>Um campo no formato texto com a legenda *Nome*, preenchido com seu nome; ([E01][e01])</li><li>Um campo no formato data com a legenda *Data de Nascimento*, preenchido com sua data de nascimento; ([E02][e02])</li><li>Um campo no formato texto com a legenda *E-mail*, preenchido com seu e-mail; ([E03][e03])</li><li>Um campo no formato texto com a legenda *Senha*, preenchido com sua senha; ([E04][e04])</li><li>Um campo no formato seleção com a legenda *Estado*, preenchido com seu estado; ([E05][e05])</li><li>Um campo no formato seleção com a legenda *Cidade*, preenchido com sua cidade; ([E06][e06])</li><li>Dois campos no formato seleção com a legenda *Sexo*, preenchido com seu sexo;([E07][e07])</li><li>Um botão com a respectiva legenda:<ul><li>*Atualizar*.</li></ul></li></ul> |
+| **F3.** O usuário altera os dados do campo *Nome*, *Data de Nascimento*, *E-mail*, *Senha*, *Estado*, *Cidade*, *Sexo* e aciona o botão **Atualizar**. | |
+| | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Grava as informações no banco de dados; ([E09][e09])</li><li>Emite a mensagem: "Perfil alterado com sucesso!";</li></ul></li></ul> Em seguida finaliza este caso de uso |
+
+### Fluxo Alternativo
+
+Este caso de uso não contém nenhum fluxo alternativo.
+
+### Fluxo de exceção
+
+#### E01 - Nome em branco
+
+O sistema destaca o campo *Nome*, apresenta a mensagem: "O campo *Nome* não foi preenchido!" e coloca o foco no campo para que o usuário possa preenchê-lo.
+
+#### E02 - Data de nascimento em branco
+
+O sistema destaca o campo *Data de Nascimento*, apresenta a mensagem: "O campo *Data de Nascimento* não foi preenchido!" e coloca o foco no campo para que o usuário possa preenchê-lo.
+
+#### E03 - E-mail em branco
+
+O sistema destaca o campo *E-mail*, apresenta a mensagem: "O campo *E-mail* não foi preenchido!" e coloca o foco no campo para que o usuário possa preenchê-lo.
+
+#### E04 - Senha em branco
+
+O sistema destaca o campo *Senha*, apresenta a mensagem: "O campo *Senha* não foi preenchido!" e coloca o foco no campo para que o usuário possa preenchê-lo.
+
+#### E05 - Estado em branco
+
+O sistema destaca o campo *Estado*, apresenta a mensagem: "O campo *Estado* não foi preenchido!" e coloca o foco no campo para que o usuário possa seleciona-lo.
+
+#### E06 - Cidade em branco
+
+O sistema destaca o campo *Cidade*, apresenta a mensagem: "O campo *Cidade* não foi preenchido!" e coloca o foco no campo para que o usuário possa seleciona-lo.
+
+#### E07 - Sexo em branco
+
+O sistema destaca o campo *Sexo*, apresenta a mensagem: "O campo *Sexo* não foi preenchido!" e coloca o foco no campo para que o usuário possa seleciona-lo.
+
+#### E08 - Permissão em branco
+
+O sistema destaca o campo *Permissão*, apresenta a mensagem: "O campo *Permissão* não foi preenchido!" e coloca o foco no campo para que o usuário possa seleciona-lo.
+
+#### E09 - Falha ao gravar
+
+O sistema apresenta a mensagem: "Falha ao alterar os dados do jogador!".
+
+## Pós-Condição
+
+A conclusão deste caso de uso permite ao usuário alterar os dados do perfil do jogador.
+
+## Regras do Negócio
+
+1. O campo *Nome* aceita somente letras (exceto apóstrofe, hífen e *underline*), maiúsculas ou minúsculas, e está limitado a 255 caracteres;
+1. O campo *Data de Nascimento* é no formato dd/mm/YYYY;
+1. O campo *E-mail* aceita números, letras, maiúsculas ou minúsculas, e está limitado a 255 caracteres;
+1. O campo *Senha* aceita números, letras, maiúsculas ou minúsculas, e está limitado a 255 caracteres;
+1. O campo *Estado* aceita letras e está limitado a 2 caracteres;
+1. O campo *Cidade* aceita letras e está limitado a 55 caracteres;
+1. O campo *Sexo* aceita letras e está limitado a 15 caracteres;
+1. O campo *Estado* e *Cidade* do país Brasil deve ser populada exatamente com os dados registrados na tabela de estados/cidades do IBGE.
+
+[e01]: UC-Jogador-Alterar#e01---nome-em-branco
+[e02]: UC-Jogador-Alterar#e02---data-de-nascimento-em-branco
+[e03]: UC-Jogador-Alterar#e03---e-mail-em-branco
+[e04]: UC-Jogador-Alterar#e04---senha-em-branco
+[e05]: UC-Jogador-Alterar#e05---estado-em-branco
+[e06]: UC-Jogador-Alterar#e06---cidade-em-branco
+[e07]: UC-Jogador-Alterar#e07---sexo-em-branco
+[e08]: UC-Jogador-Alterar#e08---permissão-em-branco
+[e09]: UC-Jogador-Alterar#e09---falha-ao-gravar
