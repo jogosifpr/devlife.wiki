@@ -4,6 +4,9 @@
 
 Este caso de uso tem a finalidade de atualizar os dados de perfil do jogador.
 
+## Diagrama do Caso de Uso (UML)
+![galactus.atualizar.perfil](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-Details-Atualizar-Perfil.png)
+
 ## Atores Relacionados
 
 1. Jogador: ator responsável por executar o caso de uso.
