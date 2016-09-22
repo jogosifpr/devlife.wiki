@@ -33,7 +33,7 @@
     * 2.2 [UC - Exibir Comportamento](UC-Exibir-Comportamento)
     * 2.3 [UC - Exibir Influência na Sociedade](UC-Exibir-Influencia-na-Sociedade)
     * 2.4 [UC - Exibir Conclusão do Jogo](UC-Exibir-Conclusao-do-Jogo)
-    * 2.5 [UC - Exibir Comparação de Turma](UC-Exibir-Comparacao-de-Turma)
+    * 2.5 [UC - Exibir Comparação de Turmas](UC-Exibir-Comparacao-de-Turmas)
 1. [UC - Gerenciar Jogador](UC-Gerenciar-Jogador)
     * 3.1 [UC - Criar Jogador](UC-Jogador-Criar)
     * 3.2 [UC - Alterar Jogador](UC-Jogador-Alterar)
