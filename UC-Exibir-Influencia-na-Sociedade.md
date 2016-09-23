@@ -1,0 +1,53 @@
+# Caso de uso - Exibir Influência na Sociedade
+- - - - 
+## Descrição
+
+Este caso de uso tem a finalidade de exibir a influência na sociedade com base no banco de dados do sistema, e que serão utilizados na análise do jogador.
+
+## Atores Relacionados
+
+1. Administrador: ator responsável por executar o caso de uso;
+1. Professor: ator secundários responsável por executar o caso de uso;
+1. Aluno: ator secundários responsável por executar o caso de uso.
+
+## Pré-condição
+
+Para acessar esse caso de uso o usuário do sistema deve estar autenticado e identificado no sistema, e ter acesso de visualização da estatísticas de influência na sociedade.
+
+## Fluxo de Eventos
+
+### Fluxo Básico
+
+| **[ator]**        | **[sistema]**       |
+| :---------------- |:------------------- |
+| **F1.** O caso de uso inicia quando o usuário aciona o fluxo alternativo [Visualizar Estatística](UC-Visualizar-Estatística#a03---exibir-influência-na-sociedade) no caso de uso [Visualizar Estatística](UC-Visualizar-Estatistica). | |
+| | **F2.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Busca no banco de dados a influência realizado no jogo pelo jogador autenticado; ([E01][e01])</li><li>Apresenta a tela de exibição do gráfico de influência na sociedade do jogador, com os seguintes componentes:<ul><li>Gráfico no modelo radar;</li><li>Valores representando cada área;</li><li>Área da Sociedade, sendo elas:<ul><li>Saúde;</li><li>Educação;</li><li>Tecnologia;</li><li>Criminalidade;</li><li>Meio Ambiente;</li><li>Desigualdade Social.</li></ul><li>Dois botões com as respectivas legendas:<ul><li>Projeto aceito; ([A01][a01])</li><li>Projeto recusado. ([A02][a02])</li></ul></li></li></ul></li></ul> Em seguida finaliza este caso de uso. |
+
+### Fluxo Alternativo
+
+#### A01 - Projeto aceito
+
+O fluxo alternativo inicia quando o usuário aciona o botão *Projeto aceito*. O sistema, recebendo essa ação, apresenta somente os dados dos projetos que foram aceitos para que o usuário possa analisá-lo.
+
+#### A02 - Projeto recusado
+
+O fluxo alternativo inicia quando o usuário aciona o botão *Projeto recusado*. O sistema, recebendo essa ação, apresenta somente os dados dos projetos que foram recusados para que o usuário possa analisá-lo.
+
+### Fluxo de exceção
+
+#### E01 - Sem resultados
+
+O sistema, ao identificar a inexistência de dados, apresenta a mensagem: "Não é possível exibir os dados da estatística!", e retorna para o caso de uso [Exibir Influencia na Sociedade](UC-Exibir-Influencia-na-Sociedade).
+
+## Pós-Condição
+
+A conclusão deste caso de uso permite ao usuário realizar a visualização da estatística de desempenho, transformando dados do sistema em informação, com objetivo de gerar conhecimento relacionado ao seu desempenho do usuário no jogo.
+
+## Regras do Negócio
+
+1. O sistema deve controlar os dados da estatística de acordo com usuário autenticado.
+
+[a01]: UC-Exibir-Influencia-na-Sociedade#a01---projeto-aceito
+[a02]: UC-Exibir-Influencia-na-Sociedade#a02---projeto-recusado
+
+[e01]: UC-Exibir-Influencia-na-Sociedade#e01---sem-resultados
