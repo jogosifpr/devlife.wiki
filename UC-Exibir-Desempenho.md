@@ -43,6 +43,6 @@ A conclusão deste caso de uso permite ao usuário realizar a visualização da 
 
 1. O sistema deve controlar os dados da estatística de acordo com usuário autenticado.
 
-[a01]: UC-Exibir-Influencia-na-Sociedade#a01---legenda
+[a01]: UC-Exibir-Desempenho#a01---legenda
 
 [e01]: UC-Exibir-Influencia-na-Sociedade#e01---sem-resultados
