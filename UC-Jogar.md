@@ -33,7 +33,7 @@ O fluxo alternativo inicia quando o usuário aciona o botão *Maximizar*. O sist
 
 ### Fluxo de exceção
 
-#### E01 - Sem resultados
+#### E01 - Falha ao carregar
 
 O sistema, ao identificar a falha no carregamento do jogo, bloqueia a tela do jogo, e retorna para o fluxo alternativo.
 
@@ -47,4 +47,4 @@ A conclusão deste caso de uso permite ao usuário iniciar jogo (gameplay) do De
 
 [a01]: UC-Jogar#a01---maximizar
 
-[e01]: UC-Jogar#e01---sem-resultados
+[e01]: UC-Jogar#e01---falha-ao-carregar
