@@ -21,15 +21,19 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | **F1.** O caso de uso inicia quando o usuário aciona o fluxo alternativo [Exibir Influência na Sociedade](UC-Visualizar-Estatistica#a03---exibir-influência-na-sociedade) no caso de uso [Visualizar Estatística](UC-Visualizar-Estatistica). | |
-| | **F2.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Busca no banco de dados a influência realizado no jogo pelo jogador autenticado; ([E01][e01])</li><li>Apresenta na tela de exibição o gráfico de influência na sociedade do jogador, com os seguintes componentes:<ul><li>Gráfico no modelo radar;</li><li>Valores representando cada área;</li><li>Área da Sociedade, sendo elas:<ul><li>Saúde;</li><li>Educação;</li><li>Tecnologia;</li><li>Criminalidade;</li><li>Meio Ambiente;</li><li>Desigualdade Social.</li></ul><li>Dois botões com as respectivas legendas:<ul><li>Projeto aceito; ([A01][a01])</li><li>Projeto recusado. ([A02][a02])</li></ul></li></li></ul></li></ul> Em seguida finaliza este caso de uso. |
+| | **F2.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Busca no banco de dados a influência realizado no jogo pelo jogador autenticado; ([E01][e01])</li><li>Apresenta na tela de exibição o gráfico de influência na sociedade do jogador, com os seguintes componentes:<ul><li>Gráfico no modelo radar;</li><li>Pontos em cada área, representando a quantidade de projeto; ([A01][a01])</li><li>Área da Sociedade, sendo elas:<ul><li>Saúde;</li><li>Educação;</li><li>Tecnologia;</li><li>Criminalidade;</li><li>Meio Ambiente;</li><li>Desigualdade Social.</li></ul><li>Dois botões com as respectivas legendas:<ul><li>Projeto aceito; ([A02][a02])</li><li>Projeto recusado. ([A03][a03])</li></ul></li></li></ul></li></ul> Em seguida finaliza este caso de uso. |
 
 ### Fluxo Alternativo
 
-#### A01 - Projeto aceito
+#### A01 - Legenda
+
+O fluxo alternativo inicia quando o usuário seleciona o ponto do gráfico. O sistema, recebendo essa ação, apresenta a caixa de legenda contendo informação do desempenho para que o usuário possa analisá-lo.
+
+#### A02 - Projeto aceito
 
 O fluxo alternativo inicia quando o usuário aciona o botão *Projeto aceito*. O sistema, recebendo essa ação, oculta somente os dados dos projetos que foram aceitos pelo usuário.
 
-#### A02 - Projeto recusado
+#### A03 - Projeto recusado
 
 O fluxo alternativo inicia quando o usuário aciona o botão *Projeto recusado*. O sistema, recebendo essa ação, oculta somente os dados dos projetos que foram recusados pelo usuário.
 
@@ -47,7 +51,8 @@ A conclusão deste caso de uso permite ao usuário realizar a visualização da 
 
 1. O sistema deve controlar os dados da estatística de acordo com usuário autenticado.
 
-[a01]: UC-Exibir-Influencia-na-Sociedade#a01---projeto-aceito
-[a02]: UC-Exibir-Influencia-na-Sociedade#a02---projeto-recusado
+[a01]: UC-Exibir-Influencia-na-Sociedade#a01---legenda
+[a02]: UC-Exibir-Influencia-na-Sociedade#a02---projeto-aceito
+[a03]: UC-Exibir-Influencia-na-Sociedade#a03---projeto-recusado
 
 [e01]: UC-Exibir-Influencia-na-Sociedade#e01---sem-resultados
