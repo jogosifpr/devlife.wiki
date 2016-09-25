@@ -20,7 +20,7 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
-| **F1.** O caso de uso inicia quando o usuário aciona o fluxo alternativo [Exibir Comportamento](UC-Visualizar-Estatistica#a01---exibir-comportamento) no caso de uso [Visualizar Estatística](UC-Visualizar-Estatistica). | |
+| **F1.** O caso de uso inicia quando o usuário aciona o fluxo alternativo [Exibir Comportamento](UC-Visualizar-Estatistica#a02---exibir-comportamento) no caso de uso [Visualizar Estatística](UC-Visualizar-Estatistica). | |
 | | **F2.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Busca no banco de dados o desempenho realizado no jogo pelo jogador autenticado; ([E01][e01])</li><li>Apresenta na tela de exibição o gráfico de cliques realizado pelo jogador, com os seguintes componentes:<ul><li>Gráfico no modelo linha;</li><li>Escala do eixo horizontal em dias do jogo;</li><li>Escala do eixo vertical com valores dos cliques;</li><li>Pontos em cada linha, representando os valores de cada clique. ([A01][a01])</li><li>Tipo do clique, sendo eles:<ul><li>Geral;</li><li>Email;</li><li>Projeto;</li><li>Trabalho;</li><li>Navegador;</li><li>Computador.</li></ul></li></ul></li></ul> Em seguida finaliza este caso de uso. |
 
 ### Fluxo Alternativo
