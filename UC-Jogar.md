@@ -2,13 +2,13 @@
 - - - - 
 ## Descrição
 
-Este caso de uso tem a finalidade de iniciar o jogo Dev Life, no qual foi integrado com sistema, e que será utilizado para análise dos jogadores.
+Este caso de uso tem a finalidade de iniciar o jogo Dev Life, no qual foi integrado com sistema, e que será utilizado para extração de dados dos jogadores.
 
 ## Atores Relacionados
 
 1. Administrador: ator responsável por executar o caso de uso;
-1. Professor: ator secundários responsável por executar o caso de uso;
-1. Aluno: ator secundários responsável por executar o caso de uso.
+1. Professor: ator secundário por executar o caso de uso;
+1. Aluno: ator secundário por executar o caso de uso.
 
 ## Pré-condição
 
