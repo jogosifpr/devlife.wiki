@@ -41,7 +41,7 @@ O sistema, ao identificar a inexistência de dados, apresenta a mensagem: "Não 
 
 ## Pós-Condição
 
-A conclusão deste caso de uso permite ao usuário realizar a visualização da estatística de desempenho, transformando dados do sistema em informação, com objetivo de gerar conhecimento relacionado ao seu desempenho do usuário no jogo.
+A conclusão deste caso de uso permite ao usuário realizar a visualização da estatística de influência na sociedade, transformando dados do sistema em informação, com objetivo de gerar conhecimento relacionado na influência nas áreas dos projetos que foram aceitos e recusados pelo usuário no jogo.
 
 ## Regras do Negócio
 
