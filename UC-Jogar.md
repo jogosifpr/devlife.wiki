@@ -12,7 +12,7 @@ Este caso de uso tem a finalidade de iniciar o jogo Dev Life, no qual foi integr
 
 ## Pré-condição
 
-Para acessar esse caso de uso o usuário do sistema deve estar autenticado e identificado no sistema, e ter acesso para jogar o Dev Life.
+Para acessar esse caso de uso o usuário do sistema deve estar autenticado e identificado no sistema, e ter acesso para jogar.
 
 ## Fluxo de Eventos
 
