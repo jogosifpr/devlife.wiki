@@ -27,11 +27,11 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 
 #### A01 - Projeto aceito
 
-O fluxo alternativo inicia quando o usuário aciona o botão *Projeto aceito*. O sistema, recebendo essa ação, apresenta somente os dados dos projetos que foram aceitos para que o usuário possa analisá-lo.
+O fluxo alternativo inicia quando o usuário aciona o botão *Projeto aceito*. O sistema, recebendo essa ação, oculta somente os dados dos projetos que foram aceitos pelo usuário.
 
 #### A02 - Projeto recusado
 
-O fluxo alternativo inicia quando o usuário aciona o botão *Projeto recusado*. O sistema, recebendo essa ação, apresenta somente os dados dos projetos que foram recusados para que o usuário possa analisá-lo.
+O fluxo alternativo inicia quando o usuário aciona o botão *Projeto recusado*. O sistema, recebendo essa ação, oculta somente os dados dos projetos que foram recusados pelo usuário.
 
 ### Fluxo de exceção
 
