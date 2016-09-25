@@ -7,8 +7,8 @@ Este caso de uso tem a finalidade de exibir a influência na sociedade com base 
 ## Atores Relacionados
 
 1. Administrador: ator responsável por executar o caso de uso;
-1. Professor: ator secundários responsável por executar o caso de uso;
-1. Aluno: ator secundários responsável por executar o caso de uso.
+1. Professor: ator secundário por executar o caso de uso;
+1. Aluno: ator secundário por executar o caso de uso.
 
 ## Pré-condição
 
