@@ -27,13 +27,24 @@ Para acessar esse caso de uso o usuário deve acessar a página do sistema.
 
 #### A01 - Inscrição
 
-O fluxo alternativo inicia quando o usuário aciona o botão *Maximizar*. O sistema, recebendo essa ação, altera a tela do jogo para modo fullscreen, e retorna para o caso de uso [Jogar](UC-Jogar).
+Esse fluxo alternativo descreve os passos para simular a tela de inscrição do jogador. Em seguida finaliza este caso de uso.
+
+| **[ator]**        | **[sistema]**       |
+| :---------------- |:------------------- |
+| **F1.** O caso de uso inicia quando o usuário aciona o fluxo alternativo **Inscrição** no caso de uso [Login](UC-Login). | |
+| | **F2.** O sistema, recebendo essa ação, apresenta a ficha de inscrição do jogador com os seguintes componentes: <ul><li>Um campo no formato texto com a legenda *Nome*; ([E01][e01])</li><li>Um campo no formato data com a legenda *Data de Nascimento*; ([E02][e02])</li><li>Um campo no formato texto com a legenda *E-mail*; ([E03][e03])</li><li>Um campo no formato texto com a legenda *Senha*; ([E04][e04])</li><li>Um campo no formato seleção com a legenda *Estado*; ([E05][e05])</li><li>Um campo no formato seleção com a legenda *Cidade*; ([E06][e06])</li><li>Dois campos no formato seleção com a legenda *Sexo*; ([E07][e07])</li><li>Dois botões com as respectivas legendas:<ul><li>*Gravar*.</li><li>*Fechar*. ([A02][a02])</li></ul></li></ul> |
+| **F3.** O usuário preenche o campo *Nome*, *Data de Nascimento*, *E-mail*, *Senha*, *Estado*, *Cidade*, *Sexo* e aciona o botão **Gravar**; | |
+| | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Gera o código do jogador;</li><li>Grava as informações no banco de dados; ([E02][e02])</li><li>Emite a mensagem: "Dados gravados com sucesso!";</li><li>Retorna ao caso de uso [Login](UC-Login).</li></ul>|
 
 ### Fluxo de exceção
 
 #### E01 - Falha de acesso
 
 O sistema, ao identificar a falha ao realizar acesso no sistema, é realizado o bloqueio e apresenta a mensagem: "Falha ao realizar acesso!", e retorna para o fluxo alternativo.
+
+#### E02 - Falha ao gravar
+
+O sistema apresenta a mensagem: "Falha ao gravar os dados do jogador!", e retorna ao caso de uso [Login](UC-Login).
 
 ## Pós-Condição
 
