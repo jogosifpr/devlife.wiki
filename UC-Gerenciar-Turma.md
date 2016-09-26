@@ -10,7 +10,7 @@ Este caso de uso tem a finalidade de listar as turmas com base no cadastro do si
 ## Atores Relacionados
 
 1. Professor: ator responsável por executar o caso de uso;
-1. Aluno: ator secundários responsável por executar o caso de uso.
+1. Aluno: ator secundário por executar o caso de uso.
 
 ## Pré-condição
 
