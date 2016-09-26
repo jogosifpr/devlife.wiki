@@ -32,9 +32,9 @@ Esse fluxo alternativo descreve os passos para simular a tela de inscrição do 
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | **F1.** O caso de uso inicia quando o usuário aciona o fluxo alternativo **Inscrição** no caso de uso [Login](UC-Login). | |
-| | **F2.** O sistema, recebendo essa ação, apresenta a ficha de inscrição do jogador com os seguintes componentes: <ul><li>Um campo no formato texto com a legenda *Nome*; ([E01][e01])</li><li>Um campo no formato data com a legenda *Data de Nascimento*; ([E02][e02])</li><li>Um campo no formato texto com a legenda *E-mail*; ([E03][e03])</li><li>Um campo no formato texto com a legenda *Senha*; ([E04][e04])</li><li>Um campo no formato seleção com a legenda *Estado*; ([E05][e05])</li><li>Um campo no formato seleção com a legenda *Cidade*; ([E06][e06])</li><li>Dois campos no formato seleção com a legenda *Sexo*; ([E07][e07])</li><li>Dois botões com as respectivas legendas:<ul><li>*Gravar*.</li><li>*Fechar*. ([A02][a02])</li></ul></li></ul> |
+| | **F2.** O sistema, recebendo essa ação, apresenta a ficha de inscrição do jogador com os seguintes componentes: <ul><li>Um campo no formato texto com a legenda *Nome*; ([E02][e02])</li><li>Um campo no formato data com a legenda *Data de Nascimento*; ([E03][e03])</li><li>Um campo no formato texto com a legenda *E-mail*; ([E04][e04])</li><li>Um campo no formato texto com a legenda *Senha*; ([E05][e05])</li><li>Um campo no formato seleção com a legenda *Estado*; ([E06][e06])</li><li>Um campo no formato seleção com a legenda *Cidade*; ([E07][e07])</li><li>Dois campos no formato seleção com a legenda *Sexo*; ([E08][e08])</li><li>Dois botões com as respectivas legendas:<ul><li>*Gravar*.</li><li>*Fechar*. ([A02][a02])</li></ul></li></ul> |
 | **F3.** O usuário preenche o campo *Nome*, *Data de Nascimento*, *E-mail*, *Senha*, *Estado*, *Cidade*, *Sexo* e aciona o botão **Gravar**; | |
-| | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Gera o código do jogador;</li><li>Grava as informações no banco de dados; ([E02][e02])</li><li>Emite a mensagem: "Dados gravados com sucesso!";</li><li>Retorna ao caso de uso [Login](UC-Login).</li></ul>|
+| | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Gera o código do jogador;</li><li>Grava as informações no banco de dados; ([E09][e09])</li><li>Emite a mensagem: "Dados gravados com sucesso!";</li><li>Retorna ao caso de uso [Login](UC-Login).</li></ul>|
 
 ### Fluxo de exceção
 
@@ -42,7 +42,35 @@ Esse fluxo alternativo descreve os passos para simular a tela de inscrição do 
 
 O sistema, ao identificar a falha ao realizar acesso no sistema, é realizado o bloqueio e apresenta a mensagem: "Falha ao realizar acesso!", e retorna para o fluxo alternativo.
 
-#### E02 - Falha ao gravar
+#### E02 - Nome em branco
+
+O sistema destaca o campo *Nome*, apresenta a mensagem: "O campo *Nome* não foi preenchido!" e coloca o foco no campo para que o usuário possa preenchê-lo.
+
+#### E03 - Data de nascimento em branco
+
+O sistema destaca o campo *Data de Nascimento*, apresenta a mensagem: "O campo *Data de Nascimento* não foi preenchido!" e coloca o foco no campo para que o usuário possa preenchê-lo.
+
+#### E04 - E-mail em branco
+
+O sistema destaca o campo *E-mail*, apresenta a mensagem: "O campo *E-mail* não foi preenchido!" e coloca o foco no campo para que o usuário possa preenchê-lo.
+
+#### E05 - Senha em branco
+
+O sistema destaca o campo *Senha*, apresenta a mensagem: "O campo *Senha* não foi preenchido!" e coloca o foco no campo para que o usuário possa preenchê-lo.
+
+#### E06 - Estado em branco
+
+O sistema destaca o campo *Estado*, apresenta a mensagem: "O campo *Estado* não foi preenchido!" e coloca o foco no campo para que o usuário possa seleciona-lo.
+
+#### E07 - Cidade em branco
+
+O sistema destaca o campo *Cidade*, apresenta a mensagem: "O campo *Cidade* não foi preenchido!" e coloca o foco no campo para que o usuário possa seleciona-lo.
+
+#### E08 - Sexo em branco
+
+O sistema destaca o campo *Sexo*, apresenta a mensagem: "O campo *Sexo* não foi preenchido!" e coloca o foco no campo para que o usuário possa seleciona-lo.
+
+#### E09 - Falha ao gravar
 
 O sistema apresenta a mensagem: "Falha ao gravar os dados do jogador!", e retorna ao caso de uso [Login](UC-Login).
 
@@ -57,3 +85,11 @@ A conclusão deste caso de uso permite ao jogador iniciar seu acesso ao sistema 
 [a01]: UC-Login#a01---maximizar
 
 [e01]: UC-Login#e01---falha-de-acesso
+[e02]: UC-Login#e02---nome-em-branco
+[e03]: UC-Login#e03---data-de-nascimento-em-branco
+[e04]: UC-Login#e04---e-mail-em-branco
+[e05]: UC-Login#e05---senha-em-branco
+[e06]: UC-Login#e06---estado-em-branco
+[e07]: UC-Login#e07---cidade-em-branco
+[e08]: UC-Login#e08---sexo-em-branco
+[e09]: UC-Login#e09---falha-ao-gravar
