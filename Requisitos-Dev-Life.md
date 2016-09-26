@@ -4,7 +4,7 @@ Este documento especifica os requisitos do jogo Dev Life - Programação Conscie
 
 ## Requisitos funcionais - Dev Life
 
-| **[Código]**      | **[Descrição]**     |
+| **[código]**      | **[descrição]**     |
 | :---------------- |:------------------- |
 | **RF01**  | O jogo possui sistema de controle de cenas; |
 | **RF02**  | O jogo possui sistema de interação do personagem com objetos; |
@@ -21,7 +21,7 @@ Este documento especifica os requisitos do jogo Dev Life - Programação Conscie
 
 ## Regras de Negócios - Dev Life
 
-| **[Código]**      | **[Descrição]**     |
+| **[código]**      | **[descrição]**     |
 | :---------------- |:------------------- |
 | **RN01** | Após um ciclo do período do relógio, o dia será incrementado em 1; |
 | **RN02** | O jogo irá armazenar apenas um jogo salvo; |
@@ -31,7 +31,7 @@ Este documento especifica os requisitos do jogo Dev Life - Programação Conscie
 
 ## Requisitos não funcionais (tecnológica) - Dev Life
 
-| **[Código]**      | **[Descrição]**     |
+| **[código]**      | **[descrição]**     |
 | :---------------- |:------------------- |
 | **RNF01** | O jogo foi desenvolvido para plataforma WEB; |
 | **RNF02** | O jogo foi desenvolvido utilizando tecnologia C#(CSharp); |
