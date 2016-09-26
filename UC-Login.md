@@ -21,7 +21,7 @@ Para acessar esse caso de uso o usuário deve acessar a página do sistema.
 | **F1.** O caso de uso inicia quando o usuário acessa a pagina do sistema pela primeira vez. | |
 | | **F2.** O sistema, recebendo essa ação, apresenta a tela de login contendo:<ul><li>Um campo no formato texto, com a legenda E-mail; </li><li>Um campo no formato texto, com a legenda Senha;</li><li>Dois botões com a seguinte leegenda:<ul><li>Entrar; ([E01][e01])</li><li>Inscrição. ([A01][a01])</li></ul></li></ul> |
 | **F3.** O usuário preenche o campo e-mail e senha, em seguida, aciona o botão *Entrar*. | |
-| | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Verifica se o e-mail e senha existe no banco de dados; ([E01][e01])</li><li>Verifica o tipo de acesso ao sistema;</li>. |
+| | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Verifica se o e-mail e senha existe no banco de dados;</li><li>Verifica o tipo de acesso ao sistema;</li><li>Libera acesso para tela inicial do jogador autenticado.</li></ul> Em seguida finaliza este caso de uso. |
 
 ### Fluxo Alternativo
 
