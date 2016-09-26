@@ -45,3 +45,4 @@
     * 4.2 [UC - Alterar Turma](UC-Turma-Alterar)
     * 4.3 [UC - Excluir Turma](UC-Turma-Excluir)
     * 4.4 [UC - Matricular Turma](UC-Turma-Matricular)
+1. [UC - Login](UC-Login)
