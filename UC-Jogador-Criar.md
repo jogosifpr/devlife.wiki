@@ -10,7 +10,7 @@ Este caso de uso tem a finalidade de cadastrar um jogador e garantir que seus da
 ## Atores Relacionados
 
 1. Administrador: ator responsável por executar o caso de uso;
-1. Professor: ator secundários responsável por executar o caso de uso.
+1. Professor: ator secundário por executar o caso de uso.
 
 ## Pré-condição
 
