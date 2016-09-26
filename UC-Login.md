@@ -82,7 +82,8 @@ A conclusão deste caso de uso permite ao jogador iniciar seu acesso ao sistema 
 
 1. O sistema deve controle o acesso dos jogadores para visualização, criação, exclusão e alteração.
 
-[a01]: UC-Login#a01---maximizar
+[a01]: UC-Login#a01---inscrição
+[a01]: UC-Login#a02---fechar
 
 [e01]: UC-Login#e01---falha-de-acesso
 [e02]: UC-Login#e02---nome-em-branco
