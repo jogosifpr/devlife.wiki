@@ -36,6 +36,10 @@ Esse fluxo alternativo descreve os passos para simular a tela de inscrição do 
 | **F3.** O usuário preenche o campo *Nome*, *Data de Nascimento*, *E-mail*, *Senha*, *Estado*, *Cidade*, *Sexo* e aciona o botão **Gravar**; | |
 | | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Gera o código do jogador;</li><li>Grava as informações no banco de dados; ([E09][e09])</li><li>Emite a mensagem: "Dados gravados com sucesso!";</li><li>Retorna ao caso de uso [Login](UC-Login).</li></ul>|
 
+#### A02 - Fechar
+
+O fluxo alternativo inicia quando o usuário clica no botão *Fechar*. O sistema, recebendo essa ação, retorna para o caso de uso [Login](UC-Login).
+
 ### Fluxo de exceção
 
 #### E01 - Falha de acesso
@@ -81,6 +85,14 @@ A conclusão deste caso de uso permite ao jogador iniciar seu acesso ao sistema 
 ## Regras do Negócio
 
 1. O sistema deve controle o acesso dos jogadores para visualização, criação, exclusão e alteração.
+1. O campo *Nome* aceita somente letras (exceto apóstrofe, hífen e *underline*), maiúsculas ou minúsculas, e está limitado a 255 caracteres;
+1. O campo *Data de Nascimento* é no formato dd/mm/YYYY;
+1. O campo *E-mail* aceita números, letras, maiúsculas ou minúsculas, e está limitado a 255 caracteres;
+1. O campo *Senha* aceita números, letras, maiúsculas ou minúsculas, e está limitado a 255 caracteres;
+1. O campo *Estado* aceita letras e está limitado a 2 caracteres;
+1. O campo *Cidade* aceita letras e está limitado a 55 caracteres;
+1. O campo *Sexo* aceita letras e está limitado a 15 caracteres;
+1. O campo *Estado* e *Cidade* do país Brasil deve ser populada exatamente com os dados registrados na tabela de estados/cidades do IBGE.
 
 [a01]: UC-Login#a01---inscrição
 [a02]: UC-Login#a02---fechar
