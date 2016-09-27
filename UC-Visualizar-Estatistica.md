@@ -4,6 +4,9 @@
 
 Este caso de uso tem a finalidade de listar as estatísticas com base no cadastro do sistema, e que serão utilizados na análise dos jogadores.
 
+## Diagrama do Caso de Uso (UML)
+![galactus.visualizar.estatistica](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-Details-Visualizar-Estatistica.png)
+
 ## Atores Relacionados
 
 1. Administrador: ator responsável por executar o caso de uso;
