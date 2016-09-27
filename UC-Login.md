@@ -4,6 +4,9 @@
 
 Este caso de uso tem a finalidade de realizar login de autenticação no sistema, no qual é identificado o usuário no sistema para liberar o seu devido acesso.
 
+## Diagrama do Caso de Uso (UML)
+![galactus.login](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-Details-Login.png)
+
 ## Atores Relacionados
 
 1. Jogador: ator responsável por executar o caso de uso;
