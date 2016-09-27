@@ -9,7 +9,9 @@ Este caso de uso tem a finalidade de atualizar os dados de perfil do jogador.
 
 ## Atores Relacionados
 
-1. Jogador: ator responsável por executar o caso de uso.
+1. Administrador: ator responsável por executar o caso de uso;
+1. Professor: ator secundário por executar o caso de uso;
+1. Aluno: ator secundário por executar o caso de uso.
 
 ## Pré-condição
 
