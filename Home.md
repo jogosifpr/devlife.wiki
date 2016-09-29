@@ -30,6 +30,7 @@ A aplicação web (Galactus) foi desenvolvida com a tecnologia Java, seguido os 
 
 ## Ferramentas utilizadas
 
+* IDE para desenvolvimento Java - Eclipse Mars - [download](https://www.eclipse.org/downloads)
 * Diagramas de caso de uso - Astah - [download](http://astah.net/download)
 * Gerenciamento do projeto - XMind - [download](http://www.xmind.net/download/)
 * Auxilio na ilustração do jogo - Gimp - [download](https://www.gimp.org/downloads/)
