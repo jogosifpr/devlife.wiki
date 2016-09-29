@@ -30,6 +30,7 @@ A aplicação web (Galactus) foi desenvolvida com a tecnologia Java, seguido os 
 
 ## Ferramentas utilizadas
 
+* Gerenciamento de tarefas - Trello - [acesse](https://trello.com)
 * Diagramas de caso de uso - Astah - [download](http://astah.net/download)
 * Gerenciamento do projeto - XMind - [download](http://www.xmind.net/download/)
 * Auxilio na ilustração do jogo - Gimp - [download](https://www.gimp.org/downloads/)
