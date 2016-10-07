@@ -2,6 +2,9 @@
 
 Este documento específica os riscos relacionados ao desenvolvimento do projeto, no qual seu objetivo é elaborar a listagem de possíveis problemas e dificuldades que poderia afetar o projeto integrador durante sua fase de crianção, de tal forma que através deste planejamento, seja capaz de prevenir tais comportamentos que ocorreram ao longo do tempo.
 
+
+![Risk-Management](https://github.com/jogosifpr/devlife/blob/master/documentation/Risk-Management.png)
+
 ### **Especificações:**
 
 #### **Game Engine**
