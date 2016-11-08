@@ -27,7 +27,9 @@ A aplicação web (Galactus) foi desenvolvida com a tecnologia Java, seguido os 
 1. [Casos de Uso](Casos-de-Uso)
 1. [Banco de Dados](Banco-de-Dados)
 1. [Planejamento de Riscos](Planejamento-de-Riscos)
+1. [Análise SWOT](Analise-SWOT)
 1. [Especificação do Webservice (Integração)](Webservice-Unity)
+
 
 ## Ferramentas utilizadas
 
