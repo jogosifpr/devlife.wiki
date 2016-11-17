@@ -6,7 +6,7 @@ Análise da Forças, Oportunidades, Fraquezas e Ameaças, é uma ferramenta util
 
 * **Conhecimento:** Transmitir informação para os usuários através de gráficos, utilizando as técnicas de _Data Mining_ para reconhecer conjunto de várivaies, padrões, identificar fatores e tendências de comportamento;
 * **Educação:** Auxiliar no processo de formação acadêmica para os futuros profissionais da área de Tecnologia da Informação e Comunicação;
-* **Entretenimento:** Transmitir de forma lúdica conhecimento para as pessoas;
+* **Entretenimento:** Transmitir de forma lúdica educação para as pessoas;
 * **Segurança:** Garantir que aplicação seja confiável para usuários desde autenticação até a navegação;
 * **Usabilidade:** Utilizando os critérios de _User Interface_, baseado em uma _Dashboard_ para garantir que suas funcionalidades trabalhem de maneira intuitiva e de fácil orientação;
 * **Praticidade:** Partindo do princípio que se deve fazer pouco para receber muito, no qual foi trabalhado em alcançar objetivos específicos de forma automatizada em todas as telas da aplicação;
@@ -14,7 +14,10 @@ Análise da Forças, Oportunidades, Fraquezas e Ameaças, é uma ferramenta util
 
 ### **Fraquezas**
 
-* 
+* **Perfomace:** Devido aplicação possuir integração com jogo, e durante sua execução é necessário consumir grande quantidade de recurso do navegador do usuário.
+* **Dependência:** O projeto utiliza uma grande quantidade de bibliotecas para otimizar as funcionalidades, o que torna ferramenta dependente de um terceiro para seu funcionamento/manutenção.
+* **WebService:** A funcionalidade principal que da ferramenta depende da comunicação com outro sistema, a partir disto consegue extrair os dados para aplicação.
+* **Database:** Para elaboração dos gráficos é necessário consultar grande quantidade de informação, e devido a isto pode ocorrer demora para se obter uma resposta.
 
 ### **Oportunidades**
 
