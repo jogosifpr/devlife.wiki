@@ -28,6 +28,6 @@ Análise da Forças, Oportunidades, Fraquezas e Ameaças, é uma ferramenta util
 ### **Ameaças**
 
 * **Game Engine:** Devido as atualizações que afetam o código fonte do jogo, aumenta as chances que os métodos implementados se tornem _deprecated_, desta forma, aplicação iria perder a garantia de seu funcionamento;
-* **Servidor:** A aplicação deve suportar grande quantidade de tráfego de conexões de usuários, no qual irão enviar simultaneamente seus os dados gerados durante o jogo;
+* **Servidor:** A aplicação deve suportar grande quantidade de tráfego de conexões de usuários, no qual irão enviar simultaneamente seus os dados durante o jogo;
 * **Responsividade** As mais variadas dimensões de tela, compromete tanto a visualização do jogo quanto da aplicação;
-* **Segurança:** Mesmo que a aplicação seja confiável para usuários desde autenticação até a navegação, isso não ocorre no jogo, pois ele atua utilizando outra tecnologia e alocado em uma camada exterior ao projeto Galactus.
+* **Segurança:** Mesmo que a aplicação seja confiável para usuários desde autenticação até a navegação, isso não ocorre no jogo, pois ele atua utilizando outra tecnologia e alocado em uma camada exterior ao projeto.
