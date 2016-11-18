@@ -15,7 +15,7 @@ Análise da Forças, Oportunidades, Fraquezas e Ameaças, é uma ferramenta util
 
 * **Perfomace:** Devido aplicação possuir integração com jogo, e durante sua execução é necessário consumir grande quantidade de recurso do navegador do usuário;
 * **Dependência:** O projeto utiliza uma grande quantidade de bibliotecas para otimizar as funcionalidades, o que torna ferramenta dependente de um terceiro para seu funcionamento/manutenção;
-* **WebService:** A funcionalidade principal que da ferramenta depende da comunicação com outro sistema, a partir disto consegue extrair os dados para aplicação;
+* **WebService:** A funcionalidade principal da ferramenta depende da comunicação com outro sistema, a partir disto consegue extrair os dados para aplicação;
 * **Database:** Para elaboração dos gráficos é necessário consultar grande quantidade de informação, e devido a isto pode ocorrer demora para se obter uma resposta.
 
 ### **Oportunidades**
