@@ -26,4 +26,4 @@ Análise da Forças, Oportunidades, Fraquezas e Ameaças, é uma ferramenta util
 
 ### **Ameaças**
 
-* **Game Engine:** Devido as atualizações que afetam o código fonte do jogo, aumenta as chances que os métodos implementados se tornem _deprecated_;
+* **Game Engine:** Devido as atualizações que afetam o código fonte do jogo, aumenta as chances que os métodos implementados se tornem _deprecated_, desta forma, aplicação iria perder a garantia de seu funcionamento;
