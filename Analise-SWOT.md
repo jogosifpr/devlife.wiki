@@ -10,18 +10,20 @@ Análise da Forças, Oportunidades, Fraquezas e Ameaças, é uma ferramenta util
 * **Segurança:** Garantir que aplicação seja confiável para usuários desde autenticação até a navegação;
 * **Usabilidade:** Utilizando os critérios de _User Interface_, baseado em uma _Dashboard_ para garantir que suas funcionalidades trabalhem de maneira intuitiva e de fácil orientação;
 * **Praticidade:** Partindo do princípio que se deve fazer pouco para receber muito, no qual foi trabalhado em alcançar objetivos específicos de forma automatizada em todas as telas da aplicação;
-* **Design:** Layout agradável para os usuários da aplicação;
+* **Design:** Layout agradável para os usuários da aplicação.
 
 ### **Fraquezas**
 
-* **Perfomace:** Devido aplicação possuir integração com jogo, e durante sua execução é necessário consumir grande quantidade de recurso do navegador do usuário.
-* **Dependência:** O projeto utiliza uma grande quantidade de bibliotecas para otimizar as funcionalidades, o que torna ferramenta dependente de um terceiro para seu funcionamento/manutenção.
-* **WebService:** A funcionalidade principal que da ferramenta depende da comunicação com outro sistema, a partir disto consegue extrair os dados para aplicação.
+* **Perfomace:** Devido aplicação possuir integração com jogo, e durante sua execução é necessário consumir grande quantidade de recurso do navegador do usuário;
+* **Dependência:** O projeto utiliza uma grande quantidade de bibliotecas para otimizar as funcionalidades, o que torna ferramenta dependente de um terceiro para seu funcionamento/manutenção;
+* **WebService:** A funcionalidade principal que da ferramenta depende da comunicação com outro sistema, a partir disto consegue extrair os dados para aplicação;
 * **Database:** Para elaboração dos gráficos é necessário consultar grande quantidade de informação, e devido a isto pode ocorrer demora para se obter uma resposta.
 
 ### **Oportunidades**
 
-* 
+* **Conscientização:** Auxiliar no crescimento educacional do acadêmico na área de Tecnologia da Informação, utilizando o projeto de forma lúdica para se adquirir autorreflexão em relação as tomadas de decisões e quanto influente são as tecnologias em nossa sociedade;
+* **Jogo:** Promover o desenvolvimento de jogos através da iniciativa em disponibilizar o projeto em _Open Source_;
+* **** 
 
 ### **Ameaças**
 
