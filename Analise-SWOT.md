@@ -1,6 +1,6 @@
 ### **Especificação**
 
-Análise da Forças, Oportunidades, Fraquezas e Ameaças, é uma ferramenta utilizada para fazer análise de ambiente, sendo usada como base para gestão e planejamento estratégico, com a finalidade de simplificar na utilização de qualquer tipo de cenário.
+Análise da Forças, Oportunidades, Fraquezas e Ameaças, é uma ferramenta utilizada para fazer observação de ambiente, sendo usada como base para gestão e planejamento estratégico, com a finalidade de simplificar na utilização de qualquer tipo de cenário.
 
 ### **Força**
 
