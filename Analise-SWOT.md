@@ -23,8 +23,7 @@ Análise da Forças, Oportunidades, Fraquezas e Ameaças, é uma ferramenta util
 
 * **Conscientização:** Auxiliar no crescimento educacional do acadêmico na área de Tecnologia da Informação, utilizando o projeto de forma lúdica para se adquirir autorreflexão em relação as tomadas de decisões e quanto influente são as tecnologias em nossa sociedade;
 * **Jogo:** Promover o desenvolvimento de jogos através da iniciativa em disponibilizar o projeto em _Open Source_;
-* **** 
 
 ### **Ameaças**
 
-* 
+* **Game Engine:** Devido as atualizações que afetam o código fonte do jogo, aumenta as chances que os métodos implementados se tornem _deprecated_;
