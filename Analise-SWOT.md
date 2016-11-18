@@ -21,8 +21,10 @@ Análise da Forças, Oportunidades, Fraquezas e Ameaças, é uma ferramenta util
 
 ### **Oportunidades**
 
-* **Conscientização:** Auxiliar no crescimento educacional do acadêmico na área de Tecnologia da Informação, utilizando o projeto de forma lúdica para se adquirir autorreflexão em relação as tomadas de decisões e quanto influente são as tecnologias em nossa sociedade;
 * **Jogo:** Promover o desenvolvimento de jogos através da iniciativa em disponibilizar o projeto em _Open Source_;
+* **Reflexão:** Propiciar a reflexão dos alunos no que diz respeito ao pensamento crítico social quanto a sua atuação profissional enquanto programador, diferente dos padrões de ensino existentes atualmente, tornando a instituição de ensino em destaque em sua área de atuação.
+* **IFPR:** Maior credibilidade, considerando ser uma instituição para formação tecnológica, trazendo valores humanos, o que converge com a visão e valores da instituição;
+* **Análise:** Descobrir através do conjunto de variáveis, identificar padrões de comportamento, desempenho, tomada de decisões e relacionamentos ocultos em grandes quantidade de dados para auxiliar no processo educacional dos acadêmicos.
 
 ### **Ameaças**
 
