@@ -1,4 +1,4 @@
-# Caso de uso - Login de autenticação
+# Caso de teste - Login de autenticação
 - - - - 
 ## Descrição
 
