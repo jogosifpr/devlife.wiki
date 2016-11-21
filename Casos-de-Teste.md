@@ -10,8 +10,9 @@ O IEEE Std 1012-2004 é um padrão de processo que define os processos de verifi
 
 ## Casos de Teste
 
-1. Login
-1. Redefinir Senha
-1. Matricular Turma
-1. Cadastro de Turma
-1. Cadastro de Usuário
+1. [UT - Login] (UT-Login)
+1. [UT - Redefinir Senha] (UT-Redefinir-Senha)
+1. [UT - Cadastro de Turma] (UT-Cadastro-Turma)
+1. [UT - Matricular na Turma] (UT-Matricular-Turma)
+1. [UT - Cadastro de Usuário] (UT-Cadastro-Usuario)
+1. [UT - Permissão de Usuário] (UT-Permissao-Usuario)
