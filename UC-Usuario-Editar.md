@@ -1,8 +1,8 @@
-# Caso de uso - Alterar jogador
+# Caso de uso - Editar usuário
 - - - - 
 ## Descrição
 
-Este caso de uso tem a finalidade de alterar os dados de um jogador.
+Este caso de uso tem a finalidade de alterar os dados de um usuário.
 
 ## Diagrama do Caso de Uso (UML)
 ![galactus.alterar.jogador](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-Details-Alterar-Jogador.png)
@@ -10,11 +10,10 @@ Este caso de uso tem a finalidade de alterar os dados de um jogador.
 ## Atores Relacionados
 
 1. Administrador: ator responsável por executar o caso de uso.
-1. Professor: ator secundário por executar o caso de uso.
 
 ## Pré-condição
 
-Para acessar esse caso de uso o usuário do sistema deve estar autenticado e identificado no sistema, ter executado o caso de uso [Gerenciar Jogador](UC-Gerenciar-Jogador) e ter acesso de alterar jogador.
+Para acessar esse caso de uso o usuário do sistema deve estar autenticado e identificado no sistema, ter executado o caso de uso [Gerenciar Usuário](UC-Gerenciar-Usuario) e ter acesso de alteração.
 
 ## Fluxo de Eventos
 
@@ -23,15 +22,19 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | **F1.** O caso de uso inicia quando o usuário executa o fluxo alternativo [Alterar jogador](UC-Gerenciar-Jogador#a02---alterar-jogador) no caso de uso [Gerenciar Jogador](UC-Gerenciar-Jogador). | |
-| | **F2.** O sistema, recebendo essa ação, busca, no banco de dados, os dados do jogador que será alterado e apresenta a ficha de alteração do jogador com os seguintes componentes:<ul><li>Um campo no formato oculto para *Identificação do jogador* preenchido com seu código;</li><li>Um campo no formato texto com a legenda *Nome*, preenchido com seu nome; ([E01][e01])</li><li>Um campo no formato data com a legenda *Data de Nascimento*, preenchido com sua data de nascimento; ([E02][e02])</li><li>Um campo no formato texto com a legenda *E-mail*, preenchido com seu e-mail; ([E03][e03])</li><li>Um campo no formato texto com a legenda *Senha*, preenchido com sua senha; ([E04][e04])</li><li>Um campo no formato seleção com a legenda *Estado*, preenchido com seu estado; ([E05][e05])</li><li>Um campo no formato seleção com a legenda *Cidade*, preenchido com sua cidade; ([E06][e06])</li><li>Dois campos no formato seleção com a legenda *Sexo*, preenchido com seu sexo;([E07][e07])</li><li>Um campo no formato seleção com a legenda *Permissão*, preenchido com sua permissão; ([E08][e08])</li><li>Dois botões com as respectivas legendas:<ul><li>*Alterar*.</li><li>*Fechar*. ([A01][a01])</li></ul></li></ul> |
+| | **F2.** O sistema, recebendo essa ação, busca, no banco de dados, os dados do jogador que será alterado e apresenta a ficha de alteração do jogador com os seguintes componentes:<ul><li>Um campo no formato oculto para *Identificação do jogador* preenchido com seu código;</li><li>Um campo no formato texto com a legenda *Nome*, preenchido com seu nome; ([E01][e01])</li><li>Um campo no formato data com a legenda *Data de Nascimento*, preenchido com sua data de nascimento; ([E02][e02])</li><li>Um campo no formato texto com a legenda *E-mail*, preenchido com seu e-mail; ([E03][e03])</li><li>Um campo no formato texto com a legenda *Senha*, preenchido com sua senha; ([E04][e04])</li><li>Um campo no formato seleção com a legenda *Estado*, preenchido com seu estado; ([E05][e05])</li><li>Um campo no formato seleção com a legenda *Cidade*, preenchido com sua cidade; ([E06][e06])</li><li>Dois campos no formato seleção com a legenda *Sexo*, preenchido com seu sexo;([E07][e07])</li><li>Um campo no formato seleção com a legenda *Permissão*, preenchido com sua permissão; ([E08][e08])</li><li>Dois botões com as respectivas legendas:<ul><li>*Alterar*.</li><li>*Fechar*. ([A01][a01])</li><li>*Alterar Senha*. ([A02][a02])</li></ul></li></ul> |
 | **F3.** O usuário altera os dados do campo *Nome*, *Data de Nascimento*, *E-mail*, *Senha*, *Estado*, *Cidade*, *Sexo*, *Permissão* e aciona o botão **Alterar**; | |
 | | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Grava as informações no banco de dados; ([E09][e09])</li><li>Emite a mensagem: "Dados alterados com sucesso!";</li><li>Retorna ao caso de uso [Gerenciar Jogador](UC-Gerenciar-Jogador).</li></ul></li></ul> |
 
 ### Fluxo Alternativo
 
-#### A01 - Fechar
+#### A01 - Cancelar
 
-O fluxo alternativo inicia quando o usuário clica no botão *Fechar*. O sistema, recebendo essa ação, retorna para o caso de uso [Gerenciar Jogador](UC-Gerenciar-Jogador).
+O fluxo alternativo inicia quando o usuário clica no botão *Cancelar*. O sistema, recebendo essa ação, retorna para o caso de uso [Gerenciar Usuário](UC-Gerenciar-Usuario).
+
+#### A02 - Alterar Senha
+
+O fluxo alternativo inicia quando o usuário clica no botão *Alterar Senha*. O sistema, recebendo essa ação, exibe uma janela para redefinição de senha, após redefinição retorna para o caso de uso [Gerenciar Usuário](UC-Gerenciar-Usuario).
 
 ### Fluxo de exceção
 
@@ -69,11 +72,11 @@ O sistema destaca o campo *Permissão*, apresenta a mensagem: "O campo *Permiss�
 
 #### E09 - Falha ao gravar
 
-O sistema apresenta a mensagem: "Falha ao alterar os dados do jogador!".
+O sistema apresenta a mensagem: "Falha ao alterar os dados do usuário!".
 
 ## Pós-Condição
 
-A conclusão deste caso de uso permite ao usuário alterar os dados de um jogador, e disponibiliza suas informações para seleção no caso de uso [Gerenciar Jogador](UC-Gerenciar-Jogador).
+A conclusão deste caso de uso permite ao usuário alterar os dados, e disponibiliza suas informações para seleção no caso de uso [Gerenciar Usuário](UC-Gerenciar-Usuario).
 
 ## Regras do Negócio
 
@@ -86,14 +89,14 @@ A conclusão deste caso de uso permite ao usuário alterar os dados de um jogado
 1. O campo *Sexo* aceita letras e está limitado a 15 caracteres;
 1. O campo *Estado* e *Cidade* do país Brasil deve ser populada exatamente com os dados registrados na tabela de estados/cidades do IBGE.
 
-[a01]: UC-Jogador-Alterar#a01---fechar
+[a01]: UC-Usuario-Editar#a01---fechar
 
-[e01]: UC-Jogador-Alterar#e01---nome-em-branco
-[e02]: UC-Jogador-Alterar#e02---data-de-nascimento-em-branco
-[e03]: UC-Jogador-Alterar#e03---e-mail-em-branco
-[e04]: UC-Jogador-Alterar#e04---senha-em-branco
-[e05]: UC-Jogador-Alterar#e05---estado-em-branco
-[e06]: UC-Jogador-Alterar#e06---cidade-em-branco
-[e07]: UC-Jogador-Alterar#e07---sexo-em-branco
-[e08]: UC-Jogador-Alterar#e08---permissão-em-branco
-[e09]: UC-Jogador-Alterar#e09---falha-ao-gravar
+[e01]: UC-Usuario-Editar#e01---nome-em-branco
+[e02]: UC-Usuario-Editar#e02---data-de-nascimento-em-branco
+[e03]: UC-Usuario-Editar#e03---e-mail-em-branco
+[e04]: UC-Usuario-Editar#e04---senha-em-branco
+[e05]: UC-Usuario-Editar#e05---estado-em-branco
+[e06]: UC-Usuario-Editar#e06---cidade-em-branco
+[e07]: UC-Usuario-Editar#e07---sexo-em-branco
+[e08]: UC-Usuario-Editar#e08---permissão-em-branco
+[e09]: UC-Usuario-Editar#e09---falha-ao-gravar
