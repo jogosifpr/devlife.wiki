@@ -59,6 +59,7 @@ A conclusão deste caso de uso permite ao usuário cadastrar uma nova turma e di
 
 1. O campo *Nome* aceita somente letras (exceto apóstrofe, hífen e *underline*), maiúsculas ou minúsculas, e está limitado a 55 caracteres;
 1. O campo *Ano* aceita somente números inteiros e deve ser maior que 2010;
+1. O campo *Senha de acesso* aceita no mínimo 3 caracteres;
 
 [a01]: UC-Turma-Cadastrar#a01---cancelar
 
