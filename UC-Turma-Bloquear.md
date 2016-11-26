@@ -1,4 +1,4 @@
-# Caso de uso - Excluir turma
+# Caso de uso - Bloquear turma
 - - - - 
 ## Descrição
 
