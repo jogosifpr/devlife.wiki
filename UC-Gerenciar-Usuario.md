@@ -11,6 +11,7 @@ Este caso de uso tem a finalidade de listar os usuários com base no cadastro do
 
 1. Administrador: ator responsável por executar o caso de uso;
 1. Professor: ator secundário por executar o caso de uso.
+1. Aluno: ator secundário por executar o caso de uso.
 
 ## Pré-condição
 
