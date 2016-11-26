@@ -2,7 +2,7 @@
 - - - - 
 ## Descrição
 
-Este caso de uso tem a finalidade de bloquear a utilização de uma no sistema.
+Este caso de uso tem a finalidade de bloquear a utilização de uma turma no sistema.
 
 ## Diagrama do Caso de Uso (UML)
 
