@@ -90,7 +90,8 @@ A conclusão deste caso de uso permite ao usuário cadastrar e disponibiliza sua
 1. O campo *Estado* aceita letras e está limitado a 2 caracteres;
 1. O campo *Cidade* aceita letras e está limitado a 55 caracteres;
 1. O campo *Sexo* aceita letras e está limitado a 15 caracteres;
-1. O campo *Estado* e *Cidade* do país Brasil deve ser populada exatamente com os dados registrados na tabela de estados/cidades do IBGE.
+1. O campo *Estado* e *Cidade* do país Brasil deve ser populada exatamente com os dados registrados na tabela de estados/cidades do IBGE;
+1. O campo Permissão deve considerar duas opções, sendo elas **Aluno**, **Professor** e **Administrador**;
 
 [a01]: UC-Usuario-Cadastrar#a01---cancelar
 
