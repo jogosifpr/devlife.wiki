@@ -32,7 +32,7 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 
 #### A01 - Cadastrar usuário
 
-O fluxo alternativo inicia quando o usuário aciona o botão *Novo*. O sistema, recebendo essa ação, executa o caso de uso [Cadastrar Usuário](UC-Usuario-Cadastrar).
+O fluxo alternativo inicia quando o usuário aciona o botão *Cadastrar Usuário*. O sistema, recebendo essa ação, executa o caso de uso [Cadastrar Usuário](UC-Usuario-Cadastrar).
 
 #### A02 - Editar usuário
 
