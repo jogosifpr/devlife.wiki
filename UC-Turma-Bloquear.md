@@ -38,7 +38,7 @@ Esse fluxo alternativo descreve os passos para simular uma tela de desbloqueio. 
 
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
-| **F1.** O fluxo alternativo inicia quando o usuário executa o caso de uso [Bloquear Turma](UC-Gerenciar-Turma#a04---bloquear-turma). | |
+| **F1.** O fluxo alternativo inicia após o usuário executar o caso de uso [Bloquear Turma](UC-Gerenciar-Turma#a04---bloquear-turma) e acionar o botão **Desbloquear**. | |
 | | **F2.** O sistema, recebendo essa ação, busca, no banco de dados, a turma que será desbloqueada e apresenta a ficha de confirmação de desbloqueio com os seguintes componentes: <ul><li>Um campo no formato oculto para *Identificação da turma* preenchido com seu código;</li><li>Uma mensagem para confimar o desbloqueio;</li><li>Dois botões com as respectivas legendas:<ul><li>*Confirma*;</li><li>*Cancelar*. ([A01][a01])</li></ul></li></ul> |
 | **F3.** O usuário aciona o botão *Confirma*. | |
 | | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Altera na base de dados o status da turma para **Desbloqueado**; ([E02][e02])</li><li>Atualiza a linha da tabela, no qual o registro foi desbloqueado atualizando seu status;</li><li>Habilita uma nova operação **Bloquear**; ([A02][a02])</li><li>Retorna ao caso de uso [Gerenciar Turma](UC-Gerenciar-Turma).</li></ul>  |
@@ -62,6 +62,7 @@ A conclusão deste caso de uso permite ao usuário bloquear e desbloquear uma tu
 1. O sistema somente deve considerar o status **Bloqueado** e **Desbloqueado**.
 
 [a01]: UC-Turma-Bloquear#a01---cancelar
+[a02]: UC-Turma-Bloquear#a01---desbloquear
 
 [e01]: UC-Turma-Bloquear#e01---falha-ao-bloquear
 [e02]: UC-Turma-Bloquear#e02---falha-ao-desbloquear
