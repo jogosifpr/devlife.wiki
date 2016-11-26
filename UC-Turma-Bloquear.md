@@ -1,0 +1,51 @@
+# Caso de uso - Excluir turma
+- - - - 
+## Descrição
+
+Este caso de uso tem a finalidade de bloquear a utilização de uma no sistema.
+
+## Diagrama do Caso de Uso (UML)
+
+## Atores Relacionados
+
+1. Administrador: ator responsável por executar o caso de uso;
+1. Professor: ator secundário por executar o caso de uso.
+
+## Pré-condição
+
+Para acessar esse caso de uso o usuário do sistema deve estar autenticado e identificado no sistema, ter executado o caso de uso [Gerenciar Turma](UC-Gerenciar-Turma) e ter acesso de bloqueio.
+
+## Fluxo de Eventos
+
+### Fluxo Básico
+
+| **[ator]**        | **[sistema]**       |
+| :---------------- |:------------------- |
+| **F1.** O caso de uso inicia quando o usuário executa o fluxo alternativo [Bloquear Turma](UC-Gerenciar-Turma#a04---bloquear-turma) no caso de uso [Gerenciar Turma](UC-Gerenciar-Turma). | |
+| | **F2.** O sistema, recebendo essa ação, busca, no banco de dados, os dados da turma que será excluido e apresenta a ficha de confirmação da bloqueio da turma com os seguintes componentes: <ul><li>Um campo no formato oculto para *Identificação da turma* preenchido com seu código;</li><li>Uma mensagem para confimar o bloqueio;</li><li>Dois botões com as respectivas legendas:<ul><li>*Confirma*;</li><li>*Cancelar*. ([A01][a01])</li></ul></li></ul> |
+| **F3.** O usuário aciona o botão *Confirma*. | |
+| | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Altera na base de dados o status da turma para Bloqueado; ([E01][e01])</li><li>Atualiza a linha da tabela, no qual o registro foi bloqueado atualizando seus status;</li><li>Habilita uma nova operação **Desbloquear**;</li><li>Retorna ao caso de uso [Gerenciar Turma](UC-Gerenciar-Turma).</li></ul>  |
+
+### Fluxo Alternativo
+
+#### A01 - Cancelar
+
+O fluxo alternativo inicia quando o usuário clica no botão *Cancelar*. O sistema, recebendo essa ação, retorna para o caso de uso [Gerenciar Turma](UC-Gerenciar-Turma).
+
+### Fluxo de exceção
+
+#### E01 - Falha ao bloquear
+
+O sistema apresenta a mensagem: "Falha ao bloquear a turma!".
+
+## Pós-Condição
+
+A conclusão deste caso de uso permite ao usuário bloquear uma turma que não será utilizada pelo sistema.
+
+## Regras do Negócio
+
+1. O sistema somente deve considerar o status **Bloqueado** e **Desbloqueado**.
+
+[a01]: UC-Turma-Bloquear#a01---cancelar
+
+[e01]: UC-Turma-Bloquear#e01---falha-ao-bloquear
