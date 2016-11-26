@@ -23,15 +23,15 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | **F1.** O caso de uso inicia quando o usuário aciona o fluxo alternativo [Cadastrar usuário](UC-Gerenciar-Usuario#a01---cadastrar-usuário) no caso de uso [Gerenciar Usuário](UC-Gerenciar-Usuario). | |
-| | **F2.** O sistema, recebendo essa ação, apresenta a ficha de cadastro do usuário com os seguintes componentes: <ul><li>Um campo no formato texto com a legenda *Nome*; ([E01][e01])</li><li>Um campo no formato data com a legenda *Data de Nascimento*; ([E02][e02])</li><li>Um campo no formato texto com a legenda *E-mail*; ([E03][e03])</li><li>Um campo no formato texto com a legenda *Senha*; ([E04][e04])</li><li>Um campo no formato seleção com a legenda *Estado*; ([E05][e05])</li><li>Um campo no formato seleção com a legenda *Cidade*; ([E06][e06])</li><li>Dois campos no formato seleção com a legenda *Sexo*; ([E07][e07])</li><li>Um campo no formato seleção com a legenda *Permissão*; ([E08][e08])</li><li>Dois botões com as respectivas legendas:<ul><li>*Gravar*.</li><li>*Fechar*. ([A01][a01])</li></ul></li></ul> |
-| **F3.** O usuário preenche o campo *Nome*, *Data de Nascimento*, *E-mail*, *Senha*, *Estado*, *Cidade*, *Sexo*, *Permissão* e aciona o botão **Gravar**; | |
+| | **F2.** O sistema, recebendo essa ação, apresenta a ficha de cadastro do usuário com os seguintes componentes: <ul><li>Um campo no formato texto com a legenda *Nome*; ([E01][e01])</li><li>Um campo no formato data com a legenda *Data de Nascimento*; ([E02][e02])</li><li>Um campo no formato texto com a legenda *E-mail*; ([E03][e03])</li><li>Um campo no formato texto com a legenda *Senha*; ([E04][e04])</li><li>Um campo no formato seleção com a legenda *Estado*; ([E05][e05])</li><li>Um campo no formato seleção com a legenda *Cidade*; ([E06][e06])</li><li>Dois campos no formato seleção com a legenda *Sexo*; ([E07][e07])</li><li>Um campo no formato seleção com a legenda *Permissão*; ([E08][e08])</li><li>Dois botões com as respectivas legendas:<ul><li>*Gravar*.</li><li>*Cancelar*. ([A01][a01])</li></ul></li></ul> |
+| **F3.** O usuário preenche o campo *Nome*, *Data de Nascimento*, *E-mail*, *Senha*, *Estado*, *Cidade*, *Sexo*, *Permissão* e aciona o botão **Cadastrar**; | |
 | | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Gera o código do usuário;</li><li>Grava as informações no banco de dados; ([E09][e09])</li><li>Emite a mensagem: "Usuário cadastrado com sucesso!";</li><li>Retorna ao caso de uso [Gerenciar Usuário](UC-Gerenciar-Usuario).</li></ul>|
 
 ### Fluxo Alternativo
 
-#### A01 - Fechar
+#### A01 - Cancelar
 
-O fluxo alternativo inicia quando o usuário clica no botão *Fechar*. O sistema, recebendo essa ação, retorna para o caso de uso [Gerenciar Usuário](UC-Gerenciar-Usuario).
+O fluxo alternativo inicia quando o usuário clica no botão *Cancelar*. O sistema, recebendo essa ação, retorna para o caso de uso [Gerenciar Usuário](UC-Gerenciar-Usuario).
 
 ### Fluxo de exceção
 
@@ -86,7 +86,7 @@ A conclusão deste caso de uso permite ao usuário cadastrar e disponibiliza sua
 1. O campo *Sexo* aceita letras e está limitado a 15 caracteres;
 1. O campo *Estado* e *Cidade* do país Brasil deve ser populada exatamente com os dados registrados na tabela de estados/cidades do IBGE.
 
-[a01]: UC-Usuario-Cadastrar#a01---fechar
+[a01]: UC-Usuario-Cadastrar#a01---cancelar
 
 [e01]: UC-Usuario-Cadastrar#e01---nome-em-branco
 [e02]: UC-Usuario-Cadastrar#e02---data-de-nascimento-em-branco
