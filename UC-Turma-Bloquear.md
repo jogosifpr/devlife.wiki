@@ -64,3 +64,4 @@ A conclusão deste caso de uso permite ao usuário bloquear e desbloquear uma tu
 [a01]: UC-Turma-Bloquear#a01---cancelar
 
 [e01]: UC-Turma-Bloquear#e01---falha-ao-bloquear
+[e02]: UC-Turma-Bloquear#e02---falha-ao-desbloquear
