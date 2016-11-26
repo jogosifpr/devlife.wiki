@@ -58,7 +58,7 @@ O sistema, ao identificar a inexistência de dados, atualiza a tabela com a info
 
 ## Pós-Condição
 
-A conclusão deste caso de uso permite ao usuário realizar o gerenciamento dos usuários e disponibiliza suas informações para os casos de uso [Cadastrar Usuário](UC-Usuario-Cadastrar), [Editar Usuário](UC-Usuario-Editar) e [Detalhar Usuário](UC-Usuario-Detalhar).
+A conclusão deste caso de uso permite ao usuário realizar o gerenciamento dos usuários e disponibiliza suas informações para os casos de uso [Cadastrar Usuário](UC-Usuario-Cadastrar), [Editar Usuário](UC-Usuario-Editar), [Detalhar Usuário](UC-Usuario-Detalhar) e [Atribuir Permissão](UC-Atribuir-Permissao).
 
 ## Regras do Negócio
 
