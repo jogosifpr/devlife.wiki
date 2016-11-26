@@ -2,7 +2,7 @@
 - - - - 
 ## Descrição
 
-Este caso de uso tem a finalidade de listar as turmas com base no cadastro do sistema, e que serão utilizados na administração das turmas.
+Este caso de uso tem a finalidade de listar as turmas com base no cadastro do sistema, e que serão utilizados no gerenciamento das turmas.
 
 ## Diagrama do Caso de Uso (UML)
 ![galactus.gerenciar.turma](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-Details-Gerenciar-Turma.png)
