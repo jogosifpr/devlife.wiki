@@ -54,7 +54,7 @@ O fluxo alternativo inicia quando o usuário aciona o botão *Matricular* em um 
 
 #### E01 - Sem resultados
 
-O sistema, ao identificar a inexistência de dados, atualiza a tabela com a informação: _Nenhuma registro encontrada_, e retorna para o fluxo alternativo.
+O sistema, ao identificar a inexistência de dados, atualiza a tabela com a informação: _Nenhum registro encontrado_, e retorna para o fluxo alternativo.
 
 ## Pós-Condição
 
