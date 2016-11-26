@@ -24,7 +24,7 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 | :---------------- |:------------------- |
 | **F1.** O caso de uso inicia quando o usuário executa o fluxo alternativo [Excluir Turma](UC-Gerenciar-Turma#a03---excluir-turma) no caso de uso [Gerenciar Turma](UC-Gerenciar-Turma). | |
 | | **F2.** O sistema, recebendo essa ação, busca, no banco de dados, os dados da turma que será excluido e apresenta a ficha de confirmação da exclusão da turma com os seguintes componentes: <ul><li>Um campo no formato oculto para *Identificação da turma* preenchido com seu código;</li><li>Uma mensagem para confimar a exclusão;</li><li>Dois botões com as respectivas legendas:<ul><li>*Confirma*;</li><li>*Cancelar*. ([A01][a01])</li></ul></li></ul> |
-| **F3.** O usuário aciona o botão *Confirma*. | |
+| **F3.** O usuário aciona o botão **Confirma**. | |
 | | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Exclui os dados da turma; ([E01][e01]) ([E02][e02])</li><li>Emite a mensagem: "Dados excluídos com sucesso!";</li><li>Retorna ao caso de uso [Gerenciar Turma](UC-Gerenciar-Turma).</li></ul>  |
 
 ### Fluxo Alternativo
