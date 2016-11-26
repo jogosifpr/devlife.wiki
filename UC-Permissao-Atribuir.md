@@ -30,7 +30,7 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 
 #### A01 - Cancelar
 
-O fluxo alternativo inicia quando o usuário clica no botão *Fechar*. O sistema, recebendo essa ação, retorna para o caso de uso [Gerenciar Usuário](UC-Gerenciar-Usuario).
+O fluxo alternativo inicia quando o usuário clica no botão *Cancelar*. O sistema, recebendo essa ação, retorna para o caso de uso [Gerenciar Usuário](UC-Gerenciar-Usuario).
 
 ### Fluxo de exceção
 
