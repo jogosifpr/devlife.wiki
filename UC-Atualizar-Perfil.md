@@ -24,7 +24,7 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | **F1.** O caso de uso inicia quando o usuário aciona o botão **Perfil** no menu de acesso do sistema. | |
-| | **F2.** O sistema, recebendo essa ação, busca, no banco de dados, os dados do usuário para alteração e apresenta a ficha do perfil com os seguintes componentes:<ul><li>Um campo no formato oculto para *Identificação do usuário* preenchido com seu código;</li><li>Um campo no formato texto com a legenda *Nome*, preenchido com seu nome; ([E01][e01])</li><li>Um campo no formato data com a legenda *Data de Nascimento*, preenchido com sua data de nascimento; ([E02][e02])</li><li>Um campo no formato texto com a legenda *E-mail*, preenchido com seu e-mail; ([E03][e03])</li><li>Um campo no formato texto com a legenda *Senha*, preenchido com sua senha; ([E04][e04])</li><li>Um campo no formato seleção com a legenda *Estado*, preenchido com seu estado; ([E05][e05])</li><li>Um campo no formato seleção com a legenda *Cidade*, preenchido com sua cidade; ([E06][e06])</li><li>Dois campos no formato seleção com a legenda *Sexo*, preenchido com seu sexo;([E07][e07])</li><li>Um botão com a respectiva legenda:<ul><li>*Atualizar*.</li></ul></li></ul> |
+| | **F2.** O sistema, recebendo essa ação, busca, no banco de dados, os dados do usuário para alteração e apresenta a ficha do perfil com os seguintes componentes:<ul><li>Um campo no formato oculto para *Identificação do usuário* preenchido com seu código;</li><li>Um campo no formato texto com a legenda *Nome*, preenchido com seu nome; ([E01][e01])</li><li>Um campo no formato data com a legenda *Data de Nascimento*, preenchido com sua data de nascimento; ([E02][e02])</li><li>Um campo no formato texto com a legenda *E-mail*, preenchido com seu e-mail; ([E03][e03])</li><li>Um campo no formato texto com a legenda *Senha*, preenchido com sua senha; ([E04][e04])</li><li>Um campo no formato seleção com a legenda *Estado*, preenchido com seu estado; ([E05][e05])</li><li>Um campo no formato seleção com a legenda *Cidade*, preenchido com sua cidade; ([E06][e06])</li><li>Dois campos no formato seleção com a legenda *Sexo*, preenchido com seu sexo;([E07][e07])</li><li>Três botões com a respectiva legenda:<ul><li>*Atualizar*.</li><li>*Cancelar*.([A01][a01])</li><li>*Alterar Senha* ([A02][a02]).</li></ul></li></ul> |
 | **F3.** O usuário altera os dados do campo *Nome*, *Data de Nascimento*, *E-mail*, *Senha*, *Estado*, *Cidade*, *Sexo* e aciona o botão **Atualizar**. | |
 | | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Grava as informações no banco de dados; ([E09][e09])</li><li>Emite a mensagem: "Perfil alterado com sucesso!";</li></ul></li></ul> Em seguida finaliza este caso de uso |
 
@@ -32,7 +32,7 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 
 #### A01 - Cancelar
 
-O fluxo alternativo inicia quando o usuário clica no botão *Cancelar*. O sistema, recebendo essa ação, retorna para o caso de uso [Gerenciar Usuário](UC-Gerenciar-Usuario).
+O fluxo alternativo inicia quando o usuário clica no botão *Cancelar*. O sistema, recebendo essa ação, retorna para a tela inicial do sistema.
 
 #### A02 - Alterar Senha
 
