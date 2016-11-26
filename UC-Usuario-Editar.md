@@ -2,7 +2,7 @@
 - - - - 
 ## Descrição
 
-Este caso de uso tem a finalidade de alterar os dados de um usuário.
+Este caso de uso tem a finalidade de editar os dados de um usuário.
 
 ## Diagrama do Caso de Uso (UML)
 ![galactus.alterar.jogador](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-Details-Alterar-Jogador.png)
@@ -22,7 +22,7 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | **F1.** O caso de uso inicia quando o usuário executa o fluxo alternativo [Editar usuário](UC-Gerenciar-Usuario#a02---editar-usuário) no caso de uso [Gerenciar Usuário](UC-Gerenciar-Usuario). | |
-| | **F2.** O sistema, recebendo essa ação, busca, no banco de dados, os dados do usuário que será alterado e apresenta a ficha de alteração com os seguintes componentes:<ul><li>Um campo no formato oculto para *Identificação do usuário* preenchido com seu código;</li><li>Um campo no formato texto com a legenda *Nome*, preenchido com seu nome; ([E01][e01])</li><li>Um campo no formato data com a legenda *Data de Nascimento*, preenchido com sua data de nascimento; ([E02][e02])</li><li>Um campo no formato texto com a legenda *E-mail*, preenchido com seu e-mail; ([E03][e03])</li><li>Um campo no formato texto com a legenda *Senha*, preenchido com sua senha; ([E04][e04])</li><li>Um campo no formato seleção com a legenda *Estado*, preenchido com seu estado; ([E05][e05])</li><li>Um campo no formato seleção com a legenda *Cidade*, preenchido com sua cidade; ([E06][e06])</li><li>Dois campos no formato seleção com a legenda *Sexo*, preenchido com seu sexo;([E07][e07])</li><li>Um campo no formato seleção com a legenda *Permissão*, preenchido com sua permissão; ([E08][e08])</li><li>Dois botões com as respectivas legendas:<ul><li>*Alterar*.</li><li>*Fechar*. ([A01][a01])</li><li>*Alterar Senha*. ([A02][a02])</li></ul></li></ul> |
+| | **F2.** O sistema, recebendo essa ação, busca, no banco de dados, os dados do usuário que será alterado e apresenta a ficha de alteração com os seguintes componentes:<ul><li>Um campo no formato oculto para *Identificação do usuário* preenchido com seu código;</li><li>Um campo no formato texto com a legenda *Nome*, preenchido com seu nome; ([E01][e01])</li><li>Um campo no formato data com a legenda *Data de Nascimento*, preenchido com sua data de nascimento; ([E02][e02])</li><li>Um campo no formato texto com a legenda *E-mail*, preenchido com seu e-mail; ([E03][e03])</li><li>Um campo no formato texto com a legenda *Senha*, preenchido com sua senha; ([E04][e04])</li><li>Um campo no formato seleção com a legenda *Estado*, preenchido com seu estado; ([E05][e05])</li><li>Um campo no formato seleção com a legenda *Cidade*, preenchido com sua cidade; ([E06][e06])</li><li>Dois campos no formato seleção com a legenda *Sexo*, preenchido com seu sexo;([E07][e07])</li><li>Um campo no formato seleção com a legenda *Permissão*, preenchido com sua permissão; ([E08][e08])</li><li>Dois botões com as respectivas legendas:<ul><li>*Atualizar*.</li><li>*Fechar*. ([A01][a01])</li><li>*Alterar Senha*. ([A02][a02])</li></ul></li></ul> |
 | **F3.** O usuário altera os dados do campo *Nome*, *Data de Nascimento*, *E-mail*, *Senha*, *Estado*, *Cidade*, *Sexo*, *Permissão* e aciona o botão **Atualizar**; | |
 | | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Grava as informações no banco de dados; ([E09][e09])</li><li>Emite a mensagem: "Dados alterados com sucesso!";</li><li>Retorna ao caso de uso [Gerenciar Usuario](UC-Gerenciar-Usuario).</li></ul></li></ul> |
 
@@ -72,11 +72,11 @@ O sistema destaca o campo *Permissão*, apresenta a mensagem: "O campo *Permiss�
 
 #### E09 - Falha ao gravar
 
-O sistema apresenta a mensagem: "Falha ao alterar os dados do usuário!".
+O sistema apresenta a mensagem: "Falha ao editar os dados do usuário!".
 
 ## Pós-Condição
 
-A conclusão deste caso de uso permite ao usuário alterar os dados, e disponibiliza suas informações para seleção no caso de uso [Gerenciar Usuário](UC-Gerenciar-Usuario).
+A conclusão deste caso de uso permite ao usuário editar os dados, e disponibiliza suas informações para seleção no caso de uso [Gerenciar Usuário](UC-Gerenciar-Usuario).
 
 ## Regras do Negócio
 
