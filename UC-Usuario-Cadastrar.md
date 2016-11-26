@@ -1,8 +1,8 @@
-# Caso de uso - Criar jogador
+# Caso de uso - Cadastrar usuário
 - - - - 
 ## Descrição
 
-Este caso de uso tem a finalidade de cadastrar um jogador e garantir que seus dados estejam corretos.
+Este caso de uso tem a finalidade de cadastrar um usuário e garantir que seus dados estejam corretos.
 
 ## Diagrama do Caso de Uso (UML)
 ![galactus.criar.jogador](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-Details-Criar-Jogador.png)
@@ -10,11 +10,11 @@ Este caso de uso tem a finalidade de cadastrar um jogador e garantir que seus da
 ## Atores Relacionados
 
 1. Administrador: ator responsável por executar o caso de uso;
-1. Professor: ator secundário por executar o caso de uso.
+1. Usuário: ator secundário por executar o caso de uso.
 
 ## Pré-condição
 
-Para acessar esse caso de uso o usuário do sistema deve estar autenticado e identificado no sistema, ter executado o caso de uso [Gerenciar Jogador](UC-Gerenciar-Jogador) e ter acesso de incluir jogador.
+Para acessar esse caso de uso o usuário do sistema deve estar autenticado e identificado no sistema, ter executado o caso de uso [Gerenciar Usuário](UC-Gerenciar-Usuario) e ter acesso de inclusão.
 
 ## Fluxo de Eventos
 
@@ -22,16 +22,16 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
-| **F1.** O caso de uso inicia quando o usuário aciona o fluxo alternativo [Criar jogador](UC-Gerenciar-Jogador#a01---criar-jogador) no caso de uso [Gerenciar Jogador](UC-Gerenciar-Jogador). | |
+| **F1.** O caso de uso inicia quando o usuário aciona o fluxo alternativo [Cadastrar usuário](UC-Gerenciar-Usuario#a01---cadastrar-usuário) no caso de uso [Gerenciar Usuário](UC-Gerenciar-Usuario). | |
 | | **F2.** O sistema, recebendo essa ação, apresenta a ficha de cadastro do jogador com os seguintes componentes: <ul><li>Um campo no formato texto com a legenda *Nome*; ([E01][e01])</li><li>Um campo no formato data com a legenda *Data de Nascimento*; ([E02][e02])</li><li>Um campo no formato texto com a legenda *E-mail*; ([E03][e03])</li><li>Um campo no formato texto com a legenda *Senha*; ([E04][e04])</li><li>Um campo no formato seleção com a legenda *Estado*; ([E05][e05])</li><li>Um campo no formato seleção com a legenda *Cidade*; ([E06][e06])</li><li>Dois campos no formato seleção com a legenda *Sexo*; ([E07][e07])</li><li>Um campo no formato seleção com a legenda *Permissão*; ([E08][e08])</li><li>Dois botões com as respectivas legendas:<ul><li>*Gravar*.</li><li>*Fechar*. ([A01][a01])</li></ul></li></ul> |
 | **F3.** O usuário preenche o campo *Nome*, *Data de Nascimento*, *E-mail*, *Senha*, *Estado*, *Cidade*, *Sexo*, *Permissão* e aciona o botão **Gravar**; | |
-| | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Gera o código do jogador;</li><li>Grava as informações no banco de dados; ([E09][e09])</li><li>Emite a mensagem: "Dados gravados com sucesso!";</li><li>Retorna ao caso de uso [Gerenciar Jogador](UC-Gerenciar-Jogador).</li></ul>|
+| | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Gera o código do jogador;</li><li>Grava as informações no banco de dados; ([E09][e09])</li><li>Emite a mensagem: "Usuário cadastrado com sucesso!";</li><li>Retorna ao caso de uso [Gerenciar Usuário](UC-Gerenciar-Usuario).</li></ul>|
 
 ### Fluxo Alternativo
 
 #### A01 - Fechar
 
-O fluxo alternativo inicia quando o usuário clica no botão *Fechar*. O sistema, recebendo essa ação, retorna para o caso de uso [Gerenciar Jogador](UC-Gerenciar-Jogador).
+O fluxo alternativo inicia quando o usuário clica no botão *Fechar*. O sistema, recebendo essa ação, retorna para o caso de uso [Gerenciar Usuário](UC-Gerenciar-Usuario).
 
 ### Fluxo de exceção
 
@@ -69,11 +69,11 @@ O sistema destaca o campo *Permissão*, apresenta a mensagem: "O campo *Permiss�
 
 #### E09 - Falha ao gravar
 
-O sistema apresenta a mensagem: "Falha ao gravar os dados do jogador!".
+O sistema apresenta a mensagem: "Falha ao gravar os dados do usuário!".
 
 ## Pós-Condição
 
-A conclusão deste caso de uso permite ao usuário cadastrar um novo jogador e disponibiliza suas informações para seleção no caso de uso [Gerenciar Jogador](UC-Gerenciar-Jogador).
+A conclusão deste caso de uso permite ao usuário cadastrar e disponibiliza suas informações para seleção no caso de uso [Gerenciar Usuário](UC-Gerenciar-Usuario).
 
 ## Regras do Negócio
 
@@ -86,14 +86,14 @@ A conclusão deste caso de uso permite ao usuário cadastrar um novo jogador e d
 1. O campo *Sexo* aceita letras e está limitado a 15 caracteres;
 1. O campo *Estado* e *Cidade* do país Brasil deve ser populada exatamente com os dados registrados na tabela de estados/cidades do IBGE.
 
-[a01]: UC-Jogador-Criar#a01---fechar
+[a01]: UC-Usuario-Cadastrar#a01---fechar
 
-[e01]: UC-Jogador-Criar#e01---nome-em-branco
-[e02]: UC-Jogador-Criar#e02---data-de-nascimento-em-branco
-[e03]: UC-Jogador-Criar#e03---e-mail-em-branco
-[e04]: UC-Jogador-Criar#e04---senha-em-branco
-[e05]: UC-Jogador-Criar#e05---estado-em-branco
-[e06]: UC-Jogador-Criar#e06---cidade-em-branco
-[e07]: UC-Jogador-Criar#e07---sexo-em-branco
-[e08]: UC-Jogador-Criar#e08---permissão-em-branco
-[e09]: UC-Jogador-Criar#e09---falha-ao-gravar
+[e01]: UC-Usuario-Cadastrar#e01---nome-em-branco
+[e02]: UC-Usuario-Cadastrar#e02---data-de-nascimento-em-branco
+[e03]: UC-Usuario-Cadastrar#e03---e-mail-em-branco
+[e04]: UC-Usuario-Cadastrar#e04---senha-em-branco
+[e05]: UC-Usuario-Cadastrar#e05---estado-em-branco
+[e06]: UC-Usuario-Cadastrar#e06---cidade-em-branco
+[e07]: UC-Usuario-Cadastrar#e07---sexo-em-branco
+[e08]: UC-Usuario-Cadastrar#e08---permissão-em-branco
+[e09]: UC-Usuario-Cadastrar#e09---falha-ao-gravar
