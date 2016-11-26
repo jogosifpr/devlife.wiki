@@ -90,6 +90,7 @@ A conclusão deste caso de uso permite ao usuário editar os dados, e disponibil
 1. O campo *Estado* e *Cidade* do país Brasil deve ser populada exatamente com os dados registrados na tabela de estados/cidades do IBGE.
 
 [a01]: UC-Usuario-Editar#a01---fechar
+[a02]: UC-Usuario-Editar#a02---alterar-senha
 
 [e01]: UC-Usuario-Editar#e01---nome-em-branco
 [e02]: UC-Usuario-Editar#e02---data-de-nascimento-em-branco
