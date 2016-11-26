@@ -22,7 +22,7 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | **F1.** O caso de uso inicia quando o usuário executa o fluxo alternativo [Bloquear Turma](UC-Gerenciar-Turma#a04---bloquear-turma) no caso de uso [Gerenciar Turma](UC-Gerenciar-Turma). | |
-| | **F2.** O sistema, recebendo essa ação, busca, no banco de dados, os dados da turma que será excluido e apresenta a ficha de confirmação da bloqueio da turma com os seguintes componentes: <ul><li>Um campo no formato oculto para *Identificação da turma* preenchido com seu código;</li><li>Uma mensagem para confimar o bloqueio;</li><li>Dois botões com as respectivas legendas:<ul><li>*Confirma*;</li><li>*Cancelar*. ([A01][a01])</li></ul></li></ul> |
+| | **F2.** O sistema, recebendo essa ação, busca, no banco de dados, a turma que será bloqueada e apresenta a ficha de confirmação da bloqueio com os seguintes componentes: <ul><li>Um campo no formato oculto para *Identificação da turma* preenchido com seu código;</li><li>Uma mensagem para confimar o bloqueio;</li><li>Dois botões com as respectivas legendas:<ul><li>*Confirma*;</li><li>*Cancelar*. ([A01][a01])</li></ul></li></ul> |
 | **F3.** O usuário aciona o botão *Confirma*. | |
 | | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Altera na base de dados o status da turma para Bloqueado; ([E01][e01])</li><li>Atualiza a linha da tabela, no qual o registro foi bloqueado atualizando seus status;</li><li>Habilita uma nova operação **Desbloquear**;</li><li>Retorna ao caso de uso [Gerenciar Turma](UC-Gerenciar-Turma).</li></ul>  |
 
