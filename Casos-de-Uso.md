@@ -37,7 +37,7 @@
     * 3.5 [UC - Exibir Identidade de Usuários](#UC-Exibir-Identidade-de-Usuarios)
     * 3.6 [UC - Exibir Região de Usuários](#UC-Exibir-Regiao-de-Usuarios)
 1. [UC - Gerenciar Usuário](UC-Gerenciar-Jogador)
-    * 4.1 [UC - Cadastrar Usuário](UC-Jogador-Criar)
+    * 4.1 [UC - Cadastrar Usuário](UC-Usuario-Criar)
     * 4.2 [UC - Editar Usuário](UC-Jogador-Alterar)
     * 4.3 [UC - Detalhar Usuário](UC-Jogador-Detalhar)
     * 4.4 [UC - Atribuir Permissão](UC-Permissao-Atribuir)
