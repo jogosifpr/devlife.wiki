@@ -1,4 +1,4 @@
-# Caso de uso - Criar turma
+# Caso de uso - Cadastrar turma
 - - - - 
 ## Descrição
 
@@ -9,11 +9,12 @@ Este caso de uso tem a finalidade de cadastrar uma turma e garantir que seus dad
 
 ## Atores Relacionados
 
-1. Professor: ator responsável por executar o caso de uso;
+1. Administrador: ator responsável por executar o caso de uso;
+1. Professor: ator secundário por executar o caso de uso.
 
 ## Pré-condição
 
-Para acessar esse caso de uso o usuário do sistema deve estar autenticado e identificado no sistema, ter executado o caso de uso [Gerenciar Turma](UC-Gerenciar-Turma) e ter acesso de incluir turma.
+Para acessar esse caso de uso o usuário do sistema deve estar autenticado e identificado no sistema, ter executado o caso de uso [Gerenciar Turma](UC-Gerenciar-Turma) e ter acesso de inclusão.
 
 ## Fluxo de Eventos
 
@@ -21,16 +22,16 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
-| **F1.** O caso de uso inicia quando o usuário aciona o fluxo alternativo [Criar turma](UC-Gerenciar-Turma#a01---criar-turma) no caso de uso [Gerenciar Turma](UC-Gerenciar-Turma). | |
-| | **F2.** O sistema, recebendo essa ação, apresenta a ficha de cadastro da turma com os seguintes componentes: <ul><li>Um campo no formato texto com a legenda *Nome*; ([E01][e01])</li><li>Um campo no formato seleção com a legenda *Ano*; ([E02][e02])</li><li>Dois botões com as respectivas legendas:<ul><li>*Gravar*;</li><li>*Fechar*. ([A01][a01])</li></ul></li></ul> |
-| **F3.** O usuário preenche o campo *Nome*, seleciona o campo *Ano*, e aciona o botão **Gravar**. | |
-| | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Gera o código da turma;</li><li>Gera o serial da turma;</li><li>Grava as informações no banco de dados; ([E03][e03])</li><li>Emite a mensagem: "Dados gravados com sucesso!";</li><li>Retorna ao caso de uso [Gerenciar Permissão](UC-Gerenciar-Permissao).</li></ul> |
+| **F1.** O caso de uso inicia quando o usuário aciona o fluxo alternativo [Cadastrar turma](UC-Gerenciar-Turma#a01---cadastrar-turma) no caso de uso [Gerenciar Turma](UC-Gerenciar-Turma). | |
+| | **F2.** O sistema, recebendo essa ação, apresenta a ficha de cadastro da turma com os seguintes componentes: <ul><li>Um campo no formato texto com a legenda *Nome*; ([E01][e01])</li><li>Um campo no formato texto com a legenda *Ano*; ([E02][e02])</li><li>Um campo no formato texto com a legenda *Senha de acesso*; ([E03][e03])</li><li>Dois botões com as respectivas legendas:<ul><li>*Cadastrar*;</li><li>*Cancelar*. ([A01][a01])</li></ul></li></ul> |
+| **F3.** O usuário preenche o campo *Nome*, *Ano*, *Senha de acesso* e aciona o botão **Cadastrar**. | |
+| | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Gera o código da turma;</li><li>Grava as informações no banco de dados; ([E03][e03])</li><li>Emite a mensagem: "Dados gravados com sucesso!";</li><li>Retorna ao caso de uso [Gerenciar Turma](UC-Gerenciar-Turma).</li></ul> |
 
 ### Fluxo Alternativo
 
-#### A01 - Fechar
+#### A01 - Cancelar
 
-O fluxo alternativo inicia quando o usuário clica no botão *Fechar*. O sistema, recebendo essa ação, retorna para o caso de uso [Gerenciar Turma](UC-Gerenciar-Turma).
+O fluxo alternativo inicia quando o usuário clica no botão *Cancelar*. O sistema, recebendo essa ação, retorna para o caso de uso [Gerenciar Turma](UC-Gerenciar-Turma).
 
 ### Fluxo de exceção
 
@@ -42,7 +43,11 @@ O sistema destaca o campo *Nome*, apresenta a mensagem: "O campo *Nome* não foi
 
 O sistema destaca o campo *Ano*, apresenta a mensagem: "O campo *Ano* não foi selecionado!" e coloca o foco no campo para que o usuário possa seleciona-lo.
 
-#### E03 - Falha ao gravar
+#### E03 - Senha de acesso em branco
+
+O sistema destaca o campo *Senha de acesso*, apresenta a mensagem: "O campo *Senha de acesso* não foi selecionado!" e coloca o foco no campo para que o usuário possa seleciona-lo.
+
+#### E04 - Falha ao gravar
 
 O sistema apresenta a mensagem: "Falha ao gravar os dados da turma!".
 
@@ -53,9 +58,11 @@ A conclusão deste caso de uso permite ao usuário cadastrar uma nova turma e di
 ## Regras do Negócio
 
 1. O campo *Nome* aceita somente letras (exceto apóstrofe, hífen e *underline*), maiúsculas ou minúsculas, e está limitado a 55 caracteres;
+1. O campo *Ano* deve ser superior a 2010;
 
-[a01]: UC-Turma-Criar#a01---fechar
+[a01]: UC-Turma-Cadastrar#a01---cancelar
 
-[e01]: UC-Turma-Criar#e01---nome-em-branco
-[e02]: UC-Turma-Criar#e02---ano-em-branco
-[e03]: UC-Turma-Criar#e03---falha-ao-gravar
+[e01]: UC-Turma-Cadastrar#e01---nome-em-branco
+[e02]: UC-Turma-Cadastrar#e02---ano-em-branco
+[e03]: UC-Turma-Cadastrar#e03---senha-de-acesso-em-branco
+[e04]: UC-Turma-Cadastrar#e04---falha-ao-gravar
