@@ -1,8 +1,8 @@
-# Caso de uso - Atualizar perfil do jogador
+# Caso de uso - Atualizar perfil do usuário
 - - - - 
 ## Descrição
 
-Este caso de uso tem a finalidade de atualizar os dados de perfil do jogador.
+Este caso de uso tem a finalidade de atualizar os dados de perfil do usuário.
 
 ## Diagrama do Caso de Uso (UML)
 ![galactus.atualizar.perfil](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-Details-Atualizar-Perfil.png)
@@ -24,13 +24,19 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | **F1.** O caso de uso inicia quando o usuário aciona o botão **Perfil** no menu de acesso do sistema. | |
-| | **F2.** O sistema, recebendo essa ação, busca, no banco de dados, os dados do jogador para alteração e apresenta a ficha do perfil do jogador com os seguintes componentes:<ul><li>Um campo no formato oculto para *Identificação do jogador* preenchido com seu código;</li><li>Um campo no formato texto com a legenda *Nome*, preenchido com seu nome; ([E01][e01])</li><li>Um campo no formato data com a legenda *Data de Nascimento*, preenchido com sua data de nascimento; ([E02][e02])</li><li>Um campo no formato texto com a legenda *E-mail*, preenchido com seu e-mail; ([E03][e03])</li><li>Um campo no formato texto com a legenda *Senha*, preenchido com sua senha; ([E04][e04])</li><li>Um campo no formato seleção com a legenda *Estado*, preenchido com seu estado; ([E05][e05])</li><li>Um campo no formato seleção com a legenda *Cidade*, preenchido com sua cidade; ([E06][e06])</li><li>Dois campos no formato seleção com a legenda *Sexo*, preenchido com seu sexo;([E07][e07])</li><li>Um botão com a respectiva legenda:<ul><li>*Atualizar*.</li></ul></li></ul> |
+| | **F2.** O sistema, recebendo essa ação, busca, no banco de dados, os dados do usuário para alteração e apresenta a ficha do perfil com os seguintes componentes:<ul><li>Um campo no formato oculto para *Identificação do usuário* preenchido com seu código;</li><li>Um campo no formato texto com a legenda *Nome*, preenchido com seu nome; ([E01][e01])</li><li>Um campo no formato data com a legenda *Data de Nascimento*, preenchido com sua data de nascimento; ([E02][e02])</li><li>Um campo no formato texto com a legenda *E-mail*, preenchido com seu e-mail; ([E03][e03])</li><li>Um campo no formato texto com a legenda *Senha*, preenchido com sua senha; ([E04][e04])</li><li>Um campo no formato seleção com a legenda *Estado*, preenchido com seu estado; ([E05][e05])</li><li>Um campo no formato seleção com a legenda *Cidade*, preenchido com sua cidade; ([E06][e06])</li><li>Dois campos no formato seleção com a legenda *Sexo*, preenchido com seu sexo;([E07][e07])</li><li>Um botão com a respectiva legenda:<ul><li>*Atualizar*.</li></ul></li></ul> |
 | **F3.** O usuário altera os dados do campo *Nome*, *Data de Nascimento*, *E-mail*, *Senha*, *Estado*, *Cidade*, *Sexo* e aciona o botão **Atualizar**. | |
 | | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Grava as informações no banco de dados; ([E09][e09])</li><li>Emite a mensagem: "Perfil alterado com sucesso!";</li></ul></li></ul> Em seguida finaliza este caso de uso |
 
 ### Fluxo Alternativo
 
-Este caso de uso não contém nenhum fluxo alternativo.
+#### A01 - Cancelar
+
+O fluxo alternativo inicia quando o usuário clica no botão *Cancelar*. O sistema, recebendo essa ação, retorna para o caso de uso [Gerenciar Usuário](UC-Gerenciar-Usuario).
+
+#### A02 - Alterar Senha
+
+O fluxo alternativo inicia quando o usuário clica no botão *Alterar Senha*. O sistema, recebendo essa ação, exibe uma janela para redefinição de senha, após alteração é retornado para o caso de uso [Atualizar Perfil](UC-Atualizar-Perfil).
 
 ### Fluxo de exceção
 
@@ -68,11 +74,11 @@ O sistema destaca o campo *Permissão*, apresenta a mensagem: "O campo *Permiss�
 
 #### E09 - Falha ao gravar
 
-O sistema apresenta a mensagem: "Falha ao alterar os dados do jogador!".
+O sistema apresenta a mensagem: "Falha ao alterar os dados do usuário!".
 
 ## Pós-Condição
 
-A conclusão deste caso de uso permite ao usuário alterar os dados do perfil do jogador.
+A conclusão deste caso de uso permite ao usuário alterar os dados do perfil do usuário.
 
 ## Regras do Negócio
 
@@ -85,12 +91,12 @@ A conclusão deste caso de uso permite ao usuário alterar os dados do perfil do
 1. O campo *Sexo* aceita letras e está limitado a 15 caracteres;
 1. O campo *Estado* e *Cidade* do país Brasil deve ser populada exatamente com os dados registrados na tabela de estados/cidades do IBGE.
 
-[e01]: UC-Jogador-Alterar#e01---nome-em-branco
-[e02]: UC-Jogador-Alterar#e02---data-de-nascimento-em-branco
-[e03]: UC-Jogador-Alterar#e03---e-mail-em-branco
-[e04]: UC-Jogador-Alterar#e04---senha-em-branco
-[e05]: UC-Jogador-Alterar#e05---estado-em-branco
-[e06]: UC-Jogador-Alterar#e06---cidade-em-branco
-[e07]: UC-Jogador-Alterar#e07---sexo-em-branco
-[e08]: UC-Jogador-Alterar#e08---permissão-em-branco
-[e09]: UC-Jogador-Alterar#e09---falha-ao-gravar
+[e01]: UC-Atualizar-Perfil#e01---nome-em-branco
+[e02]: UC-Atualizar-Perfil#e02---data-de-nascimento-em-branco
+[e03]: UC-Atualizar-Perfil#e03---e-mail-em-branco
+[e04]: UC-Atualizar-Perfil#e04---senha-em-branco
+[e05]: UC-Atualizar-Perfil#e05---estado-em-branco
+[e06]: UC-Atualizar-Perfil#e06---cidade-em-branco
+[e07]: UC-Atualizar-Perfil#e07---sexo-em-branco
+[e08]: UC-Atualizar-Perfil#e08---permissão-em-branco
+[e09]: UC-Atualizar-Perfil#e09---falha-ao-gravar
