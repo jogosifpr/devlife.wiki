@@ -30,7 +30,7 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 
 #### A01 - Matricular usuário
 
-O fluxo alternativo inicia quando o usuário aciona o botão *Cadastrar Turma*. O sistema, recebendo essa ação, executa o caso de uso [Cadastrar Turma](UC-Turma-Cadastrar).
+O fluxo alternativo inicia quando o usuário aciona o botão *Cadastrar Turma*. O sistema, recebendo essa ação, executa o caso de uso [Matricular Turma](UC-Turma-Matricular).
 
 #### A02 - Editar turma
 
