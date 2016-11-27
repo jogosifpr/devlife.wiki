@@ -50,7 +50,7 @@ Esse fluxo alternativo descreve os passos para simular a recuperação de senha.
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | **F1.** O fluxo alternativo inicia após o usuário executar o caso de uso [Login](UC-Login) e acionar o botão **Recuperar Senha**. | |
-| | **F2.** O sistema, recebendo essa ação, apresenta a ficha de recuperação de senha com os seguintes componentes: <ul><li>Um campo no formato texto, com a legenda *E-mail*;</li><li>Dois botões com as respectivas legendas:<ul><li>*Enviar*;</li><li>*Cancelar*. ([A01][a01])</li></ul></li></ul> |
+| | **F2.** O sistema, recebendo essa ação, apresenta a ficha de recuperação de senha com os seguintes componentes: <ul><li>Um campo no formato texto, com a legenda *E-mail*;</li><li>Dois botões com as respectivas legendas:<ul><li>*Enviar*;</li><li>*Cancelar*. ([A02][a02])</li></ul></li></ul> |
 | **F3.** O usuário preenche com seu e-mail de cadastro do sistema e aciona o botão **Enviar**. | |
 | | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Busca na base de dados o e-mail informado;</li><li>Gera uma nova senha aleatória;</li><li>Realiza o envio da senha para o e-mail informado.</li><li>Retorna ao caso de uso [Login](UC-Login).</li></ul>  |
 
