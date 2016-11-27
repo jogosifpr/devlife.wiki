@@ -26,7 +26,7 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 | **F1.** O caso de uso inicia quando o usuário aciona o botão **Jogar** no menu de acesso do sistema. | |
 | | **F2.** O sistema, recebendo essa ação, apresenta a tela do jogo contendo: ([E01][e01])<ul><li>Tela do jogo; </li><li>Um botão para maximizar a tela do jogo; ([A01][a01])</li></ul> |
 | **F3.** O usuário começa a jogar. | |
-| | **F4.** O sistema, recebendo essa ação, executa processo de extração de dados do jogador, sendo eles: <ul><li>Desempenho, sendo eles:<ul><li>Nível social do jogador;</li><li>Quantidade de despesas pendentes;</li><li>Valor do dinheiro obtido no dia;</li><li>Percentual de progresso nos projetos.</li></ul></li><li>Comportamento, sendo eles:<ul><li>Quantidade de cliques, categorizados por:<ul><li>Geral;</li><li>E-mail;</li><li>Projeto;</li><li>Trabalho;</li><li>Navegador;</li><li>Computador.</li></ul></li><li>Tempo de ação, em relação:<ul><li>Passagem dos dias para o jogador;</li><li>Tempo final de jogo.</li></ul></ul></li></li><li>Influência na Sociedade, sendo os projetos que foram aceitos e recusados nas seguintes áreas:<ul><li>Saúde;</li><li>Educação;</li><li>Tecnologia;</li><li>Criminalidade;</li><li>Meio Ambiente;</li><li>Desigualdade Social.</li></ul></li><li>Conclusão do Jogo, sendo a finalidade do jogador:<ul><li>Concluído;</li><li>Falência;</li><li>Divorciado.</li></ul></li></ul> O caso de uso encerra a partir do momento que o jogador terminar o jogo. |
+| | **F4.** O sistema, recebendo essa ação, executa processo de extração de dados do usuário, sendo eles: <ul><li>Desempenho:<ul><li>Nível de socialização do usuário;</li><li>Quantidade de despesas pendentes;</li><li>Valor do dinheiro obtido no dia;</li><li>Percentual de progresso nos projetos.</li></ul></li><li>Comportamento:<ul><li>Quantidade de cliques, categorizados por:<ul><li>Geral;</li><li>E-mail;</li><li>Projeto;</li><li>Trabalho;</li><li>Navegador;</li><li>Computador.</li></ul></li><li>Tempo de ação, em relação:<ul><li>Passagem dos dias para o jogador;</li><li>Tempo final de jogo.</li></ul></ul></li></li><li>Influência na Sociedade, sendo os projetos que foram aceitos e recusados nas seguintes áreas:<ul><li>Saúde;</li><li>Educação;</li><li>Tecnologia;</li><li>Criminalidade;</li><li>Meio Ambiente;</li><li>Desigualdade Social.</li></ul></li><li>Conclusão do Jogo, sendo o motivo do fim do jogo:<ul><li>Concluído;</li><li>Financiero;</li><li>Social.</li></ul></li></ul> O caso de uso encerra a partir do momento que o jogador terminar o jogo. |
 
 ### Fluxo Alternativo
 
@@ -42,11 +42,11 @@ O sistema, ao identificar a falha no carregamento do jogo, bloqueia a tela do jo
 
 ## Pós-Condição
 
-A conclusão deste caso de uso permite ao usuário iniciar jogo (gameplay) do Dev Life e disponibiliza suas informações para os casos de uso [Exibir Desempenho](UC-Exibir-Desempenho), [Exibir Comportamento](UC-Exibir-Comportamento), [Exibir Influência na Sociedade](UC-Exibir-Influência-na-Sociedade), [Exibir Conclusão do Jogo](UC-Exibir-Conclusão-do-Jogo) e [Exibir Comparação de Turmas](UC-Exibir-Comparação-de-Turmas).
+A conclusão deste caso de uso permite ao usuário iniciar jogo (gameplay) do Dev Life e disponibiliza suas informações para os casos de uso [Exibir Desempenho](UC-Exibir-Desempenho), [Exibir Comportamento](UC-Exibir-Comportamento), [Exibir Influência na Sociedade](UC-Exibir-Influência-na-Sociedade), [Exibir Conclusão do Jogo](UC-Exibir-Conclusão-do-Jogo).
 
 ## Regras do Negócio
 
-1. O sistema deve controle o acesso dos jogadores para jogar.
+1. O sistema deve controle o acesso dos usuários para jogar.
 
 [a01]: UC-Jogar#a01---maximizar
 
