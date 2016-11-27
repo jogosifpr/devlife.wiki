@@ -55,19 +55,27 @@ Esse fluxo alternativo descreve os passos para simular uma tela de desmatricular
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | **F1.** O fluxo alternativo inicia após o usuário executar o caso de uso [Coordenar Turma](UC-Gerenciar-Turma#a05---coordenar-turma) e acionar o botão Desmatricular. | |
-| | **F2.** O sistema, recebendo essa ação, apresenta a ficha de desmatricula da turma com os seguintes componentes: <ul><li>Um campo no formato oculto para *Identificação do usuário* preenchido com seu código;</li><li>Uma mensagem para confirmar a desmatricula;</li><li>Dois botões com as respectivas legendas:<ul><li>*Confirmar*;</li><li>*Cancelar*. ([A01][a01])</li></ul></li></ul> |
+| | **F2.** O sistema, recebendo essa ação, apresenta a ficha de desmatricula da turma com os seguintes componentes: <ul><li>Um campo no formato oculto para *Identificação do usuário* preenchido com seu código;</li><li>Uma mensagem para confirmar a desmatricula;</li><li>Dois botões com as respectivas legendas:<ul><li>*Confirmar*;</li><li>*Cancelar*. ([A08][a08])</li></ul></li></ul> |
 | **F3.** O usuário aciona o botão **Confirmar**. | |
-| | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Remove o relacionamento do usuário de acordo com código da turma; ([E03][e03])</li><li>Emite a mensagem: "Desmatricula realizada com sucesso!";</li><li>Atualiza os registros da tabela de usuários na turma;</li><li>Retorna ao caso de uso [Coordenar Turma](UC-Turma-Coordenar).</li></ul>  |
+| | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Remove o relacionamento do usuário de acordo com código da turma; ([E02][e02])</li><li>Emite a mensagem: "Desmatricula realizada com sucesso!";</li><li>Atualiza os registros da tabela de usuários na turma;</li><li>Retorna ao caso de uso [Coordenar Turma](UC-Turma-Coordenar).</li></ul>  |
 
 #### A07 - Estatística do usuário
 
-O fluxo alternativo inicia quando o usuário aciona o botão *Matricular* em um dos registros da listagem de turmas. O sistema, recebendo essa ação, executa o caso de uso [Matricular Turma](UC-Turma-Matricular).
+O fluxo alternativo inicia quando o usuário aciona o botão *Estatística* em um dos registros da listagem de usuários. O sistema, recebendo essa ação, executa o demostra os gráficos representados nos casos de usos [Exibir Desempenho](UC-Exibir-Desempenho), [Exibir Comportamento](UC-Exibir-Comportamento), [Exibir Influência na Sociedade](UC-Exibir-Influencia-Sociedade).
+
+#### A08 - Cancelar
+
+O fluxo alternativo inicia quando o usuário clica no botão *Cancelar*. O sistema, recebendo essa ação, retorna para o caso de uso [Coordenar Turma](UC-Turma-Coordenar).
 
 ### Fluxo de exceção
 
 #### E01 - Sem resultados
 
 O sistema, ao identificar a inexistência de dados, atualiza a tabela com a informação: _Nenhum registro encontrado_, e retorna para o fluxo alternativo.
+
+#### E02 - Falha ao desmatricular
+
+O sistema apresenta a mensagem: "Falha ao realizar desmatricula na turma!".
 
 ## Pós-Condição
 
@@ -84,5 +92,7 @@ A conclusão deste caso de uso permite ao usuário realizar o coordenação de u
 [a05]: UC-Gerenciar-Coordenar#a05---detalhar-usuário
 [a06]: UC-Gerenciar-Coordenar#a06---desmatricular-usuário
 [a07]: UC-Gerenciar-Coordenar#a07---estatística-do-usuário
+[a08]: UC-Gerenciar-Coordenar#a08---cancelar
 
 [e01]: UC-Gerenciar-Coordenar#e01---sem-resultados
+[e02]: UC-Gerenciar-Coordenar#e02---falha-ao-desmatricular
