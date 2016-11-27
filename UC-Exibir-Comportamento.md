@@ -30,7 +30,7 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 
 #### A01 - Legenda
 
-O fluxo alternativo inicia quando o usuário seleciona o ponto do gráfico. O sistema, recebendo essa ação, apresenta a caixa de legenda contendo informação do desempenho para que o usuário possa analisá-lo.
+O fluxo alternativo inicia quando o usuário seleciona o ponto do gráfico. O sistema, recebendo essa ação, apresenta a caixa de legenda contendo informação do comportamento para que o usuário possa analisá-lo.
 
 #### A02 - Download
 
