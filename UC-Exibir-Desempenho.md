@@ -51,5 +51,6 @@ A conclusão deste caso de uso permite ao usuário realizar a visualização da 
 1. O sistema deve controlar os dados da estatística de acordo com usuário autenticado.
 
 [a01]: UC-Exibir-Desempenho#a01---legenda
+[a02]: UC-Exibir-Desempenho#a02---download
 
 [e01]: UC-Exibir-Desempenho#e01---sem-resultados
