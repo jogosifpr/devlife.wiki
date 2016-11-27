@@ -36,9 +36,9 @@ O fluxo alternativo inicia quando o usuário aciona o botão *Cadastrar Turma*. 
 
 O fluxo alternativo inicia quando o usuário aciona o botão *Editar* em um dos registros da listagem de turmas. O sistema, recebendo essa ação, executa o caso de uso [Editar Turma](UC-Turma-Editar).
 
-#### A03 - Gráficos da turma
+#### A03 - Estatística da turma
 
-O fluxo alternativo inicia quando o usuário aciona o botão *Excluir* em um dos registros da listagem de turmas. O sistema, recebendo essa ação, executa o caso de uso [Excluir Turma](UC-Turma-Excluir).
+O fluxo alternativo inicia quando o usuário aciona o botão *Estatística da turma*. O sistema, recebendo essa ação, demostra os gráficos representados nos casos de usos [Exibir Desempenho](UC-Exibir-Desempenho), [Exibir Comportamento](UC-Exibir-Comportamento), [Exibir Influência na Sociedade](UC-Exibir-Influencia-Sociedade), [Exibir Conclusão do Jogo](UC-Exibir-Conclusao-Jogo) relacionados a todos os usuários matriculados na turma, além de permitir relacionar outras turmas na estatística da turma.
 
 #### A04 - Voltar
 
@@ -61,7 +61,7 @@ Esse fluxo alternativo descreve os passos para simular uma tela de desmatricular
 
 #### A07 - Estatística do usuário
 
-O fluxo alternativo inicia quando o usuário aciona o botão *Estatística* em um dos registros da listagem de usuários. O sistema, recebendo essa ação, executa o demostra os gráficos representados nos casos de usos [Exibir Desempenho](UC-Exibir-Desempenho), [Exibir Comportamento](UC-Exibir-Comportamento), [Exibir Influência na Sociedade](UC-Exibir-Influencia-Sociedade).
+O fluxo alternativo inicia quando o usuário aciona o botão *Estatística* em um dos registros da listagem de usuários. O sistema, recebendo essa ação, demostra os gráficos representados nos casos de usos [Exibir Desempenho](UC-Exibir-Desempenho), [Exibir Comportamento](UC-Exibir-Comportamento) e [Exibir Influência na Sociedade](UC-Exibir-Influencia-Sociedade), conforme o registro do usuário selecionado.
 
 #### A08 - Cancelar
 
