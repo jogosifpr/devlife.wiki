@@ -24,7 +24,7 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | **F1.** O caso de uso inicia quando o usuário aciona o botão **Estatística** no menu de acesso do sistema. | |
-| | **F2.** O sistema, recebendo essa ação, desloca a barra do menu, contendo a listagem das estatísticas com as respectivas legendas: ([E01][e01])<ul><li>Desempenho; ([A01][a01])</li><li>Comportamento; ([A02][a02])</li><li>Influência na Sociedade; ([A03][a03])</li><li>Conclusão do Jogo; ([A04][a04])</li><li>Identidade de Usuários; ([A05][a05])</li><li>Região de Usuários. ([A05][a05])</li></ul> Em seguida finaliza este caso de uso. |
+| | **F2.** O sistema, recebendo essa ação, desloca a barra do menu, contendo a listagem das estatísticas com as respectivas legendas: ([E01][e01])<ul><li>Desempenho; ([A01][a01])</li><li>Comportamento; ([A02][a02])</li><li>Influência na Sociedade; ([A03][a03])</li><li>Conclusão do Jogo; ([A04][a04])</li><li>Identidade de Usuários; ([A05][a05])</li><li>Região de Usuários. ([A06][a06])</li></ul> Em seguida finaliza este caso de uso. |
 
 ### Fluxo Alternativo
 
@@ -44,9 +44,13 @@ O fluxo alternativo inicia quando o usuário aciona a estatística *Influência 
 
 O fluxo alternativo inicia quando o usuário aciona a estatística *Conclusão do Jogo*. O sistema, recebendo essa ação, executa o caso de uso [Exibir Conclusão do Jogo](UC-Exibir-Conclusão-do-Jogo).
 
-#### A05 - Exibir Comparação de Turmas
+#### A05 - Exibir Identidade de Usuários
 
-O fluxo alternativo inicia quando o usuário aciona a estatística *Comparação de Turmas*. O sistema, recebendo essa ação, executa o caso de uso [Exibir Comparação de Turmas](UC-Exibir-Comparação-de-Turmas).
+O fluxo alternativo inicia quando o usuário aciona a estatística *Identidade de Usuários*. O sistema, recebendo essa ação, executa o caso de uso [Exibir Identidade de Usuários](UC-Exibir-Identidade-Usuarios).
+
+#### A06 - Exibir Região de Usuários
+
+O fluxo alternativo inicia quando o usuário aciona a estatística *Região de Usuários*. O sistema, recebendo essa ação, executa o caso de uso [Exibir Região de Usuários](UC-Exibir-Regiao-Usuarios).
 
 ### Fluxo de exceção
 
@@ -56,7 +60,7 @@ O sistema, ao identificar a inexistência de estatística, bloqueia a lista de e
 
 ## Pós-Condição
 
-A conclusão deste caso de uso permite ao usuário realizar a visualização das estatísticas disponíveis para análise e disponibiliza suas informações para os casos de uso [Exibir Desempenho](UC-Exibir-Desempenho), [Exibir Comportamento](UC-Exibir-Comportamento), [Exibir Influência na Sociedade](UC-Exibir-Influência-na-Sociedade), [Exibir Conclusão do Jogo](UC-Exibir-Conclusão-do-Jogo) e [Exibir Comparação de Turmas](UC-Exibir-Comparação-de-Turmas).
+A conclusão deste caso de uso permite ao usuário realizar a visualização das estatísticas disponíveis para análise e disponibiliza suas informações para os casos de uso [Exibir Desempenho](UC-Exibir-Desempenho), [Exibir Comportamento](UC-Exibir-Comportamento), [Exibir Influência na Sociedade](UC-Exibir-Influência-na-Sociedade), [Exibir Conclusão do Jogo](UC-Exibir-Conclusão-do-Jogo), [Exibir Identidade de Usuários](UC-Exibir-Identidade-Usuarios) e [Exibir Região de Usuários](UC-Exibir-Regiao-Usuarios).
 
 ## Regras do Negócio
 
@@ -66,6 +70,7 @@ A conclusão deste caso de uso permite ao usuário realizar a visualização das
 [a02]: UC-Visualizar-Estatistica#a02---exibir-comportamento
 [a03]: UC-Visualizar-Estatistica#a03---exibir-influência-na-sociedade
 [a04]: UC-Visualizar-Estatistica#a04---exibir-conclusão-do-jogo
-[a05]: UC-Visualizar-Estatistica#a05---exibir-comparação-de-turmas
+[a05]: UC-Visualizar-Estatistica#a05---exibir-identidade-de-usuários
+[a06]: UC-Visualizar-Estatistica#a06---exibir-região-de-usuários
 
 [e01]: UC-Visualizar-Estatistica#e01---sem-resultados
