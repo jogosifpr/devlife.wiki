@@ -31,7 +31,7 @@ O fluxo alternativo inicia quando o usuário aciona o *Gênero*. O sistema, rece
 
 #### A02 - Legenda
 
-O fluxo alternativo inicia quando o usuário seleciona o ponto do gráfico. O sistema, recebendo essa ação, apresenta a caixa de legenda contendo informação do comportamento para que o usuário possa analisá-lo.
+O fluxo alternativo inicia quando o usuário seleciona o ponto do gráfico. O sistema, recebendo essa ação, apresenta a caixa de legenda contendo informação da identidade para que o usuário possa analisá-lo.
 
 #### A03 - Download
 
