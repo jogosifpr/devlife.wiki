@@ -42,15 +42,22 @@ O fluxo alternativo inicia quando o usuário aciona o botão *Excluir* em um dos
 
 #### A04 - Voltar
 
-O fluxo alternativo inicia quando o usuário aciona o botão *Bloquear* em um dos registros da listagem de turmas. O sistema, recebendo essa ação, executa o caso de uso [Bloquear Turma](UC-Turma-Bloquear).
+O fluxo alternativo inicia quando o usuário aciona o botão *Voltar*. O sistema, recebendo essa ação, executa o caso de uso [Gerenciar Turma](UC-Turma-Gerenciar).
 
 #### A05 - Detalhar usuário
 
-O fluxo alternativo inicia quando o usuário aciona o botão *Matricular* em um dos registros da listagem de turmas. O sistema, recebendo essa ação, executa o caso de uso [Coordenar Turma](UC-Turma-Coordenar).
+O fluxo alternativo inicia quando o usuário aciona o botão *Detalhar* em um dos registros da listagem de usuários. O sistema, recebendo essa ação, executa o caso de uso [Detalhar Usuário](UC-Turma-Usuário).
 
-#### A06 - Desmatricular usuário
+#### A01 - Desmatricular usuário
 
-O fluxo alternativo inicia quando o usuário aciona o botão *Matricular* em um dos registros da listagem de turmas. O sistema, recebendo essa ação, executa o caso de uso [Matricular Turma](UC-Turma-Matricular).
+Esse fluxo alternativo descreve os passos para simular uma tela de desmatricular. Em seguida finaliza este fluxo alternativo.
+
+| **[ator]**        | **[sistema]**       |
+| :---------------- |:------------------- |
+| **F1.** O fluxo alternativo inicia após o usuário executar o caso de uso [Coordenar Turma](UC-Gerenciar-Turma#a05---coordenar-turma) e acionar o botão Desmatricular. | |
+| | **F2.** O sistema, recebendo essa ação, apresenta a ficha de desmatricula da turma com os seguintes componentes: <ul><li>Um campo no formato oculto para *Identificação do usuário* preenchido com seu código;</li><li>Uma mensagem para confirmar a desmatricula;</li><li>Dois botões com as respectivas legendas:<ul><li>*Confirmar*;</li><li>*Cancelar*. ([A01][a01])</li></ul></li></ul> |
+| **F3.** O usuário aciona o botão **Confirmar**. | |
+| | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Remove o relacionamento do usuário de acordo com código da turma; ([E03][e03])</li><li>Emite a mensagem: "Desmatricula realizada com sucesso!";</li><li>Atualiza os registros da tabela de usuários na turma;</li><li>Retorna ao caso de uso [Coordenar Turma](UC-Turma-Coordenar).</li></ul>  |
 
 #### A07 - Estatística do usuário
 
