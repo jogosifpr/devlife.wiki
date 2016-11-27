@@ -55,7 +55,7 @@ O sistema apresenta a mensagem: "Falha ao desbloquear a turma!".
 
 ## Pós-Condição
 
-A conclusão deste caso de uso permite ao usuário bloquear e desbloquear uma turma para o gerencimento do sistema.
+A conclusão deste caso de uso permite bloquear e desbloquear uma turma para o gerencimento do sistema.
 
 ## Regras do Negócio
 
