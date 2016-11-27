@@ -38,7 +38,7 @@ O fluxo alternativo inicia quando o usuário aciona a estatística *Comportament
 
 #### A03 - Exibir Influência na Sociedade
 
-O fluxo alternativo inicia quando o usuário aciona a estatística *Influência na Sociedade*. O sistema, recebendo essa ação, executa o caso de uso [Exibir Influência na Sociedade](UC-Exibir-Influência-Sociedade).
+O fluxo alternativo inicia quando o usuário aciona a estatística *Influência na Sociedade*. O sistema, recebendo essa ação, executa o caso de uso [Exibir Influência na Sociedade](UC-Exibir-Influencia-Sociedade).
 
 #### A04 - Exibir Conclusão do Jogo
 
