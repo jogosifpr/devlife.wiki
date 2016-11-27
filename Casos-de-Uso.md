@@ -19,7 +19,7 @@
 
 # Diagrama de Caso de Uso Geral - Galactus
 
-## Jogador
+## Usuário
 ![galactus.jogador](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-Player.png)
 
 ## Sistema
