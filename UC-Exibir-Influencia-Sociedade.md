@@ -48,7 +48,7 @@ O fluxo alternativo inicia quando o usuário seleciona a opção para download d
 
 #### E01 - Sem resultados
 
-O sistema, ao identificar a inexistência de dados, apresenta a mensagem: "Não é possível exibir os dados da estatística!", e retorna para o caso de uso [Exibir Influencia na Sociedade](UC-Exibir-Influencia-na-Sociedade).
+O sistema, ao identificar a inexistência de dados, apresenta a mensagem: "Não é possível exibir os dados da estatística!", e retorna para o caso de uso [Exibir Influencia na Sociedade](UC-Exibir-Influencia-Sociedade).
 
 ## Pós-Condição
 
