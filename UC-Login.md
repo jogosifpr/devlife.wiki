@@ -9,7 +9,7 @@ Este caso de uso tem a finalidade de realizar login de autenticação no sistema
 
 ## Atores Relacionados
 
-1. Jogador: ator responsável por executar o caso de uso;
+1. Usuário: ator responsável por executar o caso de uso;
 
 ## Pré-condição
 
@@ -30,14 +30,14 @@ Para acessar esse caso de uso o usuário deve acessar a página do sistema.
 
 #### A01 - Criar conta
 
-Esse fluxo alternativo descreve os passos para simular a tela de inscrição do jogador. Em seguida finaliza este caso de uso.
+Esse fluxo alternativo descreve os passos para simular a tela de inscrição do usuário. Em seguida finaliza este caso de uso.
 
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | **F1.** O caso de uso inicia quando o usuário aciona o fluxo alternativo **Inscrição** no caso de uso [Login](UC-Login). | |
-| | **F2.** O sistema, recebendo essa ação, apresenta a ficha de inscrição do jogador com os seguintes componentes: <ul><li>Um campo no formato texto com a legenda *Nome*; ([E02][e02])</li><li>Um campo no formato data com a legenda *Data de Nascimento*; ([E03][e03])</li><li>Um campo no formato texto com a legenda *E-mail*; ([E04][e04])</li><li>Um campo no formato texto com a legenda *Senha*; ([E05][e05])</li><li>Um campo no formato texto com a legenda *Confirmar Senha*; ([E06][e06])</li><li>Um campo no formato seleção com a legenda *Estado*; ([E07][e07])</li><li>Um campo no formato seleção com a legenda *Cidade*; ([E08][e08])</li><li>Dois campos no formato seleção com a legenda *Sexo*; ([E09][e09])</li><li>Dois botões com as respectivas legendas:<ul><li>*Cadastrar*.</li><li>*Cancelar*. ([A02][a02])</li></ul></li></ul> |
+| | **F2.** O sistema, recebendo essa ação, apresenta a ficha de inscrição do usuário com os seguintes componentes: <ul><li>Um campo no formato texto com a legenda *Nome*; ([E02][e02])</li><li>Um campo no formato data com a legenda *Data de Nascimento*; ([E03][e03])</li><li>Um campo no formato texto com a legenda *E-mail*; ([E04][e04])</li><li>Um campo no formato texto com a legenda *Senha*; ([E05][e05])</li><li>Um campo no formato texto com a legenda *Confirmar Senha*; ([E06][e06])</li><li>Um campo no formato seleção com a legenda *Estado*; ([E07][e07])</li><li>Um campo no formato seleção com a legenda *Cidade*; ([E08][e08])</li><li>Dois campos no formato seleção com a legenda *Sexo*; ([E09][e09])</li><li>Dois botões com as respectivas legendas:<ul><li>*Cadastrar*.</li><li>*Cancelar*. ([A02][a02])</li></ul></li></ul> |
 | **F3.** O usuário preenche o campo *Nome*, *Data de Nascimento*, *E-mail*, *Senha*, *Estado*, *Cidade*, *Sexo* e aciona o botão **Cadastrar**; | |
-| | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Gera o código do jogador;</li><li>Grava as informações no banco de dados; ([E10][e10])</li><li>Emite a mensagem: "Dados gravados com sucesso!";</li><li>Retorna ao caso de uso [Login](UC-Login).</li></ul>|
+| | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Gera o código do usuário;</li><li>Grava as informações no banco de dados; ([E10][e10])</li><li>Emite a mensagem: "Dados gravados com sucesso!";</li><li>Retorna ao caso de uso [Login](UC-Login).</li></ul>|
 
 #### A02 - Cancelar
 
@@ -94,15 +94,15 @@ O sistema destaca o campo *Sexo*, apresenta a mensagem: "O campo *Sexo* não foi
 
 #### E10 - Falha ao gravar
 
-O sistema apresenta a mensagem: "Falha ao gravar os dados do jogador!", e retorna ao caso de uso [Login](UC-Login).
+O sistema apresenta a mensagem: "Falha ao gravar os dados do usuário!", e retorna ao caso de uso [Login](UC-Login).
 
 ## Pós-Condição
 
-A conclusão deste caso de uso permite ao jogador iniciar seu acesso ao sistema e disponibiliza suas informações para os casos de uso [Jogar](UC-Jogar), [Visualizar Estatística](UC-Visualizar-Estatistica), [Gerenciar Turma](UC-Gerenciar-Turma), [Gerenciar Usuário](UC-Gerenciar-Usuário) e [Atualizar Perfil](UC-Atualizar-Perfil).
+A conclusão deste caso de uso permite ao usuário iniciar seu acesso ao sistema e disponibiliza suas informações para os casos de uso [Jogar](UC-Jogar), [Visualizar Estatística](UC-Visualizar-Estatistica), [Gerenciar Turma](UC-Gerenciar-Turma), [Gerenciar Usuário](UC-Gerenciar-Usuário) e [Atualizar Perfil](UC-Atualizar-Perfil).
 
 ## Regras do Negócio
 
-1. O sistema deve controle o acesso dos jogadores para visualização, criação, exclusão e alteração.
+1. O sistema deve controle o acesso dos usuáririos para visualização, criação, exclusão e alteração.
 1. O campo *Nome* aceita somente letras (exceto apóstrofe, hífen e *underline*), maiúsculas ou minúsculas, e está limitado a 255 caracteres;
 1. O campo *Data de Nascimento* é no formato dd/mm/YYYY;
 1. O campo *E-mail* aceita números, letras, maiúsculas ou minúsculas, e está limitado a 255 caracteres;
