@@ -32,7 +32,7 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 
 O fluxo alternativo inicia quando o usuário seleciona a barra do gráfico. O sistema, recebendo essa ação, apresenta a caixa de legenda contendo informação do desempenho para que o usuário possa analisá-lo.
 
-#### A01 - Download
+#### A02 - Download
 
 O fluxo alternativo inicia quando o usuário seleciona a opção para download do gráfico. O sistema, recebendo essa ação, realiza o processo de exportação do gráfico para o computador do usuário, em seguida, finaliza o fluxo alternativo.
 
