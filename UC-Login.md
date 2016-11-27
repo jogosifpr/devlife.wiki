@@ -22,9 +22,9 @@ Para acessar esse caso de uso o usuário deve acessar a página do sistema.
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | **F1.** O caso de uso inicia quando o usuário acessa a pagina do sistema pela primeira vez. | |
-| | **F2.** O sistema, recebendo essa ação, apresenta a tela de login contendo:<ul><li>Um campo no formato texto, com a legenda E-mail; </li><li>Um campo no formato texto, com a legenda Senha;</li><li>Dois botões com a seguinte leegenda:<ul><li>Entrar; ([E01][e01])</li><li>Inscrição. ([A01][a01])</li></ul></li></ul> |
-| **F3.** O usuário preenche o campo e-mail e senha, em seguida, aciona o botão *LOGAR*. | |
-| | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Verifica se o e-mail e senha existe no banco de dados;</li><li>Verifica o status do usuário;</li><li>Verifica o tipo de acesso ao sistema;</li><li>Libera acesso para tela inicial do usuário autenticado.</li></ul> Em seguida finaliza este caso de uso. |
+| | **F2.** O sistema, recebendo essa ação, apresenta a tela de login contendo:<ul><li>Um campo no formato texto, com a legenda E-mail; </li><li>Um campo no formato texto, com a legenda Senha;</li><li>Dois botões com a seguinte legenda:<ul><li>Entrar; ([E01][e01])</li><li>Criar conta. ([A01][a01])</li><li>Recuperar Senha. ([A03][a03])</li></ul></li></ul> |
+| **F3.** O usuário preenche o campo e-mail e senha, em seguida, aciona o botão **Entrar**. | |
+| | **F4.** O sistema, recebendo essa ação, executa os seguintes passos:<ul><li>Verifica se o e-mail e senha existe na base de dados;</li><li>Verifica o status do usuário;</li><li>Verifica o tipo de acesso ao sistema;</li><li>Libera acesso para tela inicial do usuário autenticado.</li></ul> Em seguida finaliza este caso de uso. |
 
 ### Fluxo Alternativo
 
@@ -113,6 +113,7 @@ A conclusão deste caso de uso permite ao jogador iniciar seu acesso ao sistema 
 1. O campo *Sexo* aceita letras e está limitado a 15 caracteres;
 1. O campo *Estado* e *Cidade* do país Brasil deve ser populada exatamente com os dados registrados na tabela de estados/cidades do IBGE;
 1. A permissão padrão no cadastro pelo login será **Aluno**.
+1. A recuperação de senha será aceita somente para os e-mails cadastrado no sistema.
 
 [a01]: UC-Login#a01---criar-conta
 [a02]: UC-Login#a02---cancelar
