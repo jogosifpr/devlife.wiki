@@ -38,11 +38,11 @@ O fluxo alternativo inicia quando o usuário aciona a estatística *Comportament
 
 #### A03 - Exibir Influência na Sociedade
 
-O fluxo alternativo inicia quando o usuário aciona a estatística *Influência na Sociedade*. O sistema, recebendo essa ação, executa o caso de uso [Exibir Influência na Sociedade](UC-Exibir-Influência-na-Sociedade).
+O fluxo alternativo inicia quando o usuário aciona a estatística *Influência na Sociedade*. O sistema, recebendo essa ação, executa o caso de uso [Exibir Influência na Sociedade](UC-Exibir-Influência-Sociedade).
 
 #### A04 - Exibir Conclusão do Jogo
 
-O fluxo alternativo inicia quando o usuário aciona a estatística *Conclusão do Jogo*. O sistema, recebendo essa ação, executa o caso de uso [Exibir Conclusão do Jogo](UC-Exibir-Conclusão-do-Jogo).
+O fluxo alternativo inicia quando o usuário aciona a estatística *Conclusão do Jogo*. O sistema, recebendo essa ação, executa o caso de uso [Exibir Conclusão do Jogo](UC-Exibir-Conclusão-Jogo).
 
 #### A05 - Exibir Identidade de Usuários
 
@@ -60,7 +60,7 @@ O sistema, ao identificar a inexistência de estatística, bloqueia a lista de e
 
 ## Pós-Condição
 
-A conclusão deste caso de uso permite ao usuário realizar a visualização das estatísticas disponíveis para análise e disponibiliza suas informações para os casos de uso [Exibir Desempenho](UC-Exibir-Desempenho), [Exibir Comportamento](UC-Exibir-Comportamento), [Exibir Influência na Sociedade](UC-Exibir-Influência-na-Sociedade), [Exibir Conclusão do Jogo](UC-Exibir-Conclusão-do-Jogo), [Exibir Identidade de Usuários](UC-Exibir-Identidade-Usuarios) e [Exibir Região de Usuários](UC-Exibir-Regiao-Usuarios).
+A conclusão deste caso de uso permite ao usuário realizar a visualização das estatísticas disponíveis para análise e disponibiliza suas informações para os casos de uso [Exibir Desempenho](UC-Exibir-Desempenho), [Exibir Comportamento](UC-Exibir-Comportamento), [Exibir Influência na Sociedade](UC-Exibir-Influência-Sociedade), [Exibir Conclusão do Jogo](UC-Exibir-Conclusão-Jogo), [Exibir Identidade de Usuários](UC-Exibir-Identidade-Usuarios) e [Exibir Região de Usuários](UC-Exibir-Regiao-Usuarios).
 
 ## Regras do Negócio
 
