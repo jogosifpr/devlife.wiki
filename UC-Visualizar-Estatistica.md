@@ -2,7 +2,7 @@
 - - - - 
 ## Descrição
 
-Este caso de uso tem a finalidade de listar as estatísticas com base no cadastro do sistema, e que serão utilizados na análise dos jogadores.
+Este caso de uso tem a finalidade de listar as estatísticas com base no cadastro do sistema, e que serão utilizados na análise dos usuários.
 
 ## Diagrama do Caso de Uso (UML)
 ![galactus.visualizar.estatistica](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-Details-Visualizar-Estatistica.png)
@@ -24,7 +24,7 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 | **[ator]**        | **[sistema]**       |
 | :---------------- |:------------------- |
 | **F1.** O caso de uso inicia quando o usuário aciona o botão **Estatística** no menu de acesso do sistema. | |
-| | **F2.** O sistema, recebendo essa ação, desloca a barra do menu, contendo a listagem das estatísticas com as respectivas legendas: ([E01][e01])<ul><li>Desempenho; ([A01][a01])</li><li>Comportamento; ([A02][a02])</li><li>Influência na Sociedade; ([A03][a03])</li><li>Conclusão do Jogo; ([A04][a04])</li><li>Comparação de Turmas. ([A05][a05])</li></ul> Em seguida finaliza este caso de uso. |
+| | **F2.** O sistema, recebendo essa ação, desloca a barra do menu, contendo a listagem das estatísticas com as respectivas legendas: ([E01][e01])<ul><li>Desempenho; ([A01][a01])</li><li>Comportamento; ([A02][a02])</li><li>Influência na Sociedade; ([A03][a03])</li><li>Conclusão do Jogo; ([A04][a04])</li><li>Identidade de Usuários; ([A05][a05])</li><li>Região de Usuários. ([A05][a05])</li></ul> Em seguida finaliza este caso de uso. |
 
 ### Fluxo Alternativo
 
