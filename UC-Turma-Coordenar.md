@@ -1,0 +1,81 @@
+# Caso de uso - Coordenar turma
+- - - - 
+## Descrição
+
+Este caso de uso tem a finalidade de coordenar uma turma com base no cadastro do sistema, e que serão utilizados no gerenciamento da turma.
+
+## Diagrama do Caso de Uso (UML)
+
+## Atores Relacionados
+
+1. Administrador: ator responsável por executar o caso de uso;
+1. Professor: ator secundário por executar o caso de uso.
+
+## Pré-condição
+
+Para acessar esse caso de uso o usuário do sistema deve estar autenticado e identificado no sistema, e ter acesso de gerenciamento.
+
+## Fluxo de Eventos
+
+### Fluxo Básico
+
+| **[ator]**        | **[sistema]**       |
+| :---------------- |:------------------- |
+| **F1.** O caso de uso inicia quando o usuário aciona o fluxo alternativo [Coordenar turma](UC-Gerenciar-Turma#a05---coordenar-turma) no caso de uso [Gerenciar Turma](UC-Gerenciar-Turma). | |
+| | **F2.** O sistema, recebendo essa ação, apresenta a tela de listagem de usuários na turma com os seguintes componentes: <ul><li>Um botão com a legenda _Matricular usuário_; ([A01][a01])</li><li>Um botão com a legenda _Editar turma_; ([A02][a02])</li><li>Um botão com a legenda _Estatística da turma_; ([A03][a03])</li><li>Um botão com a legenda _Voltar_; ([A04][a04])</li><li>Um campo no formato texto com a legenda *Informar dados do usuário*;</li><li>Um botão com a legenda *Buscar*;</li><li>Uma tabela com as seguintes colunas: <ul><li>Código;</li><li>Nome;</li><li>Bloqueado?;</li><li>Operações.</li></ul></li></ul> |
+| **F3.** O usuário preenche o campo *Informar dados do usuário* com o que deseja e aciona o botão **Buscar**. | |
+| | **F4.** O sistema, recebendo essa ação, atualiza a tabela com a lista de turmas contendo, para cada linha encontrada ([E01][e01]) de acordo com o valor do campo de pesquisa, as seguintes informações: <ul><li>Código;</li><li>Bloqueado?;</li><li>Quatro botões com as respectivas legendas:<ul><li>_Detalhar_; ([A05][a05])</li><li>_Desmatricular_; ([A06][a06])</li><li>_Estatística_; ([A07][a07])</li></ul></li></ul> Em seguida finaliza este caso de uso. |
+
+### Fluxo Alternativo
+
+#### A01 - Matricular usuário
+
+O fluxo alternativo inicia quando o usuário aciona o botão *Cadastrar Turma*. O sistema, recebendo essa ação, executa o caso de uso [Cadastrar Turma](UC-Turma-Cadastrar).
+
+#### A02 - Editar turma
+
+O fluxo alternativo inicia quando o usuário aciona o botão *Editar* em um dos registros da listagem de turmas. O sistema, recebendo essa ação, executa o caso de uso [Editar Turma](UC-Turma-Editar).
+
+#### A03 - Gráficos da turma
+
+O fluxo alternativo inicia quando o usuário aciona o botão *Excluir* em um dos registros da listagem de turmas. O sistema, recebendo essa ação, executa o caso de uso [Excluir Turma](UC-Turma-Excluir).
+
+#### A04 - Voltar
+
+O fluxo alternativo inicia quando o usuário aciona o botão *Bloquear* em um dos registros da listagem de turmas. O sistema, recebendo essa ação, executa o caso de uso [Bloquear Turma](UC-Turma-Bloquear).
+
+#### A05 - Detalhar usuário
+
+O fluxo alternativo inicia quando o usuário aciona o botão *Matricular* em um dos registros da listagem de turmas. O sistema, recebendo essa ação, executa o caso de uso [Coordenar Turma](UC-Turma-Coordenar).
+
+#### A06 - Desmatricular usuário
+
+O fluxo alternativo inicia quando o usuário aciona o botão *Matricular* em um dos registros da listagem de turmas. O sistema, recebendo essa ação, executa o caso de uso [Matricular Turma](UC-Turma-Matricular).
+
+#### A07 - Estatística do usuário
+
+O fluxo alternativo inicia quando o usuário aciona o botão *Matricular* em um dos registros da listagem de turmas. O sistema, recebendo essa ação, executa o caso de uso [Matricular Turma](UC-Turma-Matricular).
+
+### Fluxo de exceção
+
+#### E01 - Sem resultados
+
+O sistema, ao identificar a inexistência de dados, atualiza a tabela com a informação: _Nenhum registro encontrado_, e retorna para o fluxo alternativo.
+
+## Pós-Condição
+
+A conclusão deste caso de uso permite ao usuário realizar o coordenação de uma turma e disponibiliza suas informações para análise e controle de usuários.
+
+## Regras do Negócio
+
+1. O sistema deve desconsiderar letras maiúsculas ou minúsculas na busca por usuários.
+
+[a01]: UC-Gerenciar-Coordenar#a01---matricular-usuário
+[a02]: UC-Gerenciar-Coordenar#a02---editar-turma
+[a03]: UC-Gerenciar-Coordenar#a03---gráficos-da-turma
+[a04]: UC-Gerenciar-Coordenar#a04---voltar
+[a05]: UC-Gerenciar-Coordenar#a05---detalhar-usuário
+[a06]: UC-Gerenciar-Coordenar#a06---desmatricular-usuário
+[a07]: UC-Gerenciar-Coordenar#a07---estatística-do-usuário
+
+[e01]: UC-Gerenciar-Coordenar#e01---sem-resultados
