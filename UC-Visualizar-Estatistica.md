@@ -64,7 +64,7 @@ A conclusão deste caso de uso permite ao usuário realizar a visualização das
 
 ## Regras do Negócio
 
-1. O sistema deve controle o acesso dos jogadores para visualização das estatísticas.
+1. O sistema deve controle o acesso dos usuários para visualização das estatísticas.
 
 [a01]: UC-Visualizar-Estatistica#a01---exibir-desempenho
 [a02]: UC-Visualizar-Estatistica#a02---exibir-comportamento
