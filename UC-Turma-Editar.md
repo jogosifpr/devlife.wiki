@@ -5,7 +5,7 @@
 Este caso de uso tem a finalidade de editar os dados de uma turma e garantir que seus dados estejam corretos.
 
 ## Diagrama do Caso de Uso (UML)
-![galactus.alterar.turma](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-Details-Alterar-Turma.png)
+![galactus.alterar.turma](https://github.com/jogosifpr/devlife/blob/master/documentation/details/5.2uc_editar_turma.png)
 
 ## Atores Relacionados
 
