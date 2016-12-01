@@ -5,6 +5,7 @@
 Este caso de uso tem a finalidade de bloquear a utilização de uma turma no sistema.
 
 ## Diagrama do Caso de Uso (UML)
+![galactus.turma.bloquear](https://github.com/jogosifpr/devlife/blob/master/documentation/details/5.4uc_bloquear_turma.png)
 
 ## Atores Relacionados
 
