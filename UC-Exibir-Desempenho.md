@@ -5,7 +5,7 @@
 Este caso de uso tem a finalidade de exibir o desempenho do usuário com base no banco de dados do sistema, e que serão utilizados na análise do usuário.
 
 ## Diagrama do Caso de Uso (UML)
-![galactus.exibir.desempenho](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-Details-Exibir-Desempenho.png)
+![galactus.exibir.desempenho](https://github.com/jogosifpr/devlife/blob/master/documentation/details/3.1_uc_exibir_desempenho.png)
 
 ## Atores Relacionados
 
