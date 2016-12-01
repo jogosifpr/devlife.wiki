@@ -5,7 +5,7 @@
 Este caso de uso tem a finalidade de exibir o comportamento do usuário com base no banco de dados do sistema, e que serão utilizados na análise do usuário.
 
 ## Diagrama do Caso de Uso (UML)
-![galactus.exibir.comportamento](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-Details-Exibir-Comportamento.png)
+![galactus.exibir.comportamento](https://github.com/jogosifpr/devlife/blob/master/documentation/details/3.2uc_exibir_comportamento.png)
 
 ## Atores Relacionados
 
