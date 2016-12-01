@@ -6,6 +6,8 @@ Este caso de uso tem a finalidade de exibir a região de usuários com base no b
 
 ## Diagrama do Caso de Uso (UML)
 
+![galactus.exibir.conclusao](https://github.com/jogosifpr/devlife/blob/master/documentation/details/3.6uc_exibir_regiao_usuarios.png)
+
 ## Atores Relacionados
 
 1. Administrador: ator responsável por executar o caso de uso;
