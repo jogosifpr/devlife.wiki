@@ -5,7 +5,7 @@
 Este caso de uso tem a finalidade de realizar a matrícula de uma turma.
 
 ## Diagrama do Caso de Uso (UML)
-![galactus.matricular.turma](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-Details-Matricular-Turma.png)
+![galactus.matricular.turma](https://github.com/jogosifpr/devlife/blob/master/documentation/details/5.6_uc_matricular_turma.png)
 
 ## Atores Relacionados
 
