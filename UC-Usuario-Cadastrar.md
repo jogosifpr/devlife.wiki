@@ -5,7 +5,7 @@
 Este caso de uso tem a finalidade de cadastrar um usuário e garantir que seus dados estejam corretos.
 
 ## Diagrama do Caso de Uso (UML)
-![galactus.criar.jogador](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-Details-Criar-Jogador.png)
+![galactus.criar.jogador](https://github.com/jogosifpr/devlife/blob/master/documentation/details/4.1uc_cadastrar_usuario.png)
 
 ## Atores Relacionados
 
