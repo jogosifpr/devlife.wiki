@@ -5,7 +5,7 @@
 Este caso de uso tem a finalidade de cadastrar uma turma e garantir que seus dados estejam corretos.
 
 ## Diagrama do Caso de Uso (UML)
-![galactus.criar.turma](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-Details-Criar-Turma.png)
+![galactus.criar.turma](https://github.com/jogosifpr/devlife/blob/master/documentation/details/5.1uc_cadastrar_turma.png)
 
 ## Atores Relacionados
 
