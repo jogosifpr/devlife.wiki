@@ -2,30 +2,31 @@
 
 ## Plano de gerenciamento do cronograma
 
-1. O cronograma deve ser construído de forma incremental e de acordo com as atividades externalizadas pela equipe do projeto e outros envolvidos.
-2. Para levantamento dessas informações será utilizada reuniões semanalmente.
-3. Após identificação das atividades, elas devem ser estimadas por cada membro da equipe para executá-las, e em seguida lançada no cronograma do google drive.
+1. O cronograma foi construído de forma incremental e de acordo com as atividades externalizadas pela equipe do projeto. 
+2. Para levantamento dessas informações foram utilizados reuniões semanalmente.
+3. Após identificação das atividades, elas foram estimadas por cada membro da equipe para executá-las, e em seguida lançada no cronograma do google drive.
 4. Por fim, sequenciar, de forma lógica, e definir suas respectivas dependências e vincular os recursos necessários para a execução da atividade.
 
 ## Administração das atividades
 
 ### Apontamento das atividades
 
-Todas as atividades serão disponibilizadas via google drive. Todos os recursos serão alocados nas respectivas atividades dentro do sistema. Elas devem ser executadas conforme a data definida para ela bem como no período definido.
+Todas as atividades foram disponibilizadas via google drive, no qual os recursos foram alocados nas respectivas tarefas dentro do sistema, sendo executadas conforme a data definida no período estimulado.
 
-O apontamento tem como objetivo fornecer informações para o projeto e não vai medir o desempenho profissional de cada um. Contudo é importantíssimo registrar no cronograma o tempo utilizada para executar a atividade.
+O apontamento teve como objetivo fornecer informações para o projeto, e não de medir o desempenho profissional de cada um. Contudo foi importantíssimo registrar no cronograma o tempo utilizada para executar cada atividade. 
 
-Se a atividade foi iniciada esta tem uma duração para ser concluída. Busquem finalizar a atividade iniciada o mais breve possível pois cada atividade impacta, se não for entregue no prazo definido, na entrega das atividade e pode gerar atraso no projeto.
+Se a atividade foi iniciada, esta teve uma duração para ser concluída. Buscando finalizar a atividade iniciada o mais breve possível, pois cada tarefa impacta, se não for entregue no prazo definido.
 
 ### Padrão de apontamento das atividades
 
-Para registrar o percentual das atividades de desenvolvimento, o seguinte padrão deve ser realizado:
+Para registrar o percentual das atividades de desenvolvimento, o seguinte padrão foi realizado:
 
 1. 0% - Indica que a atividade ainda não foi iniciada
 2. 1-99% - Indica que a atividade iniciou
 3. 100% - Indica que a atividade foi finalizada.
 
-O acompanhamento das atividades acontecerão diariamente com uma reunião semanal de 1 hora. Nesta reunião todos os envolvidos apresentarão as atividades que estão executado, especificamente do projeto, e seu respectivo andamento.
+O acompanhamento das atividades aconteceram diariamente com uma reunião semanal de 1 hora. Nesta reunião todos os envolvidos apresentarão as atividades que estão executado, especificamente do projeto, e seu respectivo
+andamento.
 
 ### Diagrama de atividades
 
