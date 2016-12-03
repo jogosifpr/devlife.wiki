@@ -32,7 +32,7 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 
 O fluxo alternativo inicia quando o usuário clica no botão *Cancelar*. O sistema, recebendo essa ação, retorna para o caso de uso [Gerenciar Turma](UC-Gerenciar-Turma).
 
-#### A01 - Desmatricular
+#### A02 - Desmatricular
 
 Esse fluxo alternativo descreve os passos para simular uma tela de desmatricular. Em seguida finaliza este fluxo alternativo.
 
@@ -66,6 +66,7 @@ A conclusão deste caso de uso permite ao usuário realizar matrícula/desmatric
 1. O sistema não deve permitir que o jogador tenha vínculo com mais de uma turma.
 
 [a01]: UC-Turma-Matricular#a01---cancelar
+[a02]: UC-Turma-Matricular#a02---desmatricular
 
 [e01]: UC-Turma-Matricular#e01---falha-ao-matricular
 [e02]: UC-Turma-Matricular#e02---não-é-possível-matricular
