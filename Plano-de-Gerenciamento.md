@@ -47,7 +47,7 @@ Para mais informações, consulte pelo google driver o [cronograma detalhado de 
 1. Game Engine - [Unity](https://unity3d.com/pt);
 1. Gerenciador de ip - [No-IP](http://www.noip.com/pt-BR);
 1. Gerenciador de dependência - [Maven](https://maven.apache.org);
-1. Banco de dados - [PostgreSQL 9.3](https://www.postgresql.org);
+1. Banco de dados - [PostgreSQL](https://www.postgresql.org);
 1. Drive para backup do projeto - [Google Drive](https://drive.google.com);
 1. Ambiente de Desenvolvimento (IDE) - [Eclipse](https://eclipse.org);
 1. Bibliotecas/Plugins de desenvolvimento - [jQuery](https://jquery.com);
