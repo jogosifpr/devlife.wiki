@@ -47,8 +47,44 @@ Os dados que o jogo fornecerá poderão ser usados pelos professores com as segu
 
 ## Considerações Finais
 
-Foz do Iguaçu é uma região muito conhecida pelo turismo, entretanto, aqui é um forte ponto de incentivo ao desenvolvimento tecnológico, com incubadora de empresas na área de tecnologia, sendo uma região com incentivo ao desenvolvimento de softwares. Neste sentido, o desenvolvimento do jogo, com posterior disponibilização tem o intuito de trabalhar o desenvolvimento associado à reflexão, não só com valores tecnológicos, mas no desenvolvimento humano também.
-O jogo encontra-se na plataforma web, em sua versão beta.
+O sistema Galactus foi concebido com base na ideia de se poder utilizar o jogo Dev Life em sala de aula. O jogo Dev Life foi
+originado de reuniões do Grupo de Pesquisa em Desenvolvimento de Jogos Educativos do IFPR, coordenado pela professora Ana
+Paula Wauke, realizadas no início de 2015, ao processo de que no meio do ano foi iniciado o desenvolvimento do jogo em Unity, com a
+proposta de trazer reflexões e insights sobre a qualidade de vida e impactos sociais que a tecnologia, e principalmente, o programador
+enquanto realizador de novas tecnologias, traz para a sociedade.
+Conforme se deu o desenvolvimento do jogo, foi feito um artigo e diversas apresentações em eventos, como SBGames,
+Innovacities, SEPIN, IFTECH e Latinoware, e foi constatado que o projeto tinha grande potencial de cativação do público por sua
+potenciabilidade lúdica, reflexiva e empática, e com a proposta de criação de um sistema web para a matéria Projeto Integrador II, viu-se
+a oportunidade de criar um sistema que expanda o jogo Dev Life e possibilite ao professor poder coordenar debates e atividades com o
+jogo em sala de aula.
+Com base no levantamento das reais necessidades para o sistema auxiliar na didática, o Galactus possui as seguintes
+funcionalidades: o professor pode acessar o sistema para criar e gerenciar turmas, enquanto os alunos ao se cadastrarem no sistema
+podem jogar o jogo, se matricularem na turma que o professor criou e visualizarem suas próprias estatísticas de jogo. O professor com
+sua turma e com os alunos matriculados, pode visualizar individualmente seus desempenhos, pode também ver a média de dados da
+turma e ainda comparar o desenvolvimento de sua turma com outras.
+Para fins de verificação o sistema foi apresentando em sala de aula e percebeu-se que a integração entre o sistema e o jogo
+trazem um diferencial na didática de sala de aula, pois o professor pode acompanhar o progresso de sua turma e com base em alguns
+dados pode se criar discussões sobre a ética das ações da turma, comparar o desempenho dos alunos por sexo masculino e feminino,
+a diferença entre a consciência de decisão conforme necessidades financeiras que foram aparecendo no decorrer dos dias e a
+quantidade de alunos que termino o jogo conforme os finais disponíveis e esses dados criam uma possibilidade maior de um debate que
+se encaixe com a vivência daquela turma, dada que cada turma vai possuir um desempenho diferente, assim os debates também serão.A integração entre o sistema Galactus e o jogo Dev Life teve alguns problemas durante o desenvolvimento devido ao fato do jogo
+não possuir nenhum sistema de armazenamento de dados, assim sendo, a coleta de dados não tinha como ser ligada entre o jogador e
+o usuário do sistema. A fim de contornar esse problema, foi necessário fazer um segundo sistema de login dentro do jogo que fizesse a
+ligação entre o banco de dados e a aplicação web.
+O game desenvolvido possui alguns problemas de usabilidade, o que acaba por resultar em estatísticas que não possuem uma
+confiabilidade muito grande. A exemplo disso um fator que prejudica a qualidade dos dados coletados é o fato dos e-mails e projetos
+que o jogador recebe durante o jogo serem sortidos, ou seja, cada jogador recebe algo diferente, o que impossibilita uma comparação
+efetiva entre as intenções dos usuários.
+O sistema proposto foi completo, mas ao chegar no resultado planejado foi possível notar a falta de algumas especificidades que
+poderiam aprimorar a experiência educacional do mesmo. Uma melhoria futura seria a implementação de novos gráficos para auxiliar
+na criação de debates mais específicos e comparações com variáveis programáveis, como sexo, idade e estado, que iriam aumentar
+consideravelmente a qualidade do sistema. Outra proposta analisada pelos integrantes da equipe de desenvolvimento seria o
+fornecimento de conteúdo para debates em sala de aula de acordo com os resultados coletados pelo sistema.
+O resultado final do projeto foi acima do esperado. Funcionando com vários usuários simultaneamente, o servidor não passou por
+problemas de consumo de memória, o que era uma das maiores preocupações por parte da equipe de desenvolvimento. As
+informações fornecidas pelo sistema puderam ser usadas pelo professor que se propôs a efetuar o teste do sistema em sala de aula. E
+acima de tudo, foi criado um ambiente que propôs o ensino de forma lúdica, onde jovens puderam aprender sobre a maneira que suas
+ações como programadores pode afetar a sociedade em que estão ingressos.
 
 ## Referências Bibliográficas
 
