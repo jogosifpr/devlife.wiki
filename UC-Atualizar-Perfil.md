@@ -91,6 +91,9 @@ A conclusão deste caso de uso permite ao usuário alterar os dados do perfil do
 1. O campo *Sexo* aceita letras e está limitado a 15 caracteres;
 1. O campo *Estado* e *Cidade* do país Brasil deve ser populada exatamente com os dados registrados na tabela de estados/cidades do IBGE.
 
+[a01]: UC-Atualizar-Perfil#a01---cancelar
+[a02]: UC-Atualizar-Perfil#a02---alterar-senha
+
 [e01]: UC-Atualizar-Perfil#e01---nome-em-branco
 [e02]: UC-Atualizar-Perfil#e02---data-de-nascimento-em-branco
 [e03]: UC-Atualizar-Perfil#e03---e-mail-em-branco
