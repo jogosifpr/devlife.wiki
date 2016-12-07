@@ -57,52 +57,70 @@ public class Jogo {
 	@Path("/webservice")
 	public void inserir(MultivaluedMap<String, String> parametros){
 		
+		daoUsuario = new DaoEntity<Integer, Usuario>(Usuario.class);
+		daoProjeto = new DaoEntity<Integer, Projeto>(Projeto.class);
+		daoGravacao = new DaoEntity<Integer, Gravacao>(Gravacao.class);
 		daoComportamento = new DaoEntity<Integer, Comportamento>(Comportamento.class);
 		daoDesempenho = new DaoEntity<Integer, Desempenho>(Desempenho.class);
 		
-		// Comportamento
-		dia = parametros.getFirst("dia");
-		dinheiro = parametros.getFirst("dinheiro");
-		despesa = parametros.getFirst("despesa");
-		tempoDia = parametros.getFirst("tempoDia");
-		socializacao = parametros.getFirst("socializacao");
-		geral = parametros.getFirst("cliqueGeral");
-		email = parametros.getFirst("cliqueEmail"); 
-		projeto = parametros.getFirst("cliqueProjeto");
-		trabalho = parametros.getFirst("cliqueTrabalho");
-		navegador = parametros.getFirst("cliqueNavegador");
-		computador = parametros.getFirst("cliqueComputador");
+		idUsuario = parametros.getFirst("id");
 		
-		if(isValidoComportameto()){
-			Comportamento comportamento = new Comportamento();
-			comportamento.setData(Calendar.getInstance());
-			comportamento.setDia(Integer.parseInt(dia));
-			comportamento.setDinheiro(Integer.parseInt(dinheiro));
-			comportamento.setDespesa(Integer.parseInt(despesa));
-			comportamento.setTempoDia(Integer.parseInt(tempoDia));
-			comportamento.setSocializacao(Integer.parseInt(socializacao));
-			comportamento.setCliqueGeral(Integer.parseInt(geral));
-			comportamento.setCliqueEmail(Integer.parseInt(email));
-			comportamento.setCliqueProjeto(Integer.parseInt(projeto));
-			comportamento.setCliqueTrabalho(Integer.parseInt(trabalho));
-			comportamento.setCliqueNavegador(Integer.parseInt(navegador));
-			comportamento.setCliqueComputador(Integer.parseInt(computador));
-			daoComportamento.salvar(comportamento);
-		}
-
-		// Desempenho
-		situacoes.addAll(parametros.get("desempenho_situacao[]"));
-		projetos.addAll(parametros.get("desempenho_projeto[]"));
-		progressos.addAll(parametros.get("desempenho_progresso[]"));
-		
-		for(int i = 0; i<projetos.size(); i++){
-			if(isValidoDesempenho(situacoes.get(i), projetos.get(i), progressos.get(i))){
-				Desempenho desempenho = new Desempenho();
-				desempenho.setDia(Integer.parseInt(dia));
-				desempenho.setAceito(Boolean.valueOf(situacoes.get(i)));
-				desempenho.setProgresso(Integer.parseInt(progressos.get(i)));
-				daoDesempenho.salvar(desempenho);
+		if(idUsuario!=null){
+			
+			// Comportamento
+			dia = parametros.getFirst("dia");
+			dinheiro = parametros.getFirst("dinheiro");
+			despesa = parametros.getFirst("despesa");
+			tempoDia = parametros.getFirst("tempoDia");
+			socializacao = parametros.getFirst("socializacao");
+			geral = parametros.getFirst("cliqueGeral");
+			email = parametros.getFirst("cliqueEmail"); 
+			projeto = parametros.getFirst("cliqueProjeto");
+			trabalho = parametros.getFirst("cliqueTrabalho");
+			navegador = parametros.getFirst("cliqueNavegador");
+			computador = parametros.getFirst("cliqueComputador");
+			
+			// Usuario
+			Usuario usuario = daoUsuario.getById(Integer.parseInt(idUsuario));
+			usuario = this.iniciar(usuario);
+			
+			if(isValidoComportameto()){
+				Comportamento comportamento = new Comportamento();
+				comportamento.setData(Calendar.getInstance());
+				comportamento.setDia(Integer.parseInt(dia));
+				comportamento.setDinheiro(Integer.parseInt(dinheiro));
+				comportamento.setDespesa(Integer.parseInt(despesa));
+				comportamento.setTempoDia(Integer.parseInt(tempoDia));
+				comportamento.setSocializacao(Integer.parseInt(socializacao));
+				comportamento.setCliqueGeral(Integer.parseInt(geral));
+				comportamento.setCliqueEmail(Integer.parseInt(email));
+				comportamento.setCliqueProjeto(Integer.parseInt(projeto));
+				comportamento.setCliqueTrabalho(Integer.parseInt(trabalho));
+				comportamento.setCliqueNavegador(Integer.parseInt(navegador));
+				comportamento.setCliqueComputador(Integer.parseInt(computador));
+				comportamento.setGravacao(usuario.getGravacao());
+				daoComportamento.salvar(comportamento);
 			}
+	
+			// Desempenho
+			situacoes.addAll(parametros.get("desempenho_situacao[]"));
+			projetos.addAll(parametros.get("desempenho_projeto[]"));
+			progressos.addAll(parametros.get("desempenho_progresso[]"));
+			
+			for(int i = 0; i<projetos.size(); i++){
+				if(isValidoDesempenho(situacoes.get(i), projetos.get(i), progressos.get(i))){
+					Desempenho desempenho = new Desempenho();
+					desempenho.setDia(Integer.parseInt(dia));
+					desempenho.setProjeto(daoProjeto.getById(Integer.parseInt(projetos.get(i))));
+					desempenho.setSituacao(Boolean.valueOf(situacoes.get(i)));
+					if(progressos.get(i).equals("0")) desempenho.setProgresso(1); 
+					else desempenho.setProgresso(Integer.parseInt(progressos.get(i)));
+					desempenho.setGravacao(usuario.getGravacao());
+					daoDesempenho.salvar(desempenho);
+				}
+			}
+			
+			if(parametros.getFirst("conclusao")!=null) this.fim(usuario, parametros.getFirst("conclusao"));
 		}
 	}
 	
@@ -112,8 +130,42 @@ public class Jogo {
 	}
 	
 	// Verificando inconsistência no desempenho do jogador.	
-	private boolean isValidoDesempenho(String situacao, String projeto, String progresso){
-		return situacao!=null && projeto!=null && progresso!=null;
+	private boolean isValidoDesempenho(String aceito, String projeto, String progresso){
+		return aceito!=null && projeto!=null && progresso!=null;
+	}
+	
+	private Usuario iniciar(Usuario usuario){
+		
+		if(dia!=null){
+			if(dia.equals("1")){
+				if(usuario.getGravacao() != null) daoGravacao.reset(usuario);
+				Gravacao gravacao = new Gravacao();
+				daoGravacao.salvar(gravacao);
+				usuario.setGravacao(gravacao);
+				daoUsuario.atualizar(usuario);
+			}
+		}
+		
+		return usuario;
+	}
+	
+	private void fim(Usuario usuario, String cenario){
+
+		Conclusao conclusao = Conclusao.valueOf(cenario);
+		
+		switch(conclusao){
+			case CONCLUIDO : usuario.getGravacao().setStatus(Conclusao.CONCLUIDO);
+				break;
+			case FINANCEIRO : usuario.getGravacao().setStatus(Conclusao.FINANCEIRO);
+				break;
+			case SOCIAL : usuario.getGravacao().setStatus(Conclusao.SOCIAL);
+				break;
+			default : usuario.getGravacao().setStatus(Conclusao.CONCLUIDO);
+		}
+
+		usuario.getGravacao().setDataFim(new Date());
+		
+		daoUsuario.atualizar(usuario);
 	}
 }
 ```
