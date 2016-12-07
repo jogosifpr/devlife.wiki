@@ -20,10 +20,10 @@
 # Diagrama de Caso de Uso Geral - Galactus
 
 ## Usuário
-![galactus.jogador](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-Player.png)
+![galactus.jogador](https://github.com/jogosifpr/devlife/blob/master/documentation/details/uc-geral.png)
 
 ## Sistema
-![galactus.sistema](https://github.com/jogosifpr/devlife/blob/master/documentation/details/uc-geral.png)
+![galactus.sistema](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-System.png)
 
 ## Detalhamento dos Casos de Uso
 
