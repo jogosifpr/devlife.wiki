@@ -80,7 +80,7 @@ public class Jogo {
 			navegador = parametros.getFirst("cliqueNavegador");
 			computador = parametros.getFirst("cliqueComputador");
 			
-			// Usuario
+			// Usuário
 			Usuario usuario = daoUsuario.getById(Integer.parseInt(idUsuario));
 			usuario = this.iniciar(usuario);
 			
