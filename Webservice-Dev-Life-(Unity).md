@@ -156,8 +156,8 @@
 
         Desempenho.Reiniciar();
 
-        // Conclusao
-        if(Fim.getCenario()!=null) form.AddField("conclusão", Fim.getCenario());
+        // Conclusão
+        if(Fim.getCenario()!=null) form.AddField("conclusao", Fim.getCenario());
 
         // Enviando os dados do form através do método post.
         WWW envio = new WWW(url, form.data, form.headers);
