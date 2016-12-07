@@ -17,6 +17,7 @@
       1. *[obrigatório - Comportamento - Default 0]* Cliques realizados no trabalho;
       1. *[obrigatório - Comportamento - Default 0]* Cliques realizados no navegador;
       1. *[obrigatório - Comportamento - Default 0]* Cliques realizados no computador;
+      1. *[não obrigatório ]* Conclusão do jogo;
 
 #### **Método de Inserir**
 
