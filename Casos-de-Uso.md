@@ -23,7 +23,7 @@
 ![galactus.jogador](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-Player.png)
 
 ## Sistema
-![galactus.sistema](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-System.png)
+![galactus.sistema](https://github.com/jogosifpr/devlife/blob/master/documentation/details/uc-geral.png)
 
 ## Detalhamento dos Casos de Uso
 
