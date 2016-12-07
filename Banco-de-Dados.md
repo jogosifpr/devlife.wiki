@@ -79,7 +79,7 @@ id_noticia | Código da notícia  | SERIAL  |     | Não | | Referência tabela 
 -->
 # Modelo Entidade Relacionamento - Galactus
 
-![MER-Galactus](https://github.com/jogosifpr/devlife/blob/master/documentation/MER-Galactus.png)
+![MER-Galactus](https://github.com/jogosifpr/devlife/blob/master/documentation/details/mer.png)
 
 ## Dicionário de Dados (clique para expandir)
 
