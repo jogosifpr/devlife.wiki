@@ -44,11 +44,11 @@ Para mais informações, consulte pelo google driver o [cronograma detalhado de 
 
 ## Recursos disponíveis
 
-1. Game Engine - [Unity](https://unity3d.com/pt);
 1. Gerenciador de ip - [No-IP](http://www.noip.com/pt-BR);
-1. Gerenciador de dependência - [Maven](https://maven.apache.org);
-1. Banco de dados - [PostgreSQL](https://www.postgresql.org);
 1. Drive para backup do projeto - [Google Drive](https://drive.google.com);
-1. Ambiente de Desenvolvimento (IDE) - [Eclipse](https://eclipse.org);
-1. Bibliotecas/Plugins de desenvolvimento - [jQuery](https://jquery.com);
-1. Servidor para aplicação WEB - [Apache Tomcat](http://tomcat.apache.org).
+1. Gerador de gráficos para visualização de dados - [Highcharts](http://www.highcharts.com/)
+1. Game Engine - [Unity v5.5.0f3](https://unity3d.com/pt);
+1. Gerenciador de dependência - [Maven v3.3.9](https://maven.apache.org);
+1. Banco de dados - [PostgreSQL V9.3](https://www.postgresql.org);
+1. Bibliotecas/Plugins de desenvolvimento - [jQuery v3.1.1](https://jquery.com);
+1. Servidor para aplicação WEB - [Apache Tomcat v8.0](http://tomcat.apache.org).
