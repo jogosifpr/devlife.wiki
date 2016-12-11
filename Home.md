@@ -28,18 +28,19 @@ A aplicação web (Galactus) foi desenvolvida com a tecnologia Java, seguido os 
 1. [Banco de Dados](Banco-de-Dados)
 1. [Análise SWOT](Analise-SWOT)
 1. [Planejamento de Riscos](Planejamento-de-Riscos)
+1. [Protótipos das Telas](Protótipos-Telas)
 1. [Especificação do Webservice (Integração)](Webservice-Unity)
 
 
 ## Ferramentas utilizadas
 
 * Gerenciamento de tarefas - Trello - [acesse](https://trello.com)
-* Diagramas de caso de uso - Astah - [download](http://astah.net/download)
-* Gerenciamento do projeto - XMind - [download](http://www.xmind.net/download/)
-* Administração da Base de Dados - pgAdmin III [download](https://www.phpmyadmin.net)
-* Auxilio na ilustração do jogo - Gimp - [download](https://www.gimp.org/downloads/)
-* IDE para desenvolvimento - Eclipse Mars - [download](https://www.eclipse.org/downloads)
-* Modelagem do banco de dados - pgModeler - [acesse](http://pgmodeler.com.br/wiki/doku.php?id=installation)
+* Diagramas de caso de uso - Astah v6.9 - [download](http://astah.net/download)
+* Gerenciamento do projeto - XMind v7.5 - [download](http://www.xmind.net/download/)
+* Administração da Base de Dados - pgAdmin III v9.3 [download](https://www.phpmyadmin.net)
+* Auxilio na ilustração do jogo - Gimp/Photoshop CS6 - 2.8.1/12.0   [download](https://www.gimp.org/downloads/)
+* IDE para desenvolvimento - Eclipse Mars - v5.2.2 [download](https://www.eclipse.org/downloads)
+* Modelagem do banco de dados - pgModeler - v0.70 [acesse](http://pgmodeler.com.br/wiki/doku.php?id=installation)
 
 <p align="center">
   <b>Utilize o Google Chrome para visualizar a documentação.</b>
