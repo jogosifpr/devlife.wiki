@@ -38,9 +38,9 @@ A aplicação web (Galactus) foi desenvolvida com a tecnologia Java, seguido os 
 * Diagramas de caso de uso - **Astah v6.9** - [download](http://astah.net/download)
 * Gerenciamento do projeto - **XMind v7.5** - [download](http://www.xmind.net/download/)
 * Administração da Base de Dados - **pgAdmin III v9.3** [download](https://www.phpmyadmin.net)
-* Auxilio na ilustração do jogo - **Gimp/Photoshop CS6** - 2.8.1/12.0   [download](https://www.gimp.org/downloads/)
 * IDE para desenvolvimento - **Eclipse Mars - v5.2.2** [download](https://www.eclipse.org/downloads)
 * Modelagem do banco de dados - **pgModeler - v0.70** [acesse](http://pgmodeler.com.br/wiki/doku.php?id=installation)
+* Auxilio na ilustração do jogo - **Gimp/Photoshop CS6 - 2.8.1/12.0** [download](https://www.gimp.org/downloads)
 
 <p align="center">
   <b>Utilize o Google Chrome para visualizar a documentação.</b>
