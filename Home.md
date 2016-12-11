@@ -1,4 +1,4 @@
-# Projeto Integrador II -  Galactus - Ferramenta Auxiliar para Jogo Dev Life
+# Projeto Integrador II -  Dev Life / Galactus
 
 ## Equipe 
 
