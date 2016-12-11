@@ -1,11 +1,5 @@
 # Projeto Integrador II -  Dev Life / Galactus
 
-## Equipe 
-
-* Clelionei Caetano Galvão
-* Lucas Moares de Mendonça
-* João Pedro dos Santos Thomé
-
 ## Orientações iniciais
 
 O projeto consiste em duas partes distintas que se comunicam, são elas o jogo Dev Life e aplicação web Galactus. O jogo deverá fornecer dados ao sistema web que irá analisar e armazenar esses dados em forma de informação. As informações por sua vez serão transformadas em conhecimento através de gráficos de uma determinada estatística.
