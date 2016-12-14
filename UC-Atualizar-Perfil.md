@@ -5,7 +5,7 @@
 Este caso de uso tem a finalidade de atualizar os dados de perfil do usuário.
 
 ## Diagrama do Caso de Uso (UML)
-![galactus.atualizar.perfil](https://github.com/jogosifpr/devlife/blob/master/documentation/details/4.5uc_atualizar_perfil.png)
+![galactus.atualizar.perfil](https://github.com/jogosifpr/devlife/blob/master/Documentation/Galactus/UserCase/Detail/4.5_atualizar_perfil.png)
 
 ## Atores Relacionados
 
