@@ -44,7 +44,7 @@ A conclusão deste caso de uso permite ao jogador realizar deslocamento pelo no 
 
 ## Fluxo de status da movimentação
 
-![uc.status.movimentar](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-DevLife-Status-Movimentar.png)
+![uc.status.movimentar](https://github.com/jogosifpr/devlife/blob/master/Documentation/DevLife/UserCase/Status/movimentar.png)
 
 1. **Parado**: É o status inicial do jogador. Ele é definido quando o jogo está sem interação.
 1. **Movimento**: É o status definido quando a solicitação de movimento é atribuída ao jogador.
