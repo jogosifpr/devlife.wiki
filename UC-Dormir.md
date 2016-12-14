@@ -53,7 +53,7 @@ A conclusão deste caso de uso permite ao jogador realizar ação de dormir, res
 
 ## Fluxo de status da transição do tempo
 
-![uc.status.dormir](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-DevLife-Status-Dormir.png)
+![uc.status.dormir](https://github.com/jogosifpr/devlife/blob/master/Documentation/DevLife/UserCase/Status/dormir.png)
 
 1. **Manhã**: É o status inicial do dia.
 1. **Tarde**: É o status definido quando o dia está em no segundo período.
