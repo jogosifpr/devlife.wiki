@@ -5,7 +5,7 @@
 Este caso de uso tem a finalidade de apresentar a funcionalidade de movimentar. Essa funcionalidade é composta por controle de execução de animações e deslocamento do jogador.
 
 ## Diagrama do Caso de Uso (UML)
-![devlife.movimento](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-DevLife-Details-Movimentar.png)
+![devlife.movimento](https://github.com/jogosifpr/devlife/blob/master/Documentation/DevLife/UserCase/Detail/2_movimentar.png)
 
 ## Atores Relacionados
 
