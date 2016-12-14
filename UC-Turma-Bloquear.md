@@ -33,7 +33,7 @@ Para acessar esse caso de uso o usuário do sistema deve estar autenticado e ide
 
 O fluxo alternativo inicia quando o usuário clica no botão *Cancelar*. O sistema, recebendo essa ação, retorna para o caso de uso [Gerenciar Turma](UC-Gerenciar-Turma).
 
-#### A01 - Desbloquear
+#### A02 - Desbloquear
 
 Esse fluxo alternativo descreve os passos para simular uma tela de desbloqueio. Em seguida finaliza este fluxo alternativo.
 
@@ -63,7 +63,7 @@ A conclusão deste caso de uso permite bloquear e desbloquear uma turma para o g
 1. O sistema somente deve considerar o status **Bloqueado** e **Desbloqueado**.
 
 [a01]: UC-Turma-Bloquear#a01---cancelar
-[a02]: UC-Turma-Bloquear#a01---desbloquear
+[a02]: UC-Turma-Bloquear#a02---desbloquear
 
 [e01]: UC-Turma-Bloquear#e01---falha-ao-bloquear
 [e02]: UC-Turma-Bloquear#e02---falha-ao-desbloquear
