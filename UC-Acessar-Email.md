@@ -81,7 +81,7 @@ A conclusão deste caso de uso permite ao jogador realizar acesso aos e-mails pa
 
 ## Fluxo de status do e-mail
 
-![uc.status.movimentar](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-DevLife-Status-Email.png)
+![uc.status.movimentar](https://github.com/jogosifpr/devlife/blob/master/Documentation/DevLife/UserCase/Status/email.png)
 
 1. **Novo**: É o status inicial do e-mail. Ele é definido quando está sem interação.
 1. **Visualizado**: É o status definido quando foi solicitado visualização do e-mail.
