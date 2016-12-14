@@ -5,7 +5,7 @@
 Este caso de uso tem a finalidade de coordenar uma turma com base no cadastro do sistema, e que serão utilizados no gerenciamento da turma.
 
 ## Diagrama do Caso de Uso (UML)
-![galactus.turma.coordenar](https://github.com/jogosifpr/devlife/blob/master/documentation/details/5.5uc_coordenar_turma.png)
+![galactus.turma.coordenar](https://github.com/jogosifpr/devlife/blob/master/Documentation/Galactus/UserCase/Detail/5.5_coordenar_turma.png)
 
 ## Atores Relacionados
 
