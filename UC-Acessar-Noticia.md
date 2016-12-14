@@ -5,7 +5,7 @@
 Este caso de uso tem a finalidade de apresentar a funcionalidade de acessar notícia. Essa funcionalidade é composta por controle de notícias do jogo.
 
 ## Diagrama do Caso de Uso (UML)
-![devlife.acessar.noticia](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-DevLife-Details-AcessarNoticia.png)
+![devlife.acessar.noticia](https://github.com/jogosifpr/devlife/blob/master/Documentation/DevLife/UserCase/Detail/5.2_acessar_noticia.png)
 
 ## Atores Relacionados
 
