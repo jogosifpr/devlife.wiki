@@ -5,7 +5,7 @@
 Este caso de uso tem a finalidade de realizar a atribuição de uma permissão.
 
 ## Diagrama do Caso de Uso (UML)
-![galactus.atribuir.permissao](https://github.com/jogosifpr/devlife/blob/master/documentation/details/4.4uc_atribuir_permissao.png)
+![galactus.atribuir.permissao](https://github.com/jogosifpr/devlife/blob/master/Documentation/Galactus/UserCase/Detail/4.4_atribuir_permissao.png)
 
 ## Atores Relacionados
 
