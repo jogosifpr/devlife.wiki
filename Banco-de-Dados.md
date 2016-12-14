@@ -1,32 +1,32 @@
 # Modelo Entidade Relacionamento - DevLife
 
-![MER-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/MER-DevLife.png)
+![MER-DevLife](https://github.com/jogosifpr/devlife/blob/master/Documentation/DevLife/Database/mer.png)
 
 ## Dicionário de Dados (clique para expandir)
 
 <details>
 <summary>Tutorial - Define as instruções que serão exibidas para os jogadores</summary>
-![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/TABLE-DevLife-Tutorial.png)     
+![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/Documentation/DevLife/Table/tutorial.png)     
 </details>
 
 <details>
 <summary>Notícia - Define as notícias que serão exibidas para os jogadores</summary>
-![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/TABLE-DevLife-Noticia.png)     
+![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/Documentation/DevLife/Table/noticia.png)     
 </details>
 
 <details>
 <summary>Diálogo - Define os diálogos que serão exibidas para os jogadores</summary>
-![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/TABLE-DevLife-Dialogo.png)     
+![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/Documentation/DevLife/Table/dialogo.png)     
 </details>
 
 <details>
 <summary>Projeto - Define os projetos que serão exibidos para os jogadores</summary>
-![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/TABLE-DevLife-Projeto.png)     
+![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/Documentation/DevLife/Table/projeto.png)     
 </details>
 
 <details>
 <summary>E-mail - Define os e-mail que serão exibidos para os jogadores</summary>
-![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/TABLE-DevLife-Email.png)     
+![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/Documentation/DevLife/Table/email.png)     
 </details>
 
 <!--
@@ -79,43 +79,43 @@ id_noticia | Código da notícia  | SERIAL  |     | Não | | Referência tabela 
 -->
 # Modelo Entidade Relacionamento - Galactus
 
-![MER-Galactus](https://github.com/jogosifpr/devlife/blob/master/documentation/details/mer.png)
+![MER-Galactus](https://github.com/jogosifpr/devlife/blob/master/Documentation/Galactus/Database/mer.png)
 
 ## Dicionário de Dados (clique para expandir)
 
 <details>
 <summary>Permissão - Define as permissões dos jogadores</summary>
-![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/TABLE-Galactus-Permissao.png)     
+![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/Documentation/Galactus/Table/permissao.png)     
 </details>
 
 <details>
 <summary>Turma - Define as turmas que os jogadores são inseridos</summary>
-![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/TABLE-Galactus-Turma.png)     
+![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/Documentation/Galactus/Table/turma.png)     
 </details>
 
 <details>
 <summary>Jogador - Define os dados dos jogadores</summary>
-![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/TABLE-Galactus-Jogador.png)     
+![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/Documentation/Galactus/Table/jogador.png)     
 </details>
 
 <details>
 <summary>Gravação - Define o histórico do jogo</summary>
-![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/TABLE-Galactus-Gravacao.png)     
+![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/Documentation/Galactus/Table/gravacao.png)     
 </details>
 
 <details>
 <summary>Projeto - Define os dados de um projeto</summary>
-![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/TABLE-Galactus-Projeto.png)     
+![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/Documentation/Galactus/Table/projeto.png)     
 </details>
 
 <details>
 <summary>Comportamento - Define os dados em relação ao comportamento do jogador</summary>
-![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/TABLE-Galactus-Comportamento.png)     
+![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/Documentation/Galactus/Table/comportamento.png)     
 </details>
 
 <details>
 <summary>Desempenho - Define os desempenhos dos jogadores nos projetos</summary>
-![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/documentation/TABLE-Galactus-Desempenho.png)     
+![TABLE-DevLife](https://github.com/jogosifpr/devlife/blob/master/Documentation/Galactus/Table/desempenho.png)     
 </details>
 
 <!--
