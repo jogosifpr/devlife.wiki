@@ -6,7 +6,7 @@ Este caso de uso tem a finalidade de exibir a conclusão do jogo do usuário com
 
 ## Diagrama do Caso de Uso (UML)
 
-![galactus.exibir.conclusao](https://github.com/jogosifpr/devlife/blob/master/documentation/details/3.4uc_exibir_conclusao_jogo.png)
+![galactus.exibir.conclusao](https://github.com/jogosifpr/devlife/blob/master/Documentation/Galactus/UserCase/Detail/3.4_exibir_conclusao_jogo.png)
 
 ## Atores Relacionados
 
