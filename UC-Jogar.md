@@ -5,7 +5,7 @@
 Este caso de uso tem a finalidade de iniciar o jogo Dev Life, no qual foi integrado com sistema, e que será utilizado para extração de dados dos usuários.
 
 ## Diagrama do Caso de Uso (UML)
-![galactus.jogar](https://github.com/jogosifpr/devlife/blob/master/documentation/details/2_uc_jogar.png)
+![galactus.jogar](https://github.com/jogosifpr/devlife/blob/master/Documentation/Galactus/UserCase/Detail/2_jogar.png)
 
 ## Atores Relacionados
 
