@@ -6,7 +6,7 @@ Este caso de uso tem a finalidade de exibir a região de usuários com base no b
 
 ## Diagrama do Caso de Uso (UML)
 
-![galactus.exibir.conclusao](https://github.com/jogosifpr/devlife/blob/master/documentation/details/3.6uc_exibir_regiao_usuarios.png)
+![galactus.exibir.conclusao](https://github.com/jogosifpr/devlife/blob/master/Documentation/Galactus/UserCase/Detail/3.6_exibir_regiao_usuarios.png)
 
 ## Atores Relacionados
 
