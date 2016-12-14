@@ -5,7 +5,7 @@
 Este caso de uso tem a finalidade de apresentar a funcionalidade de dialogar. Essa funcionalidade é composta por identificação do personagem e mensagem, de acordo com a leitura do arquivo XML contendo o diálogo.
 
 ## Diagrama do Caso de Uso (UML)
-![devlife.dialogar](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-DevLife-Details-Dialogar.png)
+![devlife.dialogar](https://github.com/jogosifpr/devlife/blob/master/Documentation/DevLife/UserCase/Detail/1_dialogar.png)
 
 ## Atores Relacionados
 
