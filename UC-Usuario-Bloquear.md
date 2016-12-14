@@ -5,7 +5,7 @@
 Este caso de uso tem a finalidade de bloquear a utilização de um usuário no sistema.
 
 ## Diagrama do Caso de Uso (UML)
-![galactus.atribuir.permissao](https://github.com/jogosifpr/devlife/blob/master/documentation/details/4.3uc_bloquear_usuario.png)
+![galactus.atribuir.permissao](https://github.com/jogosifpr/devlife/blob/master/Documentation/Galactus/UserCase/Detail/4.3_bloquear_usuario.png)
 
 ## Atores Relacionados
 
