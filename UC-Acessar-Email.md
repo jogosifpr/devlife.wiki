@@ -5,7 +5,7 @@
 Este caso de uso tem a finalidade de apresentar a funcionalidade de acessar e-mail. Essa funcionalidade é composta por controle de e-mails do jogo.
 
 ## Diagrama do Caso de Uso (UML)
-![devlife.acessar.email](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-DevLife-Details-AcessarEmail.png)
+![devlife.acessar.email](https://github.com/jogosifpr/devlife/blob/master/Documentation/DevLife/UserCase/Detail/5.3_acessar_email.png)
 
 ## Atores Relacionados
 
