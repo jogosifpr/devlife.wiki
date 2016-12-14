@@ -6,7 +6,7 @@ Este caso de uso tem a finalidade de exibir a idadentidade de usuários com base
 
 ## Diagrama do Caso de Uso (UML)
 
-![galactus.exibir.conclusao](https://github.com/jogosifpr/devlife/blob/master/documentation/details/3.5uc_exibir_identidade_usuarios.png)
+![galactus.exibir.conclusao](https://github.com/jogosifpr/devlife/blob/master/Documentation/Galactus/UserCase/Detail/3.5_exibir_identidade_usuarios.png)
 
 ## Atores Relacionados
 
