@@ -30,11 +30,11 @@ andamento.
 
 ### Diagrama de atividades
 
-![diagrama.atividades](https://github.com/jogosifpr/devlife/blob/master/documentation/ACTIVITY-DIAGRAM.png)
+![diagrama.atividades](https://github.com/jogosifpr/devlife/blob/master/Documentation/Galactus/Diagram/activity.png)
 
 ## Estrutura analítica do projeto (EAP)
 
-![eap](https://github.com/jogosifpr/devlife/blob/master/documentation/EAP.png)
+![eap](https://github.com/jogosifpr/devlife/blob/master/Documentation/Galactus/Diagram/eap.png)
 
 Para mais informações, faça o [download da EAP](https://drive.google.com/file/d/0ByEROUNa-aGzUHdpMFJhaTJfazQ/view?usp=sharing).
 
