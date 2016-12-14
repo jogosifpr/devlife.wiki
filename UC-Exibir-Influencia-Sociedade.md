@@ -5,7 +5,7 @@
 Este caso de uso tem a finalidade de exibir a influência na sociedade com base no banco de dados do sistema, e que serão utilizados na análise do usuário.
 
 ## Diagrama do Caso de Uso (UML)
-![galactus.exibir.influencia](https://github.com/jogosifpr/devlife/blob/master/documentation/details/3.3uc_exibir_influencia_sociedade.png)
+![galactus.exibir.influencia](https://github.com/jogosifpr/devlife/blob/master/Documentation/Galactus/UserCase/Detail/3.3_exibir_influencia_sociedade.png)
 
 ## Atores Relacionados
 
