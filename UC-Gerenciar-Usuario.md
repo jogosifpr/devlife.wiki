@@ -5,7 +5,7 @@
 Este caso de uso tem a finalidade de listar os usuários com base no cadastro do sistema, e que serão utilizados no gerencimento de usuários.
 
 ## Diagrama do Caso de Uso (UML)
-![galactus.gerenciar.jogador](https://github.com/jogosifpr/devlife/blob/master/documentation/details/4uc_gerenciar_usuario.png)
+![galactus.gerenciar.jogador](https://github.com/jogosifpr/devlife/blob/master/Documentation/Galactus/UserCase/Detail/4.0_gerenciar_usuario.png)
 
 ## Atores Relacionados
 
