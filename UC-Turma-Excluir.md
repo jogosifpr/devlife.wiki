@@ -5,7 +5,7 @@
 Este caso de uso tem a finalidade de excluir os dados de uma turma.
 
 ## Diagrama do Caso de Uso (UML)
-![galactus.excluir.turma](https://github.com/jogosifpr/devlife/blob/master/documentation/details/5.3uc_excluir_turma.png)
+![galactus.excluir.turma](https://github.com/jogosifpr/devlife/blob/master/Documentation/Galactus/UserCase/Detail/5.3_excluir_turma.png)
 
 ## Atores Relacionados
 
