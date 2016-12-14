@@ -1,10 +1,10 @@
 # Diagrama de Caso de Uso Geral - Dev Life
 
 ## Jogador
-![devlife.jogador](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-DevLife-Player.png)
+![devlife.jogador](https://github.com/jogosifpr/devlife/blob/master/Documentation/DevLife/UserCase/General/player.png)
 
 ## Sistema
-![devlife.sistema](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-DevLife-System.png)
+![devlife.sistema](https://github.com/jogosifpr/devlife/blob/master/Documentation/DevLife/UserCase/General/system.png)
 
 ## Detalhamento dos Casos de Uso
 
@@ -20,10 +20,10 @@
 # Diagrama de Caso de Uso Geral - Galactus
 
 ## Usuário
-![galactus.jogador](https://github.com/jogosifpr/devlife/blob/master/documentation/details/uc-geral.png)
+![galactus.jogador](https://github.com/jogosifpr/devlife/blob/master/Documentation/Galactus/UserCase/General/user.png)
 
 ## Sistema
-![galactus.sistema](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-Galactus-System.png)
+![galactus.sistema](https://github.com/jogosifpr/devlife/blob/master/Documentation/Galactus/UserCase/General/system.png)
 
 ## Detalhamento dos Casos de Uso
 
