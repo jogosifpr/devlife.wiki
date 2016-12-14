@@ -5,7 +5,7 @@
 Este caso de uso tem a finalidade de apresentar a funcionalidade de acessar computador. Essa funcionalidade é composta por controle de cenas do jogo.
 
 ## Diagrama do Caso de Uso (UML)
-![devlife.acessar.computador](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-DevLife-Details-AcessarComputador.png)
+![devlife.acessar.computador](https://github.com/jogosifpr/devlife/blob/master/Documentation/DevLife/UserCase/Detail/5.0_acessar_computador.png)
 
 ## Atores Relacionados
 
