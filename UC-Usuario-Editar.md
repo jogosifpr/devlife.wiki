@@ -5,7 +5,7 @@
 Este caso de uso tem a finalidade de editar os dados de um usuário e garantir que seus dados estejam corretos.
 
 ## Diagrama do Caso de Uso (UML)
-![galactus.alterar.jogador](https://github.com/jogosifpr/devlife/blob/master/documentation/details/4.2uc_editar_usuario.png)
+![galactus.alterar.jogador](https://github.com/jogosifpr/devlife/blob/master/Documentation/Galactus/UserCase/Detail/4.2_editar_usuario.png)
 
 ## Atores Relacionados
 
