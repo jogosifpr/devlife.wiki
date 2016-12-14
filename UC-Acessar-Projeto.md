@@ -5,7 +5,7 @@
 Este caso de uso tem a finalidade de apresentar a funcionalidade de acessar projeto. Essa funcionalidade é composta por controle de projetos do jogo.
 
 ## Diagrama do Caso de Uso (UML)
-![devlife.acessar.projeto](https://github.com/jogosifpr/devlife/blob/master/documentation/UC-DevLife-Details-AcessarProjeto.png)
+![devlife.acessar.projeto](https://github.com/jogosifpr/devlife/blob/master/Documentation/DevLife/UserCase/Detail/5.1_acessar_projeto.png)
 
 ## Atores Relacionados
 
