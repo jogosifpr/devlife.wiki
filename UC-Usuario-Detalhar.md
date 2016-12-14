@@ -5,7 +5,7 @@
 Este caso de uso tem a finalidade de detalhar os dados de um usuário.
 
 ## Diagrama do Caso de Uso (UML)
-![galactus.detalhar.jogador](https://github.com/jogosifpr/devlife/blob/master/documentation/details/4.6uc_detalhar_usuario.png)
+![galactus.detalhar.jogador](https://github.com/jogosifpr/devlife/blob/master/Documentation/Galactus/UserCase/Detail/4.6_detalhar_usuario.png)
 
 ## Atores Relacionados
 
