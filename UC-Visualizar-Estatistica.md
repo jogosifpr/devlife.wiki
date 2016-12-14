@@ -5,7 +5,7 @@
 Este caso de uso tem a finalidade de listar as estatísticas com base no cadastro do sistema, e que serão utilizados na análise dos usuários.
 
 ## Diagrama do Caso de Uso (UML)
-![galactus.visualizar.estatistica](https://github.com/jogosifpr/devlife/blob/master/documentation/details/3_uc_visualizar_estatistica.png)
+![galactus.visualizar.estatistica](https://github.com/jogosifpr/devlife/blob/master/Documentation/Galactus/UserCase/Detail/3.0_visualizar_estatistica.png)
 
 ## Atores Relacionados
 
