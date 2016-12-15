@@ -89,7 +89,6 @@ ações como programadores pode afetar a sociedade em que estão ingressos.
 ## Referências Bibliográficas
 
 1. KOSCHEVIC, Marcela Turim. Arquitetura para sistemas tutores inteligentes que utiliza a teoria qualitativa de processos para recomendação de próximos melhores exercícios. UFPR, Curitiba, 2015.
-1. NAVEGA, Sérgio. Princípios Essenciais do Data Mining. <www.intelliwise.com/snavega> acesso em 12/12/2016.
 1. MATTAR, João. Games em educação. São Paulo: Pearson Prencice Hall, 2010.
 1. KOSTER, Ralph. A Theory of Fun for Game Design, 2nd Edition : O'Reilly Media, 2013.
 1. HUIZINGA, Johan. Homo Ludens. São Paulo: Editora Perspectiva, 4 edição, 2000.
