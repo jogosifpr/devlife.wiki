@@ -26,7 +26,7 @@ Este documento especifica os requisitos do jogo Dev Life - Programação Conscie
 | **RN01** | Após um ciclo do período do relógio, o dia será incrementado em 1; |
 | **RN02** | O jogo irá armazenar apenas um jogo salvo; |
 | **RN03** | O período do dia, sendo **manhã**, **tarde**, **noite** e **madrugada**; |
-| **RN04** | O jogo controla 4 cenas, sendo **Abertura**, **Empresa**, **Casa** e **Computador**; |
+| **RN04** | O jogo controla 4 cenas, sendo **Abertura**, **Empresa**, **Casa**, **Computador** e **Fim**; |
 | **RN05** | Se o jogador possuir 0 de energia, não será liberado ação de trabalhar; |
 
 ## Requisitos não funcionais (tecnológica) - Dev Life
