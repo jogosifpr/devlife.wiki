@@ -27,15 +27,17 @@ Rafael Concept | Rafael Pixel Art |  Camila Concept | Camila Pixel Art
 
 <table>
     <tr>
-        <td><b>Concept</b></td>
-        <td><img src="https://github.com/jogosifpr/devlife/blob/master/Illustration/Scenes/House/house_concept.jpg" width="735" height="500"/></td>
+        <th>Concept</th>
+        <th>Protótipo</th>
     </tr>
     <tr>
-        <td><b>Protótipo</b></td>
-        <td><img src="https://github.com/jogosifpr/devlife/blob/master/Illustration/Scenes/House/house_prototype.png" width="735" height="257"/></td>
+        <td><img src="https://github.com/jogosifpr/devlife/blob/master/Illustration/Scenes/House/house_concept.jpg" width="350" height="300"/></td>
+        <td><img src="https://github.com/jogosifpr/devlife/blob/master/Illustration/Scenes/House/house_prototype.png" width="450" height="300"/></td>
     </tr>
     <tr>
-        <td><b>Beta</b></td>
-        <td><img src="https://github.com/jogosifpr/devlife/blob/master/Illustration/Scenes/House/house_beta.png"/></td>
+        <th colspan="2"">Final</th>
+    </tr>
+    <tr>
+        <th colspan="2"><img src="https://github.com/jogosifpr/devlife/blob/master/Illustration/Scenes/House/house_beta.png"/></th>
     </tr>
 <table>
