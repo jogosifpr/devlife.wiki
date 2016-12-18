@@ -8,7 +8,7 @@ A elaboração da interface foi de maneira coletiva, no qual contou com voluntá
 
 ## **Galactus**
 
-A tela do projeto foi desenvolvido com base em uma *dashboard* chamada *Dashgum*, no qual possui o conceito em cima da visualização e do controle de grande quantidade de dados, facilitando seu acesso através da localização das informações e exibição de gráficos para análises. Além disto, possui design baseado em *user experience*, garantindo usabilidade e praticidade na utilização da ferramenta.
+A tela da aplicação foi desenvolvido com base em uma *dashboard* chamada *Dashgum*, no qual possui o conceito em cima da visualização e do controle de grande quantidade de dados, facilitando seu acesso através da localização das informações e exibição de gráficos para análises. Além disto, possui design baseado em *user experience*, garantindo usabilidade e praticidade na utilização da ferramenta.
 
 ### **Especificações:**
 
